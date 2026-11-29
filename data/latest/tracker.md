@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-11-28"
-entries: 506
+snapshot: "2026-11-29"
+entries: 510
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 28 Nov 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 29 Nov 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 28 Nov 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 29 Nov 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1440,6 +1440,20 @@ Versions of the in-game fast food chains opened as concession stands inside Kase
 
 The official Cactus Jack shop is selling a Grand Theft Auto VI apparel range. Confirmed tee prices include the Logo Vice City Tee, Jack of Hearts Security Tee and I Didn't Work Today Tee at $55, the Leonida Collage Tee at $60, the Cactus Jack Nike x Grand Theft Auto VI x Miami Heat Athletic Dept Tee at $58, and the Vice City women's baby tee at $52. An apparel collection had already been mentioned in the Air Force 1 entry, with pieces on Nike SNKRS from 21 November and more on the Cactus Jack shop from 23 November.
 
+## Carly Rae Jepsen: Carly Rae Jepsen's 2015 single enters the UK Top 40 after GTA VI feature
+
+- id: off-carly-rae-jepsen-run-away-with-me-uk-top-40
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-11-28
+- location: UK / Global
+- source_name: Nacionale
+- source_url: https://www.nacionale.com/en/articles/is-carly-rae-jepsen-run-away-with-me-in-gta-6-uk-top-40-chart
+- added: 2026-11-29
+
+Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together."
+
 ## City of Miami Beach / Boucher Brothers: Vice City beach chairs and umbrellas on Miami Beach
 
 - id: off-city-of-miami-beach-boucher-brothers-vice-city-beach-c
@@ -1748,9 +1762,9 @@ Rockstar announced Grand Theft Auto VI: Original Score by Justice, 30 tracks plu
 - source_name: Sortiraparis
 - source_url: https://www.sortiraparis.com/en/where-to-party-in-paris/articles/359495-gta-6-a-special-justice-dj-set-is-coming-to-paris-in-december
 - added: 2026-11-27
-- updated: 2026-11-27
+- updated: 2026-11-29
 
-French electronic duo Justice, who composed the Grand Theft Auto VI original score, will play a special DJ set at Mia Mao, a converted industrial hall in Paris's La Villette district, on 3 December 2026 from 11pm to 5am. The night is billed as a celebration tied to the Grand Theft Auto VI score, which Justice release as an album on 11 December 2026. Tickets go on sale 27 November 2026 through miamao.fr; the full line-up beyond Justice has not been announced.
+French electronic duo Justice, who composed the Grand Theft Auto VI original score, will play a special DJ set at Mia Mao, a converted industrial hall in Paris's La Villette district, on 3 December 2026 from 11pm to 6am. The night is billed as a celebration tied to the Grand Theft Auto VI score, which Justice release as an album on 11 December 2026. Tickets, priced at 30.30 euros and sold through miamao.fr, went on sale at midday on 27 November 2026 and sold out within 60 seconds. The venue enforces a strict no-photo, no-video policy; the full line-up beyond Justice has not been announced.
 
 ## LOVE Magazine: LOVE issue 27 GTA VI cover
 
@@ -2539,6 +2553,20 @@ City of Miami Beach documents show a $650,000 deal, signed on 16 and 19 October,
 - added: 2026-11-11
 
 Rockstar's GTA VI ads went up across the Netherlands from 9 November via Ocean Outdoor, including motorway billboards and the Ziggo Dome screen until 29 November. A two-week Westfield Mall of the Netherlands takeover with every Ocean digital screen in the mall starts on 16 November.
+
+## Leon Keer / Rockstar Games: Utrecht 3D street artist reveals he secretly made artworks for GTA VI
+
+- id: off-rockstar-leon-keer-secret-vice-city-murals
+- category: official
+- status: confirmed
+- type: mural
+- date: 2026-11-27
+- location: Utrecht, Netherlands
+- source_name: RTV Utrecht
+- source_url: https://rtvutrecht.nl/nieuws/4123853/utrechtse-kunstenaar-ziet-zijn-werk-terug-in-miljoenenhit-gta-6
+- added: 2026-11-29
+
+Dutch 3D street artist Leon Keer, known for optical-illusion murals, says Rockstar Games commissioned him under a non-disclosure agreement to create original artworks for GTA VI, including a rooftop swimming pool scene and a carnival claw machine design. He kept the three-year project secret from friends and visitors to his Utrecht studio, sometimes covering the canvases when people came in, and only saw his work confirmed inside the finished game after launch.
 
 ## Rockstar Games and PlayStation: Grand Theft Auto VI: The Festival in Miami
 
@@ -3574,6 +3602,20 @@ Comic Con India, part of Nodwin Gaming, is holding GTA VI launch-day gatherings 
 - added: 2026-11-19
 
 Former UFC champion Conor McGregor announced on social media that his 'entire workforce team, 400 strong across countries and continents' has launch day off: 'Enjoy the game!' He did not name the businesses involved.
+
+## Cool Ideas: South African fibre provider Cool Ideas powers GTA VI rigs at rAge Nation expo
+
+- id: uno-cool-ideas-rage-nation-fibre-gta-vi-rigs
+- category: unofficial
+- status: confirmed
+- type: event
+- date: 2026-11-28
+- location: Fourways Mall, Johannesburg, South Africa
+- source_name: IOL
+- source_url: https://iol.co.za/technology/software-and-internet/2026-11-28-exclusive-post-gta-6-launch-cool-ideas-powers-rage-nation-with-custom-rigs-and-zero-lag-fibre/
+- added: 2026-11-29
+
+At the rAge Nation 2026 gaming expo at Fourways Mall in Johannesburg, fibre internet provider Cool Ideas set up a custom-built VR and racing simulator rig to show off GTA VI, with its representative Robin Roux telling IOL that stable, low-lag fibre is critical to competitive play on major releases like GTA VI. Expo visitors could also enter to win a year of Cool Ideas fibre.
 
 ## Coopérative U: Coopérative U pitches Expresso Lungo capsules for long nights of play
 
@@ -4657,6 +4699,20 @@ Wirtualnemedia.pl reports that InPost said it would make GTA VI codes for PlaySt
 - added: 2026-11-02
 
 ITV and social agency Block Report posted a mock, not legally binding contract to help households split TV time between GTA VI and telly. There is no Rockstar involvement.
+
+## Jordan Moc (realtor): Key Largo house marketed as the real-life Jason's house from GTA 6 goes on sale
+
+- id: uno-jason-house-key-largo-real-estate-listing
+- category: unofficial
+- status: rumoured
+- type: retail
+- date: 2026-11-27
+- location: Key Largo, Florida, US
+- source_name: Dexerto
+- source_url: https://www.dexerto.com/gta/you-can-now-buy-the-real-life-version-of-jasons-gta-6-house-3431602/
+- added: 2026-11-29
+
+A two-bedroom house on stilts in Key Largo, Florida, built in 1971, went on sale for $739,000 through realtor Jordan Moc, marketed on social media as the house that inspired Jason's home in GTA VI. Dexerto reports the real house, like the in-game one, is painted blue, sits on stilts and has a boat and water access in the yard, though it has two bedrooms and concrete steps rather than the game's one bedroom and wooden steps. Rockstar Games has not confirmed or denied the connection, and other GTA VI map researchers cited by iXBT Games say they believe the in-game house is actually based on a different, unrelated property.
 
 ## JBL: JBL gaming headset in Vice City setting
 
