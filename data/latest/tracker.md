@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-11-29"
-entries: 510
+snapshot: "2026-11-30"
+entries: 512
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 29 Nov 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 30 Nov 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 29 Nov 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 30 Nov 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1195,8 +1195,9 @@ Basketball side whose cap Dre'Quan wears in Trailer 2, with its logo on the Saha
 - source_name: Business Insider (via AOL)
 - source_url: https://www.aol.com/articles/rydeme-sahara-whatup-gta-6-192437000.html
 - added: 2026-11-22
+- updated: 2026-11-28
 
-Phone app that scans vehicles to show a car's type, security features and whether it has a tracker. Business Insider calls it vaguely Carvana-ish; Rockstar has not explained the name.
+Phone app that scans vehicles to show a car's type, security features and whether it has a tracker. Business Insider calls it vaguely Carvana-ish; Rockstar has not explained the name. Billboard, 24 Nov 2026, also describes using the WAiNK app to scan four posters in North Vice City to unlock the radio station The Sniper of La Perle.
 
 ## Watkins Auto Parts
 
@@ -1339,7 +1340,7 @@ Andrew, a Miami skate shop, released a limited 20-piece GTA VI capsule of jacket
 - added: 2026-11-02
 - updated: 2026-11-23
 
-Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto.
+Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. GTA BOOM reports the album debuted at number 1 on the Billboard 200 (chart dated 29 November), with about 150,000 equivalent album units in its first week, the first video game soundtrack ever to top that chart (the previous best, BTS World: Original Soundtrack, peaked at number 26 in 2019); it also led Australia's ARIA albums chart and the UK compilations chart. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto.
 
 ## Atlantic Records / Rockstar Games: Deluxe edition of GTA VI: The Album adds 23 original songs
 
@@ -1391,11 +1392,12 @@ My Best Buy Plus and Total members get 10% back in rewards on GTA VI pre-orders 
 - type: retail
 - date: 2026-09-17
 - location: Online and retail (mainly US)
-- source_name: Gematsu
-- source_url: https://www.gematsu.com/2026/09/grand-theft-auto-vi-the-album-announced
+- source_name: Official album store
+- source_url: https://www.gtavi-thealbum.com/en-gb
 - added: 2026-11-02
+- updated: 2026-11-28
 
-With the album announcement came retailer-exclusive vinyl colourways, each with new artwork, at Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target, Urban Outfitters and independent shops. A liquid-filled vinyl, a splatter vinyl and a CD jewel case were sold only via the official album site.
+With the album announcement came exclusive vinyl colourways, each with new artwork, at Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target, Urban Outfitters and independent shops. Separately, the official album store had three editions of its own, not sold by those retailers: a liquid-filled limited vinyl (two transparent magenta discs filled with blue liquid), a splatter vinyl (two transparent magenta discs with blue splatter) and a CD jewel case.
 
 ## Big Bus Tours: GTA VI-wrapped sightseeing buses
 
@@ -1745,11 +1747,12 @@ The launch trailer, released on 15 October, confirmed French duo Justice as comp
 - type: music
 - date: 2026-10-29
 - location: Global
-- source_name: GosuGamers
-- source_url: https://www.gosugamers.net/entertainment/news/79441-rockstar-announces-grand-theft-auto-vi-original-score-by-justice-launching-in-december
+- source_name: Rockstar Newswire
+- source_url: https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice
 - added: 2026-11-02
+- updated: 2026-11-28
 
-Rockstar announced Grand Theft Auto VI: Original Score by Justice, 30 tracks plus digital bonus tracks, out 11 December on streaming, CD and vinyl. The single "Pusher" with Gesaffelstein came out the same day.
+Rockstar announced Grand Theft Auto VI: Original Score, composed by Justice (Gaspard Augé and Xavier de Rosnay). It has 30 tracks plus digital bonus tracks, and comes out on 11 December 2026 on streaming, CD and vinyl. Physical editions listed by the official shop and the label include a double CD, a triple black vinyl and a limited triple crystal clear vinyl, out via Because Music, Ed Banger and Rockstar Games. The single "Pusher" with Gesaffelstein came out the same day as the announcement. Rolling Stone Canada reports an unreleased track, "My Only Vice", credits The Weeknd (Abel Tesfaye) as a performer and co-writer alongside Justice's Gaspard Augé and Xavier de Rosnay; it stays unreleased until the 11 December score album. Wealth of Geeks says a claim that the song was "game-exclusive" came from a misreported TV interview, not from Justice or Rockstar.
 
 ## Justice: Justice to play a GTA VI DJ set at Mia Mao in Paris
 
@@ -2501,7 +2504,7 @@ Rockstar sent boxes of GTA VI merch, including a pink canvas bag and stickers, t
 
 - id: off-rockstar-games-vehicles-real-life-gta-vi-cars-with-leo
 - category: official
-- status: rumoured
+- status: confirmed
 - type: installation
 - date: 2026-10
 - location: Miami, USA
@@ -2509,7 +2512,7 @@ Rockstar sent boxes of GTA VI merch, including a pink canvas bag and stickers, t
 - source_url: https://www.bloomberglinea.com/estilo-de-vida/video-autos-de-lujo-inspirados-en-gta-6-recorren-las-calles-de-miami/
 - added: 2026-11-02
 
-A convoy of customised cars styled as in-game models such as the Coquette, Cheetah and Tempesta, plus a Lamborghini in Vice Beach Police livery, was filmed in Miami around 15 and 16 October with Leonida plates. Rockstar has not commented; some reports credit West Coast Customs, but this is unconfirmed.
+A convoy of customised cars styled as in-game models such as the Coquette, Cheetah and Tempesta, plus a Lamborghini in Vice Beach Police livery, was filmed in Miami around 15 and 16 October with Leonida plates. Complex reports, citing a Rockstar press release, that Rockstar partnered with West Coast Customs to build six real cars (Grotti Cheetah, Pegassi Tempesta, Progen Emerus, Invetero Coquette, Albany Buccaneer and Albany Manana), each fabricated with traditional metalwork and CNC-machined parts, with plates and plate frames reading "VI", "West Coast Customs" and the Rockstar logo. West Coast Customs built a real-life Banshee for GTA V in 2013.
 
 ## Rockstar Games / City of Miami Beach: "Vice Beach" sign at Lummus Park and a pink Muscle Beach
 
@@ -2609,7 +2612,7 @@ Rockstar opened a GTA VI apparel and accessories range on its online store, pric
 - source_url: https://www.llllitl.fr/2026/10/gta-vi-marketing-campaign/
 - added: 2026-11-02
 
-Pitchside LED boards at AC Milan v Inter on 31 October and a large banner at Stade de France on 30 October were reported. No primary source or official confirmation was found.
+Pitchside LED boards at AC Milan v Inter on 31 October were reported with no primary source or official confirmation. Stade de France's own LinkedIn post confirms a separate display: 9 event banners covering 2,700 square metres of Vice City artwork on the stadium's facades, facing the A1/A86 motorway interchange, up through November around GTA VI's 19 November launch. The San Siro LED boards remain unconfirmed.
 
 ## Selfridges: GTA VI pop-up opens at Selfridges London, with a £1m Grotti Cheetah
 
@@ -5183,6 +5186,20 @@ Polish snack brand Lubella spoke to players pulling all-nighters with the pun "T
 
 For the International Day for the Elimination of Violence Against Women on 25 November, the French support-centre network Maisons des femmes Restart released a 90-second film in which GTA VI's Lucia, voiced by actress Lena Hauswald, reads real sexist comments and deepfake abuse aimed at her since the game's reveal, then speaks for real women who "can't restart the game". The film, made by Studio Sérendipité, links Lucia's in-game safe house to the network's 35 support centres and invites players to share a selfie or capture of her there with #RestartPourLesFemmes. The organisation says the campaign has no link to Rockstar Games or Take-Two Interactive.
 
+## Marcus Thuram / Inter Milan: Marcus Thuram dedicates Inter goal celebration to GTA VI's Lucia
+
+- id: uno-marcus-thuram-inter-lucia-instagram-celebration
+- category: unofficial
+- status: confirmed
+- type: social post
+- date: 2026-11-28
+- location: Milan, Italy
+- source_name: Football Italia
+- source_url: https://football-italia.net/thuram-celebration-gta-vi-inter-injury-crisis/
+- added: 2026-11-30
+
+After scoring in Inter's 4-0 win over Genoa at San Siro on 28 November, France striker Marcus Thuram posted an Instagram Story reading "Lucia ❤️" and tagging Rockstar Games, linking the celebration to GTA VI's Lucia Caminos. BBC Match of the Day shared the tribute on social media the next day.
+
 ## McDonald's: McDonald's puts McDelivery inside Discord for launch week
 
 - id: uno-mcdonald-s-mcdelivery-ordering-inside-discord
@@ -5209,7 +5226,7 @@ McDonald's USA launched an 'Order McDonald's' activity on Discord 'just in time 
 - source_url: https://beebom.com/gta-6-mcdonalds-uk-meal-teaser/
 - added: 2026-11-02
 
-McDonald's UK posted an Instagram image of a McDonald's bag on a palm-tree island in Vice City-style sunset colours, and replied to fans suggesting a GTA 6 meal with 'Incredible' and an eyes emoji. No collaboration has been announced.
+McDonald's UK posted an Instagram image of a McDonald's bag on a palm-tree island in Vice City-style sunset colours, and replied to fans suggesting a GTA 6 meal with 'Incredible' and an eyes emoji. No collaboration has been announced. McDonald's UK told RockstarINTEL on 28 October that it has no plans for a GTA 6 collaboration and apologised if the post suggested one.
 
 ## McDonald's France: McDonald's France hopes to bring back Le M before GTA 7
 
@@ -6662,6 +6679,21 @@ Volvo Cars posted a car on a purple-orange, GTA-style backdrop contrasting its 9
 
 On 13 November Wendy's posted a GTA-style illustration of its red-headed mascot with gold hoop earrings, sipping from a Wendy's cup outside a restaurant against a Vice City-style backdrop, tagging artist Ravnita Rayet. The caption read "Our ride-or-dies are gonna love what we have in the works." Parade reports the post follows Wendy's own retro role-playing game, WendyQuest, earlier this month. No Rockstar deal has been announced and Wendy's has not said what it is planning. On 19 November Wendy's followed up with 'Your Next Big Heist': a DoorDash promotion giving $15 off $20+ Wendy's orders via codes dropped live in selected Twitch streamers' chats, 10am to 6pm PST, first 100 redemptions only, each code valid for 30 minutes, per DoorDash's terms page.
 
+## Whatnot: Whatnot and Kai Cenat give away 100 PS5s with GTA VI on Black Friday
+
+- id: uno-whatnot-kai-cenat-black-friday-ps5-gta-vi-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-11-27
+- location: United States (online)
+- source_name: Whatnot
+- source_url: https://blog.teamwhatnot.com/unitedstates/blackfridayweekendlive
+- added: 2026-11-29
+- updated: 2026-11-29
+
+Live shopping app Whatnot opened its Black Friday Weekend Live (27 to 30 November) with Kai Cenat giving away 100 PlayStation 5s and 100 copies of Grand Theft Auto VI in a livestream on Black Friday. NDTV reports each of the 100 winners gets a PS5 Slim Digital Edition, a $100 PlayStation gift card and a copy of GTA VI, with free entry open to US viewers aged 18 and over.
+
 ## WhatsApp (Meta): WhatsApp renames its X account 'WhatUp' after GTA VI's parody app
 
 - id: uno-whatsapp-renames-x-account-whatup
@@ -6740,8 +6772,8 @@ On 20 and 21 November Wingstop ran an instant-win draw on its self-order kiosks 
 - type: promotion
 - date: 2026-11-14
 - location: Newton Aycliffe, County Durham, UK
-- source_name: Yahoo News UK (from The Northern Echo)
-- source_url: https://uk.news.yahoo.com/county-durham-takeaway-offers-chance-132049111.html
+- source_name: The Northern Echo
+- source_url: https://www.thenorthernecho.co.uk/news/26729525.gta-6-giveaway-launched-newton-aycliffe-takeaway/
 - added: 2026-11-16
 
 Local takeaway Woodham Pizza ran a Facebook competition to win one copy of GTA VI, with entry by following, sharing and tagging friends, and the winner due to be named on 16 November.

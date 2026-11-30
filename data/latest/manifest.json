@@ -1,19 +1,19 @@
 {
  "schema_version": "1.0",
  "name": "GTA 6 Brands tracker",
- "snapshot": "2026-11-29",
- "generated_at": "2026-11-29T04:50:22+00:00",
+ "snapshot": "2026-11-30",
+ "generated_at": "2026-11-30T06:02:34+00:00",
  "source": "https://www.gta6brands.com/tracker/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
- "cite_as": "GTA 6 Brands tracker, gta6brands.com, snapshot 29 Nov 2026. https://www.gta6brands.com/data/",
+ "cite_as": "GTA 6 Brands tracker, gta6brands.com, snapshot 30 Nov 2026. https://www.gta6brands.com/data/",
  "corrections": "npc@gta6brands.com",
  "counts": {
-  "entries": 510,
+  "entries": 512,
   "official": 109,
-  "unofficial": 285,
+  "unofficial": 287,
   "in_game": 116,
-  "brands": 350,
-  "publishers": 231
+  "brands": 352,
+  "publishers": 233
  },
  "fields": [
   {
@@ -72,33 +72,33 @@
  "files": [
   {
    "name": "tracker.json",
-   "url": "https://www.gta6brands.com/data/snapshots/2026-11-29/tracker.json",
-   "bytes": 426985,
-   "sha256": "42e4b3d4f939f48d9f3372eb4418d57d6e5858fc9b28e1e0b83f3a31472ba374"
+   "url": "https://www.gta6brands.com/data/snapshots/2026-11-30/tracker.json",
+   "bytes": 430930,
+   "sha256": "f8ec1117a623befb8ee3be5defba7a39dc6b5060303f05a53241cff35babdff7"
   },
   {
    "name": "tracker.csv",
-   "url": "https://www.gta6brands.com/data/snapshots/2026-11-29/tracker.csv",
-   "bytes": 269132,
-   "sha256": "aaf8a706f616483a1fe5566add8165772c3ceda68f579c4f955a5276635f43d2"
+   "url": "https://www.gta6brands.com/data/snapshots/2026-11-30/tracker.csv",
+   "bytes": 272475,
+   "sha256": "8b0688b11d63bdb6cde2567739b4fd0ed7d53b58c8fc1403c7416d82d35632d5"
   },
   {
    "name": "tracker.md",
-   "url": "https://www.gta6brands.com/data/snapshots/2026-11-29/tracker.md",
-   "bytes": 315434,
-   "sha256": "9b2775fb971429674be4e00c50d34786ed259d3eef1c2bcc5840a2bcde0df40a"
+   "url": "https://www.gta6brands.com/data/snapshots/2026-11-30/tracker.md",
+   "bytes": 319001,
+   "sha256": "04fffef2fb948f1ae1bfa18c4bb3d647353190175ca030581f90fc63db5f2b6d"
   },
   {
    "name": "LICENSE.md",
-   "url": "https://www.gta6brands.com/data/snapshots/2026-11-29/LICENSE.md",
+   "url": "https://www.gta6brands.com/data/snapshots/2026-11-30/LICENSE.md",
    "bytes": 1027,
-   "sha256": "9fa7f07d7a0637f8f4b81ab7ea49b2f2b442022cc460211842ec36b0fc4d616e"
+   "sha256": "38936785fe0d8e5f4261ffbebc2e1d8123dfb2e3f2db94cb303885d13a89e13a"
   },
   {
    "name": "README.md",
-   "url": "https://www.gta6brands.com/data/snapshots/2026-11-29/README.md",
+   "url": "https://www.gta6brands.com/data/snapshots/2026-11-30/README.md",
    "bytes": 851,
-   "sha256": "02e30747fcdca11cd053139e02aaedf47ec877fce218116e059cb60853a404e5"
+   "sha256": "ffab474f17e3a2e7bb99f7739d99dfbb6340d154b07722313fd3b31af8fcc1c9"
   }
  ]
 }
