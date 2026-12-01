@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-11-30"
-entries: 512
+snapshot: "2026-12-01"
+entries: 515
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 30 Nov 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 1 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 30 Nov 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 1 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1338,9 +1338,9 @@ Andrew, a Miami skate shop, released a limited 20-piece GTA VI capsule of jacket
 - source_name: Rockstar Newswire
 - source_url: https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19
 - added: 2026-11-02
-- updated: 2026-11-23
+- updated: 2026-11-30
 
-Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. GTA BOOM reports the album debuted at number 1 on the Billboard 200 (chart dated 29 November), with about 150,000 equivalent album units in its first week, the first video game soundtrack ever to top that chart (the previous best, BTS World: Original Soundtrack, peaked at number 26 in 2019); it also led Australia's ARIA albums chart and the UK compilations chart. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto.
+Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. On 29 November Billboard reported the album debuted at number 1 on the Billboard 200 (chart dated 5 December) with 165,000 equivalent album units in the United States in the week ending 26 November, according to Luminate. Album sales were 85,000 of that. Billboard said it is the first game soundtrack to top the chart, or even reach the top 20. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto.
 
 ## Atlantic Records / Rockstar Games: Deluxe edition of GTA VI: The Album adds 23 original songs
 
@@ -1854,6 +1854,21 @@ The Miami HEAT Store sells a Court Culture Vice City collection in store and onl
 - updated: 2026-11-20
 
 On 2 October the HEAT announced "A Night in Vice City" for 18 November, the eve of launch, against the Milwaukee Bucks at Kaseya Center on a one-off court. On 6 November it revealed the Nike x Cactus Jack "Vice City" uniform. On the night, the HEAT played as the Vice City Heat; fans queued in the rain for the merch, $120 Vice City jerseys were limited to one per ticket, and reporter Cameron Wolfe said all the HEAT x Vice City gear sold out in under 90 minutes. Macca the Gator, from an in-game GTA VI cartoon, appeared on court. A HEAT representative later said the team sold more than $1.5 million of Vice City merchandise that evening, and the Vice City Heat beat the Bucks 137-130.
+
+## Michael's Genuine: Michael's Genuine serves a Vice City menu with Rockstar Games
+
+- id: off-michaels-genuine-vice-city-menu
+- category: official
+- status: confirmed
+- type: food and drink
+- date: 2026-11-18
+- location: Miami Design District, Miami, US
+- source_name: Miami New Times
+- source_url: https://www.miaminewtimes.com/food-drink/where-to-find-every-gta-6-restaurant-and-bar-in-south-florida-40594206/
+- added: 2026-12-01
+- updated: 2026-12-01
+
+James Beard Award-winning chef Michael Schwartz's restaurant Michael's Genuine in Miami's Design District has been running a limited-time Vice City menu as an official collaboration with Rockstar Games, available through 1 December. The menu includes a $23 Pink Flamingo vodka cocktail (hibiscus, watermelon, lime and a hint of red pepper) in a commemorative glass, $12 Key West pink shrimp empanadas, a $52 mojo short rib with yuca mash and vegetable escabeche, and $11 homemade key lime ice cream.
 
 ## NBA broadcasts: First GTA VI TV spot airs on NBA opening night
 
@@ -3958,6 +3973,21 @@ DoorDash said late-night orders in Miami rose nearly 25% on GTA VI launch night,
 
 DoorDash offered $6 off Cheesecake Factory orders of $20 or more with the code CAKEGTA6, on launch day only.
 
+## Dovy Cuisines: Belgian kitchen firm Dovy spoofs GTA VI in a Vice City ad
+
+- id: uno-dovy-cuisines-vice-city-kitchen-parody
+- category: unofficial
+- status: confirmed
+- type: video
+- date: 2026-11-30
+- location: Belgium
+- source_name: Sitegeek.fr
+- source_url: https://www.sitegeek.fr/jeux-video/gta-6-cuisiniste-belge-dovy-pub-marketing-vice-city/
+- added: 2026-12-01
+- updated: 2026-12-01
+
+Belgian kitchen manufacturer Dovy Cuisines released a parody video, 'Quand tu dois refaire une cuisine dans GTA VI' (When you have to redo a kitchen in GTA VI), that drops a car chase through Vice City before cutting to a Dovy showroom and revealing founder Donald Muylle on a sofa holding a PS5 controller, saying the firm fits real kitchens rather than game ones. The video has no Rockstar involvement and went viral among French-speaking players for its deadpan contrast between GTA VI's chaos and kitchen renovation.
+
 ## Dr.Diesel (United Breweries): "Game Series" VI beer timed to the GTA VI launch
 
 - id: uno-dr-diesel-game-series-vi-beer-for-gta-vi-launch
@@ -5380,6 +5410,21 @@ The Swiss supermarket posted an AI-made Instagram Reel styled as a trailer for a
 - added: 2026-11-20
 
 MINI posted an Instagram carousel of a MINI Cooper S Convertible against a waterfront skyline, palm trees and a pink-purple sunset, captioned "POV: you just unlocked a whole new level of always open" with the hashtag #OpenWorld, and marked the images as created using AI.
+
+## Minnesota Vikings / NFL: Vikings and Jaguars copy GTA VI's Lucia mission card
+
+- id: uno-minnesota-vikings-nfl-lucia-noise-meter
+- category: unofficial
+- status: confirmed
+- type: sports partnership
+- date: 2026-11-29
+- location: Minnesota, USA
+- source_name: IGN
+- source_url: https://www.ign.com/articles/vikings-vs-falcons-nfl-game-gta-6-graphic
+- added: 2026-11-30
+- updated: 2026-12-01
+
+During the Minnesota Vikings' home game against the Atlanta Falcons on 29 November, the stadium noise-meter graphic copied GTA VI's mission card, with a Lucia icon and the line "Lucia will appreciate this". The card asked fans to "make a ton of noise" and said, "Scream as loud as you can & make a ton of noise. The Falcons will not appreciate this". NFL writer Jason Harmon posted the graphic on 29 November; IGN and USA Today's For The Win covered it, with fans saying the Lucia icon looked AI-made. The same Sunday, the Jacksonville Jaguars shared their own version after beating Tennessee 37-20, showing Jason painting a green "W", a nod picked up on because GTA VI's Jason shares his surname, Duval, with Jacksonville's home county. There is no Rockstar deal behind either graphic.
 
 ## Modelo: Modelo's Model0% recreates GTA VI scenes: 'Real life has no restart'
 

@@ -1,7 +1,17 @@
 {
- "snapshot": "2026-11-30",
+ "snapshot": "2026-12-01",
  "note": "Built from each entry's added date and the published snapshots.",
  "changes": [
+  {
+   "date": "2026-12-01",
+   "kind": "release",
+   "text": "Snapshot 1 Dec 2026 published: CSV, JSON, Markdown and a ZIP."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "added",
+   "text": "2 entries added."
+  },
   {
    "date": "2026-11-30",
    "kind": "release",
@@ -10,7 +20,7 @@
   {
    "date": "2026-11-30",
    "kind": "added",
-   "text": "1 entry added."
+   "text": "2 entries added."
   },
   {
    "date": "2026-11-29",
