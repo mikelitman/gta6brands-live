@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-01"
-entries: 515
+snapshot: "2026-12-02"
+entries: 520
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 1 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 2 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 1 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 2 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1297,6 +1297,21 @@ New citrus soda sold in green and orange shrink-wrapped packs at Uncle Jack's Li
 - added: 2026-11-21
 
 In-game consumable covered by the IGN official strategy guide page Where to Get More Zombix and Adrenaline.
+
+## 1010 / Rockstar Games: Five Vice City murals by street artist 1010 unlock a one-off '95 Grotti Cheetah
+
+- id: off-1010-rockstar-games-vice-city-murals-grotti-cheetah
+- category: official
+- status: confirmed
+- type: mural
+- date: 2026-11-19
+- location: Vice City, Leonida (artist based in Lucerne, Switzerland)
+- source_name: GameSpot
+- source_url: https://www.gamespot.com/articles/gta-6-1010-murals-grotti-cheetah/
+- added: 2026-12-01
+- updated: 2026-12-01
+
+Lucerne street artist 1010, named by Newly Swissed as Martin Wojciechowski, created five murals hidden in Vice City. GameSpot's 27 November 2026 guide says photographing all five, after reading a missable Snapmatic post about a 1010 x Grotti collaboration, unlocks a one-off '95 Grotti Cheetah and a garage with the code 1010. The post can disappear around the midpoint of Chapter 3, at about 55% story completion. In a 28 November interview with Luzerner Zeitung, Wojciechowski called the commission surreal.
 
 ## NBA 2K27 (2K / Take-Two): NBA 2K27 confirms a Vice City Season 3 with Rockstar
 
@@ -2758,6 +2773,21 @@ Sylvie Vartan's song "Danse ta vie", released more than 40 years ago, plays on K
 - updated: 2026-11-17
 
 The Weather Channel posted six new GTA VI screenshots of weather around Leonida, saying Rockstar gave it an exclusive look at the forecast. Rockstar's Owen Shepherd said the team had to completely reimagine the in-game weather systems, which are designed to be as unpredictable as Florida's.
+
+## Tillmann Ostendarp: 'Home Now' by Tillmann Ostendarp plays on CircoLoco Records Radio
+
+- id: off-tillmann-ostendarp-home-now-circoloco-records-radio
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-11-19
+- location: Global (artist based in Zurich, Switzerland)
+- source_name: Newly Swissed
+- source_url: https://www.newlyswissed.com/gta-6-swiss-connection/
+- added: 2026-12-01
+- updated: 2026-12-01
+
+Zurich musician Tillmann Ostendarp, also known as DJ Real Madrid and the drummer of Faber, sings and plays drums on 'Home Now', a collaboration with French musicians Aline Umber and Krol. The track plays on CircoLoco Records Radio in GTA VI, where the site's radio catalogue lists it as 'Aline Umber & Krol ft. Tillmann Ostendarp - Home Now'. Newly Swissed, on 30 November 2026, reports that the four recorded the song last winter on a farm near Paris, and that it has not been released on streaming services yet, so Vice City is the only place to hear it for now.
 
 ## Tove Lo: Tove Lo releases 'Blood In Your Eyes' from GTA VI: The Album
 
@@ -4804,6 +4834,21 @@ Just Eat unveiled a limited-edition 'Stay In The Game' controller on 19 November
 
 Magazine Luiza's games retailer KaBuM! turned a space at Galeria Magalu on Avenida Paulista into 'KaBuM! City' the day before launch, with an arena for earlier GTA games, actors in character, themed giveaways and free entry. It says more than 800 people came and sales there were 567% above a normal day. There is no Rockstar deal.
 
+## KaBuM!: KaBuM! and Magalu let staff start at 11am on GTA VI launch day
+
+- id: uno-kabum-magalu-11am-launch-day-start
+- category: unofficial
+- status: confirmed
+- type: stunt
+- date: 2026-11-19
+- location: Brazil
+- source_name: Canaltech
+- source_url: https://canaltech.com.br/games/magalu-e-kabum-dao-colher-de-cha-para-funcionarios-jogarem-gta-6-no-lancamento/
+- added: 2026-12-02
+- updated: 2026-12-02
+
+Brazilian retailers KaBuM! and Magalu let staff start work at 11am Brasília time on 19 November, the day GTA VI launched, so nobody needed an excuse after playing through the night. Canaltech reports the offer came in an email from KaBuM! CEO Julio Cesar Trajano Rodrigues, who said it spared everyone fake excuses and sick notes; Anti/Hype reports the email covered Magalu's teams too. KaBuM! later posted that its staff played overnight and had a flexible start the next morning.
+
 ## Kalshi: Kalshi posts a 'BREAKING' claim about a fan renting a hotel room to play GTA 6
 
 - id: uno-kalshi-breaking-gta-6-fan-rents-hotel-room-post
@@ -4859,9 +4904,9 @@ Kerala Tourism posted a GTA-style poster reading 'Great trips ahead', swapping V
 - source_name: Mumbrella
 - source_url: https://mumbrella.com.au/kfc-stages-fake-funeral-to-give-gta-6-fans-an-excuse-to-chuck-a-sickie-944667
 - added: 2026-11-16
-- updated: 2026-11-21
+- updated: 2026-12-01
 
-KFC Australia staged a funeral on launch day, 19 November, for a fictional woman called 'Ann Alibi', born on 28 November 1997, the launch date of the original GTA. It began with a funeral invite on Instagram; when the post passed 6,000 likes, KFC unlocked free nationwide delivery for the day. Fans gathered at KFC Robina on the Gold Coast for a service led by comedian Matt Hey and got a Certificate of Attendance as their alibi, with a livestream on Instagram. Campaign Brief credits We Are Social (social) and Ogilvy PR, with Those That Do on the experience.
+KFC Australia staged a funeral on launch day, 19 November, for a fictional woman called 'Ann Alibi', born on 28 November 1997, the launch date of the original GTA. It began with a funeral invite on Instagram; when the post passed 6,000 likes, KFC unlocked free nationwide delivery for the day. Fans gathered at KFC Robina on the Gold Coast for a service led by comedian Matt Hey and got a Certificate of Attendance as their alibi, with a livestream on Instagram. Campaign Brief credits We Are Social (social) and Ogilvy PR, with Those That Do on the experience. In a 30 November Campaign Brief interview, We Are Social executive creative director Ben Clare said leave bookings for 19 November were up 30% on the same Thursday the previous year, and that the Fair Work Ombudsman had warned people that chucking a sickie could land them in trouble.
 
 ## KFC Gaming: KFC Gaming 'leaks' GTA 6 screenshots
 
@@ -5328,6 +5373,21 @@ Polish electronics chain Media Expert marked GTA VI's launch by showing how its 
 
 MediaMarkt ran 19 event days and more than 100 hours of activity in five stores in the Netherlands and Belgium from 12 to 18 November, including a game dome in Amsterdam, a vault game in Rotterdam and a wheel of fortune in Breda, plus 'Arcade City' Twitch livestreams on seven evenings. Partners included PlayStation, Samsung, Logitech, Philips and Red Bull, and Fletcher Hotels gave away an overnight stay for two on each stream. Neither source says whether this Benelux activation is a Rockstar deal.
 
+## Melee: Melee runs a GTA VI prediction-market creator competition
+
+- id: uno-melee-gta-vi-prediction-market-creator-competition
+- category: unofficial
+- status: confirmed
+- type: media campaign
+- date: 2026-11-18
+- location: Online
+- source_name: Melee (X)
+- source_url: https://x.com/meleemarkets/status/2123166249043611678
+- added: 2026-12-01
+- updated: 2026-12-01
+
+Prediction market Melee, posting as @meleemarkets on 18 November 2026, launched a week-long competition for people who create GTA VI markets on its beta site. Entrants open the GTA VI category, create markets about the game, and climb a leaderboard as others trade them; everyone started from scratch. First place won a copy of GTA VI, second to fifth won $10, sixth to 100th a GTA VI creator badge, and the top 100 traders a GTA quant badge. Only markets resolved before 25 November, 23:59 UTC, counted towards the score.
+
 ## Mercedes-Benz: Mercedes-Benz: no Carl and Bertha Benz, no auto to steal
 
 - id: uno-mercedes-benz-andrew-mytro-art-post
@@ -5761,6 +5821,21 @@ Pemex, Mexico's state oil company, illustrated one of its petrol stations among 
 - added: 2026-11-24
 
 CNA reports that Delhi-based beauty products brand Personal Touch Skincare announced 19 November as a holiday for employees in posts on social media, as GTA VI fever spilled into Indian workplaces.
+
+## Personio: Personio data shows German GTA VI launch-day leave bookings up 38%
+
+- id: uno-personio-gta-vi-launch-day-leave-data
+- category: unofficial
+- status: confirmed
+- type: digital
+- date: 2026-11-13
+- location: Germany
+- source_name: ZDFheute
+- source_url: https://www.zdfheute.de/panorama/gta-6-mehr-urlaubsantraege-100.html
+- added: 2026-12-02
+- updated: 2026-12-02
+
+Munich HR software firm Personio says German employees had booked 38% more leave for 19 November, the launch day, than on the same day in earlier years, and requests for time off in lieu of overtime were up 58%. ZDF reports the figures compare anonymised bookings with 2024 and 2025, as of 13 November, with the biggest rise in the UK, a smaller one in Switzerland and none in Spain. Rival Remote reported a similar jump worldwide.
 
 ## Philips TV (France): Philips TV France pitches Ambilight as police-chase 'gyrophares' on the walls
 
@@ -6478,9 +6553,9 @@ The gaming headset brand showed its headset on a pastel palm-tree gradient in GT
 - source_name: Shacknews
 - source_url: https://www.shacknews.com/article/151356/twitch-gta-6-ultimate-edition-code-drop-twitchcon-2026
 - added: 2026-11-14
-- updated: 2026-11-18
+- updated: 2026-12-01
 
-At the TwitchCon 2026 keynote, Twitch CEO Dan Clancy said the platform will surprise-drop digital codes for GTA VI Ultimate Edition every day from launch until the end of November. Its 'GTAVI Launch Celebration' Drops campaign runs from 18 to 30 November: six Chain badges for watching a participating stream for an hour on six separate days, six subscription badges and emotes, and a Golden Iguana badge for collecting all 12. Twitch has not said how many codes it will give away. Clancy also told Bloomberg on 12 November that Twitch has built ad technology so brands that want to be part of the GTA VI launch can keep their ads away from parts of the game they do not want to be associated with, which Dexerto reports should help streamers earn more from playing it.
+At the TwitchCon 2026 keynote, Twitch CEO Dan Clancy said the platform will surprise-drop digital codes for GTA VI Ultimate Edition every day from launch until the end of November. Its 'GTAVI Launch Celebration' Drops campaign runs from 18 to 30 November: six Chain badges for watching a participating stream for an hour on six separate days, six subscription badges and emotes, and a Golden Iguana badge for collecting all 12. Twitch has not said how many codes it will give away. Clancy also told Bloomberg on 12 November that Twitch has built ad technology so brands that want to be part of the GTA VI launch can keep their ads away from parts of the game they do not want to be associated with, which Dexerto reports should help streamers earn more from playing it. Tubefilter, on 18 November, also reported the ad-safety system, which lets brands keep ads off mature scenes in GTA VI streams. Streams Charts' first-24-hours recap puts GTA VI's Twitch peak at 3,313,371 concurrent viewers, the highest for a game category on the platform.
 
 ## Twitch: Twitch re-skins its platform in Vice City colours for GTA VI launch
 
