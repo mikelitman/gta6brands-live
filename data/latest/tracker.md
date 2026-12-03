@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-02"
-entries: 520
+snapshot: "2026-12-03"
+entries: 529
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 2 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 3 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 2 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 3 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1151,8 +1151,9 @@ Cake brand on an Ambrosia billboard in an official screenshot and on Boxville tr
 - source_name: GTA Wiki (gta.wiki)
 - source_url: https://gta.wiki/w/Uncle_Jack%27s_Liquor
 - added: 2026-11-02
+- updated: 2026-12-02
 
-'Everyone's Favorite Uncle' liquor chain that Jason and Lucia walk round and then burst into with guns drawn in Trailer 1.
+'Everyone's Favorite Uncle' liquor chain that Jason and Lucia walk round and then burst into with guns drawn in Trailer 1. From Thanksgiving 2026, a new satirical radio advert for the chain began playing in-game, in which a family gives thanks to Uncle Jack's for their holiday shopping. Game Informer, writing on 1 December 2026, said the spot had not been heard before Thanksgiving, which points to Rockstar adding time-specific radio ads after launch.
 
 ## Vapid
 
@@ -1428,6 +1429,21 @@ With the album announcement came exclusive vinyl colourways, each with new artwo
 
 Sightseeing buses wrapped in GTA VI art were reported in New York and Chicago, and in Miami along with a separate "I Love Vice City" bus. One site names Big Bus as the operator, but this has not been confirmed.
 
+## Billboard: Billboard cover story on how music became a main character in GTA VI
+
+- id: off-billboard-welcome-to-club-gta-cover-story
+- category: official
+- status: confirmed
+- type: digital
+- date: 2026-11-23
+- location: United States
+- source_name: Billboard
+- source_url: https://www.billboard.com/music/features/gta-6-radio-songs-soundtrack-justice-billboard-cover-1236386805/
+- added: 2026-11-25
+- updated: 2026-12-02
+
+Billboard's 23 November 2026 issue put Jason and Lucia on the cover, with Carl Lamarre and Katie Bain interviewing Rockstar Games and score composers Justice on how music became a main character in GTA VI.
+
 ## Burger Shot / Cluckin' Bell (Kaseya Center concessions): Real Burger Shot opens at Kaseya Center, then across Florida with Skinny Louie
 
 - id: off-burger-shot-cluckin-bell-kaseya-center-concessions
@@ -1570,6 +1586,21 @@ Discord ran a Quest that gave users one day of Nitro for watching the second GTA
 - updated: 2026-11-18
 
 Discord announced on X on 16 November a free Vice City makeover with Rockstar Games for GTA VI: a Vice City colour theme, matching app icon and Display Name Style. It is available to everyone until 13 December and to Nitro members (excluding Nitro Basic) until 20 February 2027. Datamined code under the codename "Hexagon" had pointed to the campaign beforehand.
+
+## Double (Kurt Maloo, Felix Haug): Zurich duo Double's 1985 hit lands on GTA VI's Emotion 98.3
+
+- id: off-double-captain-of-her-heart-emotion-983
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-12-02
+- location: Switzerland
+- source_name: SRF
+- source_url: https://www.srf.ch/radio-srf-3/musik/80s-hit-captain-of-her-heart-in-gta-6-laeuft-schweizer-musik
+- added: 2026-12-03
+- updated: 2026-12-03
+
+Swiss outlets report that Double's 1985 ballad "The Captain of Her Heart", which reached number 16 on the US Billboard Hot 100 and made Double the first Swiss act to crack the US Top 40, now plays on Emotion 98.3, GTA VI's 1980s soft-rock radio station. Double's Kurt Maloo said he was "more than delighted" by the inclusion, and the band has received dozens of emails from fans who discovered the song through the game. Other Swiss acts in the GTA VI soundtrack include Katseye member Manon Bannerman ("Gabriela" on Flash FM), Jimi Jules and Faber drummer Tillmann Ostendarp ("Home Now").
 
 ## Druski (Coulda Been Records): Coulda Been Records episode presented by GTA VI
 
@@ -1967,9 +1998,9 @@ Rockstar opened pre-orders on 24 September for a $399.99 collectible set themed 
 - source_name: Panini America
 - source_url: https://blog.paniniamerica.net/panini-and-rockstar-games-announce-grand-theft-auto-vi-trading-card-collection/
 - added: 2026-11-24
-- updated: 2026-11-26
+- updated: 2026-12-02
 
-On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Panini has still not announced pricing or which regions beyond the US will get the set.
+On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set.
 
 ## PlayStation: GTA VI theatre at the PlayStation booth, Tokyo Game Show 2026
 
@@ -2314,6 +2345,21 @@ A large banner of Jason and Lucia against a Vice City sunset now hangs above the
 
 Several large GTA VI billboards went up at Yonge and Dundas, with more GTA VI ads inside Bloor-Yonge subway station. A fan account counted three giant billboards at the junction.
 
+## Rockstar Games: GTA VI billboards in Times Square in October
+
+- id: off-rockstar-games-gta-vi-billboards-in-times-square-in-oct
+- category: official
+- status: rumoured
+- type: outdoor ad
+- date: 2026-10-15
+- location: Times Square, New York, USA
+- source_name: NeonBay
+- source_url: https://neonbay.gg/news/gta-6-times-square
+- added: 2026-12-02
+- updated: 2026-12-02
+
+GTA VI advertising appeared in Times Square in October 2026 in two places. On 15 October, fans shared a wide LED screen at 11 Times Square (Eighth Avenue and 42nd Street) showing the cover art with the guns edited out. By 26 October, six ad faces at Seventh Avenue and West 49th Street carried Lucia, Jason, the cover art, an "I Love Vice City" sign and the 19 November date, with the weapons left in. The artwork, date and Rockstar logo suggest Rockstar's own launch ads, but nobody has said who bought the space and Rockstar has not commented, so it is unconfirmed.
+
 ## Rockstar Games: GTA VI key art wraps the BFI IMAX in London
 
 - id: off-rockstar-games-gta-vi-key-art-wraps-the-bfi-imax-london
@@ -2328,6 +2374,21 @@ Several large GTA VI billboards went up at Yonge and Dundas, with more GTA VI ad
 - updated: 2026-11-15
 
 A photo posted on 14 November by fan account GTAonlineNews shows Jason and Lucia key art and the GTA VI logo wrapped around the glass drum of the BFI IMAX cinema at Waterloo, with Ocean branding at the base. It is seen only in social posts so far, with no news report or official confirmation of the booking.
+
+## Rockstar Games: GTA VI launch trailer on ITV1 at half-time of Spain v England
+
+- id: off-rockstar-games-gta-vi-launch-trailer-on-itv-at-spain-v-en
+- category: official
+- status: rumoured
+- type: tv
+- date: 2026-11-15
+- location: United Kingdom
+- source_name: LLLLITL
+- source_url: https://www.llllitl.fr/2026/11/gta-vi-marketing-campaign/
+- added: 2026-12-02
+- updated: 2026-12-02
+
+ITV1 showed the GTA VI launch trailer in the half-time ad break of the Spain v England match on 15 November 2026. LLLLITL reports that ITV aired it, and Forbes says Rockstar itself bought the slot, between car and betting adverts. We have found no statement from Rockstar or ITV and no viewer recording, so it is recorded as unconfirmed.
 
 ## Rockstar Games: GTA VI outdoor ads spotted in around 15 cities worldwide
 
@@ -2817,6 +2878,20 @@ Tove Lo released 'Blood In Your Eyes', the latest single from Grand Theft Auto V
 - added: 2026-11-02
 
 After its labels were approved in the US TTB database, Doral brewer Tripping Animals put Pißwasser, Patriot and No Mames Vice City on sale at its taproom and selected Miami venues in late October, with empty cans reselling on eBay for $150 to $200 a set. Neither Rockstar nor the brewery has confirmed an official licence.
+
+## Trois Couleurs: Trois Couleurs issue 227 GTA VI cover
+
+- id: off-trois-couleurs-issue-227-gta-vi-cover
+- category: official
+- status: confirmed
+- type: digital
+- date: 2026-09-02
+- location: France
+- source_name: mk2 Pro
+- source_url: https://mk2pro.com/communiques/numero-special-gta-vi-pour-troiscouleurs/
+- added: 2026-12-02
+
+Trois Couleurs issue 227, the film magazine of the French cinema chain mk2, put Grand Theft Auto VI on its cover from 2 September under the headline "Le meilleur film de l'année ?" ("The best film of the year?"). mk2 Pro said it was the only French media outlet granted a visit to Rockstar North in Edinburgh, where journalist Étienne Rouillon previewed the game and interviewed Rob Nelson, Rockstar's head of development. The issue was available in mk2 cinemas and by subscription.
 
 ## Walmart: Walmart pre-orders to come with a "surprise"
 
@@ -3603,11 +3678,26 @@ A London takeaway using a near copy of GTA's Cluckin' Bell logo, briefly taken f
 - type: stunt
 - date: 2026-11-19
 - location: Greater Toronto Area, Canada
-- source_name: LBB
-- source_url: https://lbbonline.com/news/clutch-brings-the-cars-of-gta-vi-to-the-streets-of-the-greater-toronto-area
+- source_name: Roastbrief US
+- source_url: https://roastbrief.us/clutch-bringing-gta-in-the-gta-grand-theft-auto-in-the-greater-toronto-area
 - added: 2026-11-21
 
 Canadian online car retailer Clutch and agency Courage renamed cars on its website with their in-game names at clutch.ca/gta. It also wrapped a Lamborghini and a Corvette as replicas of the game's cars and toured them around Toronto on a Clutch truck. The pitch plays on GTA standing for the Greater Toronto Area.
+
+## Colony Hotel, Ocean Drive: Scarface Cadillac on Ocean Drive given a GTA VI look
+
+- id: uno-colony-hotel-ocean-drive-scarface-cadillac-in-vice-city
+- category: unofficial
+- status: rumoured
+- type: installation
+- date: 2026-10-28
+- location: 736 Ocean Drive, Miami Beach, USA
+- source_name: Portal Viciados (photos by @samchrme)
+- source_url: https://viciados.net/gta-6/miami/en/scarface-cadillac-vice-city-ocean-drive/
+- added: 2026-12-02
+- updated: 2026-12-02
+
+The white 1963 Cadillac Series 62 convertible parked outside the Colony Hotel on Ocean Drive, a Scarface tribute car with a Tony Montana mannequin, was photographed on 28 October 2026 with GTA VI styling: two pink stripes, palm-tree VI logos, "Welcome to Vice City" lettering on the boot and a "GTA VI" number plate. It carries no Rockstar branding and we do not know who dressed it, so it is recorded as unofficial and unconfirmed. LLLLITL dates it to 1 November, but the earliest photos we found are from 28 October.
 
 ## Comcast: Comcast says GTA VI drove the biggest traffic day in its history
 
@@ -3918,6 +4008,21 @@ Devolver offered a chance to win a Steam key for its PC platformer Volvy's Adven
 - added: 2026-11-19
 
 DHL Express posted a reel of one of its riders delivering a package through a game-like city, captioned 'Preparing for an international spike in deliveries on GTA release day like...'
+
+## The Dirty Rabbit and MAD Club: Dirty Rabbit and MAD Club Vice City Halloween nights in Wynwood
+
+- id: uno-dirty-rabbit-mad-club-vice-city-halloween-nights-in-wyn
+- category: unofficial
+- status: confirmed
+- type: event
+- date: 2026-10-30
+- location: Wynwood, Miami, USA
+- source_name: Eventbrite (MAD Club)
+- source_url: https://www.eventbrite.com/e/halloween-weekend-mad-club-wynwood-tickets-2003143733831
+- added: 2026-12-02
+- updated: 2026-12-02
+
+Two Wynwood clubs, The Dirty Rabbit (151 NW 24th St) and MAD Club (55 NE 24th St), ran "Halloween Vice City Edition" nights on 30 and 31 October 2026, and MAD Club added a MADCLUB VICE CITY night on 1 November. Entry was 21+, with tickets listed from $20 on Eventbrite. The flyers carry Ketel One and Casamigos logos and no Rockstar or GTA VI logo, and Rockstar has not said it is involved. The two clubs appear to share an operator.
 
 ## Discord: Discord: 'We got an official Rockstar server before GTA 6'
 
@@ -5258,8 +5363,9 @@ Polish snack brand Lubella spoke to players pulling all-nighters with the pun "T
 - source_name: franceinfo
 - source_url: https://www.franceinfo.fr/societe/violences-faites-aux-femmes/garde-des-preuves-bloque-signale-la-maison-des-femmes-detourne-le-personnage-de-lucia-de-gta-vi_8299845.html
 - added: 2026-11-28
+- updated: 2026-12-02
 
-For the International Day for the Elimination of Violence Against Women on 25 November, the French support-centre network Maisons des femmes Restart released a 90-second film in which GTA VI's Lucia, voiced by actress Lena Hauswald, reads real sexist comments and deepfake abuse aimed at her since the game's reveal, then speaks for real women who "can't restart the game". The film, made by Studio Sérendipité, links Lucia's in-game safe house to the network's 35 support centres and invites players to share a selfie or capture of her there with #RestartPourLesFemmes. The organisation says the campaign has no link to Rockstar Games or Take-Two Interactive.
+For the International Day for the Elimination of Violence Against Women on 25 November, the French support-centre network Maisons des femmes Restart released a 90-second film in which GTA VI's Lucia, voiced by actress Lena Hauswald, reads real sexist comments and deepfake abuse aimed at her since the game's reveal, then speaks for real women who "can't restart the game". The film, made by Studio Sérendipité with creative direction by Tiampa Bamrounsavath and Nicolas Dumenil, links Lucia's in-game safe house to the network's 35 support centres and invites players to share a selfie or capture of her there with #RestartPourLesFemmes. The organisation says the campaign has no link to Rockstar Games or Take-Two Interactive.
 
 ## Marcus Thuram / Inter Milan: Marcus Thuram dedicates Inter goal celebration to GTA VI's Lucia
 
@@ -5836,6 +5942,21 @@ CNA reports that Delhi-based beauty products brand Personal Touch Skincare annou
 - updated: 2026-12-02
 
 Munich HR software firm Personio says German employees had booked 38% more leave for 19 November, the launch day, than on the same day in earlier years, and requests for time off in lieu of overtime were up 58%. ZDF reports the figures compare anonymised bookings with 2024 and 2025, as of 13 November, with the biggest rise in the UK, a smaller one in Switzerland and none in Spain. Rival Remote reported a similar jump worldwide.
+
+## PETA: PETA stages a "Dodos Rising" protest at a Wynwood Burger Shot pop-up
+
+- id: uno-peta-dodos-rising-burger-shot-wynwood-pop-up
+- category: unofficial
+- status: confirmed
+- type: stunt
+- date: 2026-12-01
+- location: Skinny Louie, 322 NW 24th St, Wynwood, Miami, US
+- source_name: PETA
+- source_url: https://www.peta.org/news/gta-vi-dodos-rising-miami/
+- added: 2026-12-03
+- updated: 2026-12-03
+
+PETA supporters protested outside a GTA VI Burger Shot pop-up restaurant at Skinny Louie, 322 NW 24th St in Wynwood, Miami, at noon on 1 December, under the banner of Dodos Rising, the animal liberation faction from GTA VI. Protesters used a prop severed cow's head, a body-painted performer as an orca and someone costumed as a chimpanzee, with signs reading "Burger Shot: Cows Don't Respawn". PETA renamed its own social media accounts to Dodos Rising for the stunt, saying the real-world action "looked like it could have been pulled straight from a Dodos Rising mission", while adding in a statement that it condemns the fictional group's "theft, shootouts, and reckless driving". No agency or production credit has been found.
 
 ## Philips TV (France): Philips TV France pitches Ambilight as police-chase 'gyrophares' on the walls
 
@@ -6527,6 +6648,21 @@ Indian travel company Tripoholic gave employees, interns and freelancers a compa
 - added: 2026-11-20
 
 Car rental marketplace Turo ran a free one-day 'Cheat Codes' event at Campbells Cove on 14 November, where players cracked a classic-style vehicle cheat code on their phones to win a featured car, including a Porsche, for seven days. A trip for two to Miami, the real city behind gaming's best-known fictional destination, worth up to AUD 14,200, was also up for grabs. B&T says it was Turo's first activation with Wieden+Kennedy Sydney.
+
+## Turtle Beach: Turtle Beach launches $25,000 "Palm Hunt" photo contest in GTA VI
+
+- id: uno-turtle-beach-palm-hunt-25000-contest
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-01
+- location: Miami and London / Online
+- source_name: Turtle Beach
+- source_url: https://www.turtlebeachpalmhunt.com/
+- added: 2026-12-02
+- updated: 2026-12-02
+
+On 1 December 2026, headset brand Turtle Beach and agency GUT New York launched Palm Hunt, a contest offering $25,000 to the player who finds the palm tree in GTA VI that most closely resembles the brand's logo. Players upload an unedited in-game screenshot to turtlebeachpalmhunt.com between 1 and 10 December 2026; the site scores each image on trunk position and curvature, frond count and angle, and overall silhouette, and professional arborist Andrew the Arborist helps choose the winner from the shortlist. The campaign is supported by mobile billboards in Miami and London, plus Miami wild postings that previewed the launch. CMO Kate Zibell said, "This moment belongs to gamers, and we wanted to be part of the experience, not an ad running beside it." Turtle Beach calls the prize the largest real-world cash prize tied to the GTA VI launch. The contest is Turtle Beach's own promotion, not a Rockstar partnership.
 
 ## Turtle Beach: Turtle Beach headset on a Vice City gradient
 
