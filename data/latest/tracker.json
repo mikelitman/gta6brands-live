@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "3 Dec 2026",
- "read_on_iso": "2026-12-03",
+ "read_on": "4 Dec 2026",
+ "read_on_iso": "2026-12-04",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 529,
+ "count": 532,
  "items": [
   {
    "id": "ing-24-7",
@@ -2614,7 +2614,7 @@
    "source_name": "Sortiraparis",
    "source_url": "https://www.sortiraparis.com/en/where-to-party-in-paris/articles/359495-gta-6-a-special-justice-dj-set-is-coming-to-paris-in-december",
    "source_lang": "en",
-   "summary": "French electronic duo Justice, who composed the Grand Theft Auto VI original score, will play a special DJ set at Mia Mao, a converted industrial hall in Paris's La Villette district, on 3 December 2026 from 11pm to 6am. The night is billed as a celebration tied to the Grand Theft Auto VI score, which Justice release as an album on 11 December 2026. Tickets, priced at 30.30 euros and sold through miamao.fr, went on sale at midday on 27 November 2026 and sold out within 60 seconds. The venue enforces a strict no-photo, no-video policy; the full line-up beyond Justice has not been announced.",
+   "summary": "French electronic duo Justice, who composed the Grand Theft Auto VI original score, played a special DJ set at Mia Mao, a converted industrial hall in Paris's La Villette district, on 3 December 2026 from 11pm to 6am. The night, billed as \"Grand Theft Auto VI: A Night With Justice\", was put on with Rockstar Games and tied to the Grand Theft Auto VI score, which Justice release as an album on 11 December 2026. Tickets, priced at 30.30 euros and sold through miamao.fr, went on sale at midday on 27 November 2026 and sold out within 60 seconds. The venue enforces a strict no-photo, no-video policy; the full line-up beyond Justice has not been announced.",
    "added": "2026-11-27",
    "updated": "2026-11-29",
    "status_label": "confirmed",
@@ -3091,6 +3091,23 @@
    "summary": "GTA BOOM reports that more than 230 US record stores, including Zia Records, Newbury Comics and Miami's Sweat Records and Technique Records, will play all 34 tracks of Grand Theft Auto VI: The Album on 18 November, a day before release. It says the events are billed as Global Listening Parties, tied to Rockstar's album partnership with Atlantic Records, and listed through a locator on the official album site. Many shops are reported to be giving out Leonida postcards, tote bags and slipmats to fans who pre-order; most events are free, some need an RSVP. Atlantic's official listening events site now lists parties on 18 November in the US, Canada, Australia, New Zealand, the UK, Germany, Poland, France, Spain, the Netherlands, Italy, South Korea and South Africa, with giveaways and an exclusive marble pink and blue vinyl to pre-order.",
    "added": "2026-11-12",
    "updated": "2026-11-12",
+   "status_label": "confirmed"
+  },
+  {
+   "id": "off-rockstar-bnf-gta-vi-design-archive",
+   "brand": "Rockstar Games / Bibliothèque nationale de France",
+   "title": "GTA VI design archive and a free exhibition join France's national library",
+   "category": "official",
+   "status": "confirmed",
+   "type": "event",
+   "date": "2026-12-03",
+   "location": "Paris, France",
+   "source_name": "Euronews",
+   "source_url": "https://www.euronews.com/culture/2026/12/03/gta-vi-design-documents-join-collections-of-frances-national-library",
+   "source_lang": "en",
+   "summary": "Rockstar Games deposited never-before-seen GTA VI design materials, including sketches and working versions of the game on a hard drive, with France's Bibliothèque nationale de France (BnF) on 3 December 2026, the first time the studio has entrusted its internal creative archive to a heritage institution. Rockstar vice-presidents Alex Hadjadj and Ivan Pavlovich handed the materials, alongside Justice's forthcoming GTA VI Original Score, to BnF director general Philippe Lonné; researchers can access the archive from early 2027. A free exhibition at MK2 Bibliothèque in Paris, run in partnership with the BnF and Rockstar, puts GTA VI material on display through 30 December 2026.",
+   "added": "2026-12-04",
+   "updated": "",
    "status_label": "confirmed"
   },
   {
@@ -3621,6 +3638,23 @@
    "status_label": "confirmed"
   },
   {
+   "id": "off-rockstar-gta-vi-gift-box-giveaway",
+   "brand": "Rockstar Games",
+   "title": "Rockstar gives away GTA VI gift boxes to fans on Reddit",
+   "category": "official",
+   "status": "confirmed",
+   "type": "promotion",
+   "date": "2026-12-03",
+   "location": "Online",
+   "source_name": "RockstarINTEL",
+   "source_url": "https://rockstarintel.com/rockstar-is-giving-away-gta-vi-gift-boxes-to-fans/",
+   "source_lang": "en",
+   "summary": "Rockstar Games is giving away ten GTA VI-branded gift boxes to fans through the official r/GTA6 subreddit, RockstarINTEL reported on 3 December 2026. Nine boxes are being given away between 5 and 10 December through giveaway posts marked with a \"GIVEAWAY\" flair, with one box already awarded; entrants can comment once per post and try again on the next giveaway if they do not win. Entrants must be 18 or over, able to receive a shipped package, and not based in China, Israel, Russia, Ukraine or Iran; winners are chosen by a raffle bot and notified publicly and by direct message.",
+   "added": "2026-12-04",
+   "updated": "",
+   "status_label": "confirmed"
+  },
+  {
    "id": "off-rockstar-leon-keer-secret-vice-city-murals",
    "brand": "Leon Keer / Rockstar Games",
    "title": "Utrecht 3D street artist reveals he secretly made artworks for GTA VI",
@@ -3666,9 +3700,9 @@
    "source_name": "GTA BOOM",
    "source_url": "https://www.gtaboom.com/the-official-gta-6-merch-collection-is-live-so-you-can-dress-like-lucia-and-jason-07d0",
    "source_lang": "",
-   "summary": "Rockstar opened a GTA VI apparel and accessories range on its online store, priced from $4.99 sticker sets up to $39.99 for a canvas tote and a Vice City Zippo lighter.",
+   "summary": "Rockstar opened a GTA VI apparel and accessories range on its online store, priced from $4.99 sticker sets up to $39.99 for a canvas tote and a Vice City Zippo lighter. On 3 December 2026 Rockstar added 31 more items, bringing much of the Selfridges London pop-up range online for the first time, including a Vice City Manatees football jersey ($69.99) that GTA BOOM reported sold out within minutes, a Starter jacket ($199.99) and a $799.99 Golden Bear Varsity Jacket. A Double-Sided Leonida Map and Cover Art Poster ships free with physical orders while stocks last.",
    "added": "2026-11-02",
-   "updated": "",
+   "updated": "2026-12-04",
    "status_label": "confirmed"
   },
   {
@@ -6278,6 +6312,24 @@
    "updated": "",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/ifood/"
+  },
+  {
+   "id": "uno-ikea-colombia-sancho-bbdo-teoria-desarmada",
+   "brand": "IKEA Colombia",
+   "title": "IKEA Colombia answers a GTA VI fan theory with \"Teoría desarmada\"",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "social post",
+   "date": "2026-12-02",
+   "location": "Colombia",
+   "source_name": "COPU",
+   "source_url": "https://copu.media/un-repartidor-de-ikea-en-gta-vi-ikea-colombia-y-sancho-bbdo-presentan-teoria-desarmada-una-jugada-con-humor-para-mostrar-lo-facil-que-es-armar-sus-muebles-en-pareja/",
+   "source_lang": "es",
+   "summary": "IKEA Colombia and its agency Sancho BBDO released a GTA VI-styled video on 2 December 2026 answering a fan theory that IKEA's assembly instructions are deliberately confusing so couples argue, break up and buy more furniture. The ad, \"Teoría desarmada\" (\"Disassembled theory\"), recreates Grand Theft Auto VI's look as an IKEA delivery person brings Jason and Lucía a LACK table in Vice City, and the pair assemble it together without conflict, closing on the line \"No relationship should end by assembling a piece of furniture.\" IKEA addressed the message to Rockstar Games directly, but the campaign is not an official collaboration with the studio.",
+   "added": "2026-12-04",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/ikea-colombia/"
   },
   {
    "id": "uno-ikea-france-frakta-cover-art",
