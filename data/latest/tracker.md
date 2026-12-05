@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-04"
-entries: 532
+snapshot: "2026-12-05"
+entries: 535
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 4 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 5 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 4 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 5 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1153,7 +1153,7 @@ Cake brand on an Ambrosia billboard in an official screenshot and on Boxville tr
 - added: 2026-11-02
 - updated: 2026-12-02
 
-'Everyone's Favorite Uncle' liquor chain that Jason and Lucia walk round and then burst into with guns drawn in Trailer 1. From Thanksgiving 2026, a new satirical radio advert for the chain began playing in-game, in which a family gives thanks to Uncle Jack's for their holiday shopping. Game Informer, writing on 1 December 2026, said the spot had not been heard before Thanksgiving, which points to Rockstar adding time-specific radio ads after launch.
+'Everyone's Favorite Uncle' liquor chain that Jason and Lucia walk round and then burst into with guns drawn in Trailer 1. From Thanksgiving 2026, a new satirical radio advert for the chain began playing on WKTT Radio in-game, in which a family gives thanks to Uncle Jack's for their holiday shopping. Game Informer, writing on 1 December 2026, said the spot had not been heard before Thanksgiving, which points to Rockstar adding time-specific radio ads after launch.
 
 ## Vapid
 
@@ -1484,8 +1484,23 @@ The official Cactus Jack shop is selling a Grand Theft Auto VI apparel range. Co
 - source_name: Nacionale
 - source_url: https://www.nacionale.com/en/articles/is-carly-rae-jepsen-run-away-with-me-in-gta-6-uk-top-40-chart
 - added: 2026-11-29
+- updated: 2026-12-05
 
-Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together."
+Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together." The song has since climbed further, to number 12 on the UK singles chart, and on 4 December 2026 Jepsen, who called herself a "late in life gamer", posted her own video playing through the mission on a PS5 she bought for her birthday.
+
+## CircoLoco Records / Rockstar Games: CircoLoco Records announces a "Vice City Dreamin'" album from GTA VI's dance radio station
+
+- id: off-circoloco-records-vice-city-dreamin-album
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-12-04
+- location: Global
+- source_name: CircoLoco Records (X)
+- source_url: https://x.com/CircolocoRecs/status/2128866921428726064
+- added: 2026-12-05
+
+CircoLoco Records, the dance-music label Rockstar Games runs with Ibiza promoters CircoLoco, announced on X on 4 December 2026 that it will release "Vice City Dreamin'", a compilation album drawn from CircoLoco Records Radio in GTA VI, in March 2027. The post includes the official debut of the single "Addicted" by Larry Latenight, out now on streaming, with Music Existence reporting further tracks from artists including Skream, Prospa, ANOTR, Jimi Jules, PAWSA and Jamback.
 
 ## City of Miami Beach / Boucher Brothers: Vice City beach chairs and umbrellas on Miami Beach
 
@@ -1811,9 +1826,23 @@ Rockstar announced Grand Theft Auto VI: Original Score, composed by Justice (Gas
 - source_name: Sortiraparis
 - source_url: https://www.sortiraparis.com/en/where-to-party-in-paris/articles/359495-gta-6-a-special-justice-dj-set-is-coming-to-paris-in-december
 - added: 2026-11-27
-- updated: 2026-11-29
+- updated: 2026-12-05
 
-French electronic duo Justice, who composed the Grand Theft Auto VI original score, played a special DJ set at Mia Mao, a converted industrial hall in Paris's La Villette district, on 3 December 2026 from 11pm to 6am. The night, billed as "Grand Theft Auto VI: A Night With Justice", was put on with Rockstar Games and tied to the Grand Theft Auto VI score, which Justice release as an album on 11 December 2026. Tickets, priced at 30.30 euros and sold through miamao.fr, went on sale at midday on 27 November 2026 and sold out within 60 seconds. The venue enforces a strict no-photo, no-video policy; the full line-up beyond Justice has not been announced.
+French electronic duo Justice, who composed the Grand Theft Auto VI original score, played a special DJ set at Mia Mao, a converted industrial hall in Paris's La Villette district, on 3 December 2026. The night, billed as "Grand Theft Auto VI: A Night With Justice", was put on with Rockstar Games and tied to the Grand Theft Auto VI score, which Justice release as an album on 11 December 2026. Tickets, priced at 30.30 euros and sold through miamao.fr, went on sale at midday on 27 November 2026 and sold out within 60 seconds. The venue enforces a strict no-photo, no-video policy. Justice took the decks from about 1.30am to 3am, playing "One Night/All Night", "D.A.N.C.E.", covers of "Hot Stuff", "Hot Together" and "Kids in America", and previewed a brand new track written for the GTA VI soundtrack, "Flower in a Hurricane", which Sortiraparis, reporting from the night, said the crowd went wild for.
+
+## Justice / The Game Awards: Justice to perform the GTA VI score live at The Game Awards 2026
+
+- id: off-justice-rockstar-game-awards-2026-live-performance
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-12-10
+- location: Global (livestreamed from The Game Awards)
+- source_name: Beebom
+- source_url: https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
+- added: 2026-12-05
+
+Geoff Keighley announced on 4 December 2026 that The Game Awards, airing free on 10 December 2026, will include a special one-night-only live performance of "The Music of Grand Theft Auto VI". Beebom reports it is the first time Justice, who scored GTA VI, will perform tracks from the GTA VI Original Score and the GTA VI Music Album live on stage, one day before the Original Score's 11 December release, with the article noting the possibility of surprise guest appearances from featured artists such as Travis Scott.
 
 ## LOVE Magazine: LOVE issue 27 GTA VI cover
 
@@ -1955,9 +1984,9 @@ Rockstar and Netflix announced on 6 August that GTA VI: An Extended Look would p
 - source_name: Culted
 - source_url: https://culted.com/sneakers/travis-scott-unveils-exclusive-gta-vi-nike-air-force-1-collaboration/
 - added: 2026-11-06
-- updated: 2026-11-26
+- updated: 2026-12-04
 
-On 5 November Travis Scott showed a black, camo and pink Air Force 1 Low with "GTA" on the midsole and six Wanted stars, saying only a few pairs were made for fans and friends. Complex confirms Travis Scott unveiled the Cactus Jack x Rockstar Games x Nike shoe on Instagram. Sneaker Bar Detroit reports the White and Black pairs release on 21 November via a SNKRS app raffle, expected at $130 each, while the multi-colour pair stays Friends and Family only, limited to 600 pairs. Citing Cactus Jack's Instagram, it adds a GTA 6 apparel collection of tees and hoodies on Nike SNKRS on 21 November at 10am ET, with more pieces on cactusjack.com from 23 November. A Cactus Jack pop-up styled as a bank vault opened at 2300 N Miami Ave in Miami from 19 to 22 November (11am to 6pm daily), selling the Air Force 1 Low, Vice City Jersey, Nike, GTA 6 and Miami Heat collections, according to Sneaker News. On 24 November at 5pm ET, Travis Scott opened a public raffle on his own website for all three Air Force 1 Lows, including the previously friends-and-family-only multi-colour "Gradient Camo" pair (limited to 600 numbered pairs): entrants play a mini-game to collect six AF1 pairs before they can enter, according to Sole Retriever.
+On 5 November Travis Scott showed a black, camo and pink Air Force 1 Low with "GTA" on the midsole and six Wanted stars, saying only a few pairs were made for fans and friends. Complex confirms Travis Scott unveiled the Cactus Jack x Rockstar Games x Nike shoe on Instagram. Sneaker Bar Detroit reports the White and Black pairs release on 21 November via a SNKRS app raffle, expected at $130 each, while the multi-colour pair stays Friends and Family only, limited to 600 pairs. Citing Cactus Jack's Instagram, it adds a GTA 6 apparel collection of tees and hoodies on Nike SNKRS on 21 November at 10am ET, with more pieces on cactusjack.com from 23 November. A Cactus Jack pop-up styled as a bank vault opened at 2300 N Miami Ave in Miami from 19 to 22 November (11am to 6pm daily), selling the Air Force 1 Low, Vice City Jersey, Nike, GTA 6 and Miami Heat collections, according to Sneaker News. On 24 November at 5pm ET, Travis Scott opened a public raffle on his own website for all three Air Force 1 Lows, including the previously friends-and-family-only multi-colour "Gradient Camo" pair (limited to 600 numbered pairs): entrants play a mini-game to collect six AF1 pairs before they can enter, according to Sole Retriever. On 3 December 2026, Grail Call reported that Nike opened a surprise SNKRS launch of the already-released Black/Fire Pink pair (style JJ7604-001) at $130.
 
 ## Nike / Giannis Antetokounmpo: Giannis previews a GTA VI-inspired Nike Freak 8 for the HEAT's 'A Night in Vice City'
 
@@ -1998,9 +2027,9 @@ Rockstar opened pre-orders on 24 September for a $399.99 collectible set themed 
 - source_name: Panini America
 - source_url: https://blog.paniniamerica.net/panini-and-rockstar-games-announce-grand-theft-auto-vi-trading-card-collection/
 - added: 2026-11-24
-- updated: 2026-12-02
+- updated: 2026-12-04
 
-On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set.
+On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set. On 4 December 2026, Sports Trading Cards UK listed a hobby-box pre-order at £170, with an estimated ship date of 18 December 2026. Panini America's own product page was still marked coming soon, with no price.
 
 ## PlayStation: GTA VI theatre at the PlayStation booth, Tokyo Game Show 2026
 
@@ -2184,8 +2213,9 @@ PlayStation posted on X on 10 November that Grand Theft Auto VI is the most pre-
 - source_name: Hypebeast
 - source_url: https://hypebeast.com/2026/11/rimowa-rockstar-games-exclusive-grand-theft-auto-vi-playstation-5-case
 - added: 2026-11-19
+- updated: 2026-12-04
 
-RIMOWA partnered with Rockstar Games on a special-edition case holding a custom PlayStation 5, its controllers and a copy of GTA VI. It is an exclusive Friends & Family edition and will not be sold to the public.
+RIMOWA partnered with Rockstar Games on a special-edition case holding a custom PlayStation 5, its controllers and a copy of GTA VI. It is an exclusive Friends & Family edition and will not be sold to the public. On 2 December, GTA creator TGG posted a thank-you to Rockstar Games and PlayStation for a custom kit, calling it one of the coolest things he had ever received. His photos show a black custom PlayStation 5 with palm-tree panels, a RIMOWA case, themed controllers, a copy of the game, and a Rockstar plaque marked 067/100. On 3 December, Hideo Kojima posted a thank-you for a gift; 3DM International and FluxGamer report that his kit was a white custom PlayStation 5 Pro in a RIMOWA case.
 
 ## Rockstar Games / Atlantic Records: GTA VI album listening parties in 230-plus US record stores
 
@@ -2213,8 +2243,9 @@ GTA BOOM reports that more than 230 US record stores, including Zia Records, New
 - source_name: Euronews
 - source_url: https://www.euronews.com/culture/2026/12/03/gta-vi-design-documents-join-collections-of-frances-national-library
 - added: 2026-12-04
+- updated: 2026-12-05
 
-Rockstar Games deposited never-before-seen GTA VI design materials, including sketches and working versions of the game on a hard drive, with France's Bibliothèque nationale de France (BnF) on 3 December 2026, the first time the studio has entrusted its internal creative archive to a heritage institution. Rockstar vice-presidents Alex Hadjadj and Ivan Pavlovich handed the materials, alongside Justice's forthcoming GTA VI Original Score, to BnF director general Philippe Lonné; researchers can access the archive from early 2027. A free exhibition at MK2 Bibliothèque in Paris, run in partnership with the BnF and Rockstar, puts GTA VI material on display through 30 December 2026.
+Rockstar Games deposited never-before-seen GTA VI design materials, including sketches and working versions of the game on a hard drive, with France's Bibliothèque nationale de France (BnF) on 3 December 2026, the first time the studio has entrusted its internal creative archive to a heritage institution. Rockstar vice-presidents Alex Hadjadj and Ivan Pavlovich handed the materials, alongside Justice's forthcoming GTA VI Original Score, to BnF director general Philippe Lonné; researchers can access the archive from early 2027. A free exhibition at MK2 Bibliothèque in Paris, run in partnership with the BnF and Rockstar, puts GTA VI material on display through 30 December 2026. French agency mk2 agency originated and orchestrated the partnership, including nearly 20,000 square metres of GTA VI-themed wrap on the BnF's towers.
 
 ## Rockstar Games: Key Largo's Caribbean Club styled as GTA VI's The Rusty Anchor bar
 
@@ -2530,8 +2561,9 @@ GTA VI ads ran on several large digital screens inside Westfield Centro Oberhaus
 - source_name: Pure Xbox
 - source_url: https://www.purexbox.com/news/2026/11/the-official-gta-6-map-is-now-available-to-download-for-free
 - added: 2026-11-20
+- updated: 2026-12-05
 
-With no paper map in the physical edition, Rockstar made the official GTA VI map a free download on its website on launch day, including a printable version and a large version of the cover art. A double-sided physical poster is due at the Rockstar Store shortly after launch.
+With no paper map in the physical edition, Rockstar made the official GTA VI map a free download on its website on launch day, including a printable version and a large version of the cover art. The double-sided physical poster, showing the Leonida map on one side and the game's cover art on the other, is now on sale at the Rockstar Store for 0.99 euros, or included free with any other physical order while stocks last.
 
 ## Rockstar Games: Rockstar shares GTA VI clip that recreates its own Miami car stunt
 
@@ -3033,8 +3065,9 @@ A&W Malaysia posted GTA-style characters sitting on a car bonnet outside an A&W 
 - source_name: GQ UK
 - source_url: https://www.gq-magazine.co.uk/article/adidas-samba-miami-23-11-26
 - added: 2026-11-24
+- updated: 2026-12-05
 
-GQ UK reports that adidas is releasing the Samba OG "Miami" on 5 December 2026, in icy blue with embossed palm fronds, pink details, a 305 area-code reference on the tongue and a tropical cityscape insole. GQ says it is not an official collaboration with Rockstar Games or Inter Miami, but looks like Vice City's colour palette. It goes on sale at Foot Locker and adidas, with an in-store release in Miami during Art Basel.
+GQ UK reports that adidas is releasing the Samba OG "Miami" on 5 December 2026, in icy blue with embossed palm fronds, pink details, a 305 area-code reference on the tongue and a tropical cityscape insole. GQ says it is not an official collaboration with Rockstar Games or Inter Miami, but looks like Vice City's colour palette. It goes on sale at Foot Locker and adidas, with an in-store release in Miami during Art Basel. Highsnobiety also covered the release, saying it "plays on Grand Theft Auto's Vice City colors" and noting it drops exclusively via Foot Locker's website.
 
 ## Allianz Direct: Allianz Direct sends Dackel Dieter into a 'Große Tarif Aktion' open-world game
 
@@ -6508,6 +6541,21 @@ State Farm produced a Vice City activation in Miami on 18 November, which it say
 - added: 2026-11-02
 
 SteelSeries ran a sign-up giveaway called 'The Getaway Plan', with gaming earbuds, KontrolFreek grips, GTA 6 launch copies and GTA Online cash cards as prizes. The page did not mention Rockstar and gave no dates. It has since been taken down; an archived copy from April 2025 remains.
+
+## StreamLadder: StreamLadder runs a GTA 6 content contest
+
+- id: uno-streamladder-gta-6-content-contest
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-03
+- location: Online
+- source_name: StreamLadder
+- source_url: https://x.com/StreamLadderCom/status/2128523734520656134
+- added: 2026-12-04
+- updated: 2026-12-04
+
+On 3 December 2026, clip tool StreamLadder said contest participants had generated over 35 million views creating GTA 6 content on its platform. It named Awkventurer, NosideN8 and LordR1ku as the winners of week 2, with a month off their subscription and a merch drop as the prize. The contest is StreamLadder's own promotion, not a Rockstar partnership.
 
 ## Subway: Subway renames its Miami Cubano the 'Vice City Cubano'
 
