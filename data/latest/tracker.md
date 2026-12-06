@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-05"
-entries: 535
+snapshot: "2026-12-06"
+entries: 537
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 5 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 6 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 5 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 6 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1484,9 +1484,9 @@ The official Cactus Jack shop is selling a Grand Theft Auto VI apparel range. Co
 - source_name: Nacionale
 - source_url: https://www.nacionale.com/en/articles/is-carly-rae-jepsen-run-away-with-me-in-gta-6-uk-top-40-chart
 - added: 2026-11-29
-- updated: 2026-12-05
+- updated: 2026-12-06
 
-Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together." The song has since climbed further, to number 12 on the UK singles chart, and on 4 December 2026 Jepsen, who called herself a "late in life gamer", posted her own video playing through the mission on a PS5 she bought for her birthday.
+Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together." The song has since climbed further, to number 12 on the UK singles chart, and on 4 December 2026 Jepsen, who called herself a "late in life gamer", posted her own video playing through the mission on a PS5 she bought for her birthday, posting on X: "This is so so wild. Run Away With Me on GTA6 and a new life for a song I love so dearly." Rockstar Games' official X account replied the same day quoting her lyrics, "TAKE ME TO THE FEELING", and adding "So great to have you in Vice City", turning the sync placement into a public two-way exchange between the brand and the artist.
 
 ## CircoLoco Records / Rockstar Games: CircoLoco Records announces a "Vice City Dreamin'" album from GTA VI's dance radio station
 
@@ -2027,9 +2027,9 @@ Rockstar opened pre-orders on 24 September for a $399.99 collectible set themed 
 - source_name: Panini America
 - source_url: https://blog.paniniamerica.net/panini-and-rockstar-games-announce-grand-theft-auto-vi-trading-card-collection/
 - added: 2026-11-24
-- updated: 2026-12-04
+- updated: 2026-12-06
 
-On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set. On 4 December 2026, Sports Trading Cards UK listed a hobby-box pre-order at £170, with an estimated ship date of 18 December 2026. Panini America's own product page was still marked coming soon, with no price.
+On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set. On 4 December 2026, Sports Trading Cards UK listed a hobby-box pre-order at £170, with an estimated ship date of 18 December 2026. Panini America's own product page was still marked coming soon, with no price. GameStop opened pre-orders for the hobby box on 4 December 2026 at $299.99, with an estimated release date of 18 December 2026 that Panini says may still change.
 
 ## PlayStation: GTA VI theatre at the PlayStation booth, Tokyo Game Show 2026
 
@@ -2751,6 +2751,21 @@ Rockstar and PlayStation staged a one-day music festival at Mana Wynwood in Miam
 - updated: 2026-12-04
 
 Rockstar opened a GTA VI apparel and accessories range on its online store, priced from $4.99 sticker sets up to $39.99 for a canvas tote and a Vice City Zippo lighter. On 3 December 2026 Rockstar added 31 more items, bringing much of the Selfridges London pop-up range online for the first time, including a Vice City Manatees football jersey ($69.99) that GTA BOOM reported sold out within minutes, a Starter jacket ($199.99) and a $799.99 Golden Bear Varsity Jacket. A Double-Sided Leonida Map and Cover Art Poster ships free with physical orders while stocks last.
+
+## Rupa Biswas: Rupa Biswas's 1982 Bengali disco track gets a new version after its GTA VI soundtrack revival
+
+- id: off-rupa-biswas-aaj-shanibar-gta-vi-worldwide-fm-revival
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-12-05
+- location: India / Global
+- source_name: ETV Bharat
+- source_url: https://www.etvbharat.com/en/entertainment/sunidhi-chauhan-recreates-rupa-biswas-classic-song-aaj-shanibar-with-karan-kanchan-amid-gta-vi-buzz-enn26120503745
+- added: 2026-12-06
+- updated: 2026-12-06
+
+Rupa Biswas's 1982 Bengali disco track "Aaj Shanibar", which plays on Worldwide FM in GTA VI, has been given a new recording after the game introduced it to a new audience. Singer Sunidhi Chauhan and producer Karan Kanchan released "Shanibar", a future-funk reworking of the original, on streaming platforms through Dreamachine Records on 5 December 2026, as the second single from the soundtrack of the upcoming animated series Deerdost. Kanchan said the team had started work on the cover before anyone knew about the GTA VI placement, adding "seeing Rupaji finally get her flowers means a lot". Chauhan called the original "such an iconic track". "Aaj Shanibar" originally featured on Biswas's 1982 album Disco Jazz, recorded in Calgary with sarod player Ustad Aashish Khan, and was reissued by Numero Group in 2019 before its GTA VI placement.
 
 ## San Siro / Stade de France: Stadium ads at Milan derby and Stade de France
 
@@ -4227,7 +4242,7 @@ Durex India marked the GTA VI launch with an Instagram post joking that the game
 
 Wirtualnemedia.pl reports that Polish energy drink brand Dzik posted a handwritten-style note pinned to a board saying its scheduled post had made way for playing. The joke also reminded followers of its drinks, shown on a graphic in tropical colours.
 
-## E11EVEN Miami: E11EVEN becomes NINE1NINE for one night
+## E11EVEN Miami: E11EVEN becomes NINE1NINE for a month-long Vice City takeover
 
 - id: uno-e11even-e11even-becomes-nine1nine-for-one-night
 - category: unofficial
@@ -4239,7 +4254,7 @@ Wirtualnemedia.pl reports that Polish energy drink brand Dzik posted a handwritt
 - source_url: https://www.gtaboom.com/miami-club-will-transform-into-gta-6-night-club-nine1nine-on-november-6-10c7
 - added: 2026-11-02
 
-The Miami nightclub that GTA VI's NINE1NINE parodies is rebranding as "NINE1NINE Vice City" for one night, with Flo Rida headlining. It is the club's own promotion, not a Rockstar event.
+The Miami nightclub that GTA VI's NINE1NINE parodies rebranded as "NINE1NINE" for a month-long takeover running 6 November to 6 December 2026, not just the opening night. E11EVEN's own signage and branding across the property were reimagined as NINE1NINE, with real-world versions of GTA VI's cars on display. The grand opening on 6 November was headlined by Flo Rida, and the club held a further GTA VI launch party on 20 November. Limited-edition E11EVEN x NINE1NINE hats and other merchandise were sold at the venue and online throughout. E11EVEN co-founder Dennis DeGori said: "E11EVEN was born in Miami, so there's something especially meaningful about seeing our city's nightlife reflected in the world of Grand Theft Auto VI's Vice City." It is the club's own promotion, not a Rockstar event.
 
 ## EA Sports: Madden NFL 27 begs players not to delete it to make room for GTA 6
 
@@ -6854,6 +6869,21 @@ Uber Eats had its own billboard on Gneisenaustrasse in Berlin-Kreuzberg covered 
 - added: 2026-11-23
 
 Uber Eats offered $10 off orders of $20 or more with the code ONAMISSION, which it said was for GTA VI's launch day.
+
+## Uncle Jack's Steakhouse: Uncle Jack's Steakhouse adds a GTA VI menu after a name match with the game's fictional liquor store
+
+- id: uno-uncle-jacks-steakhouse-gta6-menu
+- category: unofficial
+- status: confirmed
+- type: food and drink
+- date: 2026-12-05
+- location: Manhattan and Queens, New York, US
+- source_name: New York Post
+- source_url: https://nypost.com/2026/12/05/us-news/nyc-uncle-jacks-steakhouse-cashes-in-on-gta-6-frenzy/
+- added: 2026-12-06
+- updated: 2026-12-06
+
+New York restaurateur Willie Degel has added three GTA VI-themed items to the menu at his Uncle Jack's Steakhouse locations in Manhattan and Queens, after fans noticed the real steakhouse shares its name with Uncle Jack's Liquor, the store Jason and Lucia rob early in the game. Degel added a "Nitrous Oxide Espresso Martini" (tequila, coffee liqueur and espresso finished with a coconut creme nitrous energy espresso blend, "for when the heist runs all night"), "Six Star Shrimp" (six crispy fried shrimp in a house spicy sauce, which he calls "sweet, spicy and dangerous, just like Lucia") and a "Stripper Steak", a 16-ounce centre-cut Prime New York strip. He is keeping the menu's in-joke "cheat code" secret so customers interact with staff to guess it. Degel told the New York Post he calls the move "piggy-backing": "When something's hot, you jump on it and ride the wave." His children Elissa, 23, and Dylan, 25, now run the restaurant's social media and keep him up to date on the game.
 
 ## Uncle Roger: Uncle Roger prescribes fried rice for 'GTA flu'
 
