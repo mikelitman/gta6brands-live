@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-06"
-entries: 537
+snapshot: "2026-12-07"
+entries: 539
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 6 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 7 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 6 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 7 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1677,15 +1677,16 @@ Pitchside LED boards at Spotify Camp Nou showed the GTA VI logo and "Coming Nove
 
 - id: off-freebee-freebee-electric-shuttles-in-game-liveries
 - category: official
-- status: rumoured
+- status: confirmed
 - type: outdoor ad
-- date: 2026-10
+- date: 2026-10-15
 - location: Miami, USA
-- source_name: LLLLITL
-- source_url: https://www.llllitl.fr/2026/10/gta-vi-marketing-campaign/
+- source_name: GTANotes
+- source_url: https://gtanotes.com/en/news/gta-6-freebee-vice-city-cart/
 - added: 2026-11-02
+- updated: 2026-12-06
 
-About 20 Freebee electric vans and cars were reported wrapped in Weazel News and Vice City liveries, running until 7 January 2027. No primary source or official confirmation was found.
+Freebee says 20 wrapped vehicles in GTA 6 liveries ran in six Miami areas from 15 October 2026 to 7 January 2027: six in Downtown Miami, four in Miami Gardens, four in South Beach, and two each at the University of Miami, Florida International University and Wynwood, with Welcome to Vice City, Vice City Manatees and Weazel News wraps. Freebee said it was not told the campaign's purpose. Rockstar has not confirmed.
 
 ## Game Informer: Game Informer 14-page GTA VI cover story
 
@@ -2561,9 +2562,9 @@ GTA VI ads ran on several large digital screens inside Westfield Centro Oberhaus
 - source_name: Pure Xbox
 - source_url: https://www.purexbox.com/news/2026/11/the-official-gta-6-map-is-now-available-to-download-for-free
 - added: 2026-11-20
-- updated: 2026-12-05
+- updated: 2026-12-07
 
-With no paper map in the physical edition, Rockstar made the official GTA VI map a free download on its website on launch day, including a printable version and a large version of the cover art. The double-sided physical poster, showing the Leonida map on one side and the game's cover art on the other, is now on sale at the Rockstar Store for 0.99 euros, or included free with any other physical order while stocks last.
+With no paper map in the physical edition, Rockstar made the official GTA VI map a free download on its website on launch day, including a printable version and a large version of the cover art. The double-sided physical poster, showing the Leonida map on one side and the game's cover art on the other, is now on sale at the Rockstar Store for 0.99 euros, or included free with any other physical order while stocks last. As of early December, Rockstar is giving the poster away free with any physical order on its store, following a 3 December merch drop, and is telling shoppers to order before 17 December to arrive before Christmas.
 
 ## Rockstar Games: Rockstar shares GTA VI clip that recreates its own Miami car stunt
 
@@ -2945,15 +2946,16 @@ Tove Lo released 'Blood In Your Eyes', the latest single from Grand Theft Auto V
 
 - id: off-tripping-animals-brewing-pisswasser-patriot-and-no-mame
 - category: official
-- status: rumoured
+- status: confirmed
 - type: food and drink
-- date: 2026-10
+- date: 2026-10-30
 - location: Doral (Miami), USA
-- source_name: Resell Calendar
-- source_url: https://resellcalendar.com/news/news/tripping-animals-gta-6-beer-patriot-pisswasser-no-mames/
+- source_name: GTA6Wire
+- source_url: https://gta6wire.net/news/gta-6-beer
 - added: 2026-11-02
+- updated: 2026-12-06
 
-After its labels were approved in the US TTB database, Doral brewer Tripping Animals put Pißwasser, Patriot and No Mames Vice City on sale at its taproom and selected Miami venues in late October, with empty cans reselling on eBay for $150 to $200 a set. Neither Rockstar nor the brewery has confirmed an official licence.
+Tripping Animals Brewing put Pißwasser, Patriot and No Mames Vice City on sale in cans at its Doral taproom and selected Miami venues from 30 October, according to GTA6Wire, which cites the brewery's own 30 October Instagram post. Rockstar has not confirmed a licence.
 
 ## Trois Couleurs: Trois Couleurs issue 227 GTA VI cover
 
@@ -3232,11 +3234,12 @@ Little Havana parlour Azucar Ice Cream has a limited-edition 'Coconut 305' flavo
 - type: outdoor ad
 - date: 2026-11
 - location: UK
-- source_name: LBB
-- source_url: https://lbbonline.com/news/Grand-theft-auto-vi-global-brands-marketing-round-up-news-list
+- source_name: Famous Campaigns
+- source_url: https://www.famouscampaigns.com/2026/11/everyone-wants-a-piece-of-gta-brands-join-the-heist/
 - added: 2026-11-24
+- updated: 2026-12-06
 
-LBB reports that B&Q ran an outdoor billboard from Leo UK with its heritage tagline spray-painted with "for lucia", a nod to Jason fixing up the house for Lucia in the game. It was shared on B&Q's Instagram with a caption asking followers to explain the vandalism, and the creative uses models with power drills and paint cans in a loading-screen style. LBB says it was a hit in the comments.
+B&Q and agency Leo UK posted on Instagram a B&Q billboard with its heritage tagline sprayed over with "for lucia", a nod to Jason doing up the house before Lucia moves in early in the game. The caption plays dumb and asks fans to explain the vandalism.
 
 ## BambooHR: HR platform publishes GTA 6 PTO spike data
 
@@ -3534,19 +3537,20 @@ Burger King Romania posted a GTA-style illustration of a couple with a "wanted" 
 
 Burger King España showed its signature burger in GTA VI art style, a nod to the in-game Burger Shot. A commenter quoted by Creative Bloq called the brand a parasite.
 
-## Burger Motorsports: Car tuning firm pauses operations for GTA 6 launch day
+## Burger Motorsports: Car tuning firm said its launch-day pause was a joke
 
 - id: uno-burger-motorsports-car-tuning-firm-pauses-operations-for
 - category: unofficial
-- status: rumoured
+- status: confirmed
 - type: stunt
-- date: 2026-06
+- date: 2026-06-18
 - location: USA
-- source_name: Push Square
-- source_url: https://www.pushsquare.com/news/2026/06/this-business-is-observing-a-day-off-for-gta-6-launch-and-it-wont-be-the-only-one
+- source_name: EntertainmentNews.com
+- source_url: https://www.entertainmentnews.com/news/2026-06-18-burger-motorsports-pauses-operations-ahead-of-grand-theft-auto-vi-release-day-later-clarifies-it-was-a-joke
 - added: 2026-11-02
+- updated: 2026-12-06
 
-The US car tuning parts maker posted a memo announcing a company-wide pause on 19 November because many staff had asked for the day off. Push Square and Gfinity reported it as a real closure, but GTA Intel later reported the company said it was a joke and was not actually shutting down; we could not see the company's own statement.
+Burger Motorsports posted a memo in June announcing a company-wide pause on 19 November. In a statement to The California Post, later reported by EntertainmentNews.com, the company said the post was a tongue-in-cheek nod to GTA 6 and that it was operating normally, with usual order processing and support. Push Square and Gfinity had earlier reported it as a real closure.
 
 ## BYD Auto Europe: BYD Auto Europe restyles the GTA cover as 'Build Your Dreams'
 
@@ -4284,19 +4288,20 @@ With GTA VI taking 212GB on PS5, EA Sports added a GTA-style message inside Madd
 
 EDINO Group, a Russian construction and development holding, is giving an extra paid day off on 19 November by order of the CEO, but only to employees who bought an official copy for PlayStation 5 or Xbox Series X|S. Staff had to email proof of purchase by 17:00 on 18 November. Client viewings and meetings stayed scheduled. Posted by the company on vc.ru.
 
-## Edison Motors: Canadian firm Edison Motors to shut for two days for GTA 6
+## Edison Motors: Canadian firm Edison Motors announced a two-day pause for GTA 6
 
 - id: uno-edison-motors-canadian-firm-edison-motors-to-shut-for-tw
 - category: unofficial
-- status: rumoured
+- status: confirmed
 - type: stunt
-- date: 2026-06
+- date: 2026-06-29
 - location: Canada
-- source_name: iXBT Games
-- source_url: https://ixbt.games/en/news/2026/06/29/iz-za-gta-vi-zakroetsia-kanadskii-zavod-sotrudniki-sobiraiutsia-igrat-v-novinku.html
+- source_name: EGW News
+- source_url: https://egw.news/gaming/news/35812/edison-motors-announced-a-two-day-break-on-novembe-Xbk8M6uTi
 - added: 2026-11-02
+- updated: 2026-12-06
 
-Edison Motors told staff it would suspend operations on 19 and 20 November 2026, citing leave requests and saying some employees would be doing important research in Vice City. Reported by iXBT Games; we could not find the company's own post.
+EGW News published a statement it attributes to Edison Motors CEO Chace Barber, announcing a company-wide pause on 19 and 20 November 2026 after leave requests, with a playful line about staff "conducting important research in Vice City". We have not opened the company's own post.
 
 ## Einstein Bros. Bagels: Einstein Bros. sells a $5 'All-Nighter' sandwich for the morning after
 
@@ -4455,6 +4460,20 @@ The Fédération française de golf filmed a golf cart round with a GTA-style in
 
 Firefox posted a before-and-after of its mascot from the GTA V era to now: 'We got a glow up too, more fire, more fox (and before GTA 6).'
 
+## Flair Studio: Flair Studio designs a concept Vice City FC football kit
+
+- id: uno-flair-studio-vice-city-fc-concept-kit
+- category: unofficial
+- status: confirmed
+- type: digital
+- date: 2026-11-19
+- location: France
+- source_name: Footpack
+- source_url: https://www.footpack.fr/243048-gta-vi-vice-city-fc-maillot-foot
+- added: 2026-12-07
+
+French creative studio Flair Studio, founded by Quentin Fèvre and Dylan Rosain-Bach, designed Vice City FC, a concept football kit and crest for an imaginary club built around GTA VI's Vice City. The kit has black and turquoise stripes with a pink collar and cuffs, a crest using Vice City's logo typography with a palm tree, sunset and "Est. 1986", and lists the Rockstar Games logo as main sponsor alongside a Nike swoosh, though the article says neither Rockstar nor Nike took part in the project. Flair Studio also picked an "All-Star XI" of iconic GTA characters, including Tommy Vercetti at number 10.
+
 ## Ford: Ford posts its Bronco, Ranger and Puma in game-like scenes
 
 - id: uno-ford-bronco-ranger-puma-game-like-scenes
@@ -4579,6 +4598,7 @@ UAE games retailer Geekay announced midnight launch events across its Dubai stor
 - source_name: STT Info (Gigantti press release)
 - source_url: https://www.sttinfo.fi/tiedote/72408572/gta-vi-lahestyy-gigantin-pelirauhasopimus-pelastaa-kodit-riidoilta?lang=fi
 - added: 2026-11-10
+- updated: 2026-12-06
 
 Finnish electronics retailer Gigantti published printable contracts for households to agree GTA VI play time: release day (Easy), release week (Normal) or a month in return for favours like chores (Hard). Uploading a signed contract gives a 10% code on regular-priced gaming accessories and entry into a draw for a PS5 Slim and GTA VI, until 15 November; Gigantti says Rockstar, Take-Two and Sony are not involved.
 
@@ -4702,11 +4722,12 @@ Heineken put a GTA spin on its responsible-drinking message with an Instagram po
 - type: outdoor ad
 - date: 2026-11-19
 - location: Miami, USA
-- source_name: LBB
-- source_url: https://lbbonline.com/news/heineken-miami-vice-city-bar-crawl
+- source_name: Media Marketing
+- source_url: https://www.media-marketing.com/en/news/heineken-invites-gta-vi-players-to-visit-the-real-miami-instead-of-vice-city/
 - added: 2026-11-21
+- updated: 2026-12-06
 
-Heineken USA and agency LePub New York put digital outdoor ads outside Miami venues that inspired in-game locations, including Clevelander South Beach, Hotel Victor and Hotel Breakwater. Lines include 'Your next waypoint is a real bar'. On 19 November from 7 to 9pm Heineken invited gamers to have a beer on it at those venues.
+Heineken and agency LePub New York put digital outdoor ads near Miami venues that inspired in-game locations, including Clevelander South Beach, Hotel Victor and Hotel Breakwater. Lines include 'Your next waypoint is a real bar'. On 19 November, release day, Heineken invited gamers to have a beer on it at real-life locations in Miami.
 
 ## Heinz: Heinz makes real bottles of GTA VI's 'GORGE' ketchup
 
@@ -4719,8 +4740,9 @@ Heineken USA and agency LePub New York put digital outdoor ads outside Miami ven
 - source_name: Parade (via The Wenatchee World)
 - source_url: https://www.wenatcheeworld.com/arena/lifestyle_entertainment/heinz-is-turning-a-gta-6-easter-egg-into-real-ketchup-bottles-and-fans-can/article_35b93681-5b0c-524c-823c-27c57dfefd08.html
 - added: 2026-11-20
+- updated: 2026-12-06
 
-After players spotted a familiar-looking condiment called GORGE in GTA VI footage, Heinz brought the fictional bottle into the real world as a limited-edition collectible filled with classic Heinz ketchup. It is a limited-time giveaway that fans can enter to win, not a product on sale.
+After players spotted a familiar-looking condiment called GORGE in GTA VI footage, Heinz brought the fictional bottle into the real world as a limited-edition collectible filled with classic Heinz ketchup. It is a limited-time giveaway that fans can enter to win, not a product on sale. It is a Heinz promotion, not a Rockstar deal.
 
 ## Huggies: Huggies: 'Protection for the Biggest Releases'
 
@@ -5178,15 +5200,16 @@ Because physical GTA VI boxes hold only a download code, KFC Spain's 'The Replac
 
 - id: uno-kfc-uk-cluck-n-bell-cadillac-delivery-in-london
 - category: unofficial
-- status: rumoured
+- status: confirmed
 - type: promotion
 - date: 2026-11-19
 - location: London, UK
-- source_name: Dexerto
-- source_url: https://www.dexerto.com/food/kfc-brings-gta-inspired-cluck-n-bell-to-life-with-delivery-car-straight-out-of-gta-6-3428986/
+- source_name: Verge Magazine
+- source_url: https://vergemagazine.co.uk/kfc-launches-cluck-n-bell-gaming-feast-with-pink-cadillac-deliveries-to-celebrate-gta-6/
 - added: 2026-11-18
+- updated: 2026-12-06
 
-Dexerto reports that KFC UK and Ireland announced 'Cluck n' Bell', a nod to GTA's Cluckin' Bell, on 17 November: on 19 November a hot pink 1959 Cadillac convertible with Cluck n' Bell branding will deliver a 'one-handed gaming feast' to a limited number of competition winners in London. Entry is via a KFC competition form for London residents aged 18 and over. It is not an official Rockstar collaboration, and we have not seen KFC's own post.
+Verge Magazine reports that KFC UK announced Cluck N' Bell, a one-handed gaming feast, on 17 November: on 19 November a hot pink 1959 Cadillac convertible would deliver KFC food to three competition winners at eligible Greater London addresses. Entry was via KFC UK's Instagram, for London residents aged 18 and over. It is a KFC promotion, not a Rockstar collaboration.
 
 ## KFC (US): KFC offers $0 delivery all GTA VI launch weekend
 
@@ -5273,6 +5296,20 @@ Lamborghini posted a Revuelto in pink, purple and blue, according to Autoblog.it
 - added: 2026-11-23
 
 Singapore's Land Transport Authority set the MRT system map next to Rockstar's map of Leonida: "If he can memorise the entire GTA6 map, he can memorise the Singapore MRT System Map."
+
+## Landing.Jobs: Landing.Jobs gives away a GTA VI PS5 copy to its Instagram followers
+
+- id: uno-landing-jobs-gta-vi-ps5-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-07
+- location: Portugal
+- source_name: HR Portugal
+- source_url: https://hrportugal.sapo.pt/hub-de-contratacao-de-talento-tecnologico-vai-oferecer-o-jogo-gta-vi/
+- added: 2026-12-07
+
+Landing.Jobs, a Portuguese tech talent recruitment hub, is giving away a copy of GTA VI for PlayStation 5 to one of its Instagram followers in a contest running from 7 to 18 December. Entrants must be 18 or over and resident in mainland Portugal, and win points by spotting hidden codes in daily clues posted to the brand's Instagram Stories, with the highest scorer across the ten challenges taking the prize.
 
 ## Lattafa India: Lattafa India plays on GTA with "Grand Theft Aroma"
 
@@ -6487,7 +6524,7 @@ Strip club chain Spearmint Rhino hired a choreographer to recreate lap dances in
 
 Specsavers teased its "biggest partnership of all time" on Instagram, then revealed it is sponsoring GTA Transport Ltd, a road haulage company in Leicester, rather than the game. Every GTA Transport driver is offered a free eye test. Specsavers' brand partnerships and sponsorships lead Neil Liddle told B&T: "It might not be the GTA partnership I originally had in mind but a deal's a deal."
 
-## Spectrum: Spectrum reportedly hides 500 hard drives in New York and LA
+## Spectrum: Spectrum hid six 500 GB SSDs in New York and six in Los Angeles
 
 - id: uno-spectrum-500-hidden-hard-drives-in-new-york-and-la
 - category: unofficial
@@ -6495,11 +6532,12 @@ Specsavers teased its "biggest partnership of all time" on Instagram, then revea
 - type: stunt
 - date: 2026-11-18
 - location: New York and Los Angeles, USA
-- source_name: Adweek
-- source_url: https://www.adweek.com/brand-marketing/6-ways-brands-are-capturing-buzz-around-gta-6s-release/
+- source_name: Marketing Herald
+- source_url: https://marketingherald.com/articles/gta-vi-launch-shatters-streaming-records-as-spectrum-heat-push-brands
 - added: 2026-11-19
+- updated: 2026-12-06
 
-Adweek reports that Spectrum is hiding 500 hard drives across New York and Los Angeles to help players with GTA VI's huge install size. No Spectrum or Charter announcement has been found, so this is reported, not confirmed. It is separate from Spectrum's free Gig Speed Lift.
+Marketing Herald reports that Spectrum ran scavenger hunts in New York and Los Angeles in launch week, handing out six 500 GB SSDs in each city (12 drives in total) to people who found the locations on GTA-style maps. No Spectrum or Charter announcement has been found, so this is reported, not confirmed. It is separate from Spectrum's free Gig Speed Lift.
 
 ## Spectrum: Free "Gig Speed Lift" to download GTA VI faster
 
@@ -7159,15 +7197,16 @@ Local takeaway Woodham Pizza ran a Facebook competition to win one copy of GTA V
 
 - id: uno-worldworthy-three-paid-days-off-for-gta-vi
 - category: unofficial
-- status: rumoured
+- status: confirmed
 - type: stunt
-- date: 2026-11-11
+- date: 2026-11-19
 - location: Tel Aviv, Israel
-- source_name: JFeed
-- source_url: https://www.jfeed.com/tech/tocmud
+- source_name: Virus
+- source_url: https://virus.hr/en/news/worldworthy-gives-its-employees-three-paid-days-off-to-play-gta-vi
 - added: 2026-11-12
+- updated: 2026-12-06
 
-Worldworthy, which publishes the Worldworthy 100 rankings, is letting staff take up to three optional paid days off from launch day with no doctor's note needed, with Shay Kleiman quoted as saying the company "decided not to fight it". Only JFeed has reported this so far and Kleiman's role is unconfirmed; there is no deal with Rockstar.
+Virus reports that Worldworthy, which publishes the Worldworthy 100 rankings, is letting staff take up to three optional paid days off from 19 November, quoting founder and editor Ivgeni Zarubinski as saying the company "decided not to fight it". JFeed had earlier attributed a similar remark to Shay Kleiman. There is no deal with Rockstar.
 
 ## x-kom: x-kom holds an overnight GTA VI launch event in Warsaw
 
