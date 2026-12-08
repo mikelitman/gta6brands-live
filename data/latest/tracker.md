@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-07"
-entries: 539
+snapshot: "2026-12-08"
+entries: 541
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 7 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 8 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 7 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 8 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1499,8 +1499,9 @@ Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski m
 - source_name: CircoLoco Records (X)
 - source_url: https://x.com/CircolocoRecs/status/2128866921428726064
 - added: 2026-12-05
+- updated: 2026-12-08
 
-CircoLoco Records, the dance-music label Rockstar Games runs with Ibiza promoters CircoLoco, announced on X on 4 December 2026 that it will release "Vice City Dreamin'", a compilation album drawn from CircoLoco Records Radio in GTA VI, in March 2027. The post includes the official debut of the single "Addicted" by Larry Latenight, out now on streaming, with Music Existence reporting further tracks from artists including Skream, Prospa, ANOTR, Jimi Jules, PAWSA and Jamback.
+CircoLoco Records, the dance-music label Rockstar Games runs with Ibiza promoters CircoLoco, announced on X on 4 December 2026 that it will release "Vice City Dreamin'", a compilation album drawn from CircoLoco Records Radio in GTA VI, in March 2027. The post includes the official debut of the single "Addicted" by Larry Latenight, out now on streaming, with Music Existence reporting further tracks from artists including Skream, Prospa, ANOTR, Jimi Jules, PAWSA and Jamback. NME reported on 7 December 2026 that the album collects all 27 tracks created for the radio station, with a press release describing it as covering "the full spectrum of dance music from CircoLoco Records' past, present, and future", and that it can now be pre-saved ahead of the March 2027 release. AllHipHop reported on 6 December 2026 that the tracklist includes Murda Beatz's first house record, "Baby" with Prospa, and that Wu-Tang Clan share the artist credit on Michael Bibi and KETTAMA's "Mystery of Raw", which samples the group's 1993 track "Da Mystery of Chessboxin'".
 
 ## City of Miami Beach / Boucher Brothers: Vice City beach chairs and umbrellas on Miami Beach
 
@@ -2896,6 +2897,20 @@ Billboards combining GTA VI artist artwork with the Spotify logo went up in Los 
 - added: 2026-11-28
 
 Sylvie Vartan's song "Danse ta vie", released more than 40 years ago, plays on Kaleidoscope, one of Vice City's in-game radio stations. Her official site says global Spotify streams rose more than 2,500% in the seven days after GTA VI's 19 November launch compared with the week before, led by France, then the US, Germany and Canada. She said it was "a complete surprise" and that she had not yet played the game herself.
+
+## Take-Two Interactive / Rockstar Games: Take-Two rules out selling GTA VI billboard ad space despite CMO frustration
+
+- id: off-take-two-no-brand-ad-space-stance
+- category: official
+- status: confirmed
+- type: media campaign
+- date: 2026-12-07
+- location: Global
+- source_name: GTA BOOM
+- source_url: https://www.gtaboom.com/ad-experts-say-rockstar-is-wasting-gta-6-billboards-on-fake-brands-c809
+- added: 2026-12-08
+
+GTA BOOM reported on 7 December 2026 that marketing podcast hosts Camille Moore and Phillip Millar, of The Art of the Brand, said advertising executives are frustrated that Rockstar Games will not sell real brand placements inside GTA VI. Moore said "there are so many CMOs that are so pissed" at being locked out of what Millar called "the most valuable advertising real estate on the planet", pointing to the paid in-game placement models used by NBA 2K and Fortnite. Take-Two Interactive chief executive Strauss Zelnick has ruled out product placement, saying "it's a fictional world and everything in it is fictional... we're not even at risk of doing brand partnerships because all the brands are made up", and that ads in a $70 to $80 game "would seem unfair".
 
 ## The Weather Channel: The Weather Channel forecasts Leonida's weather with Rockstar screenshots
 
@@ -5747,6 +5762,20 @@ Cerveza Modelo and agency GUT recreated recognisable GTA VI scenes shot for shot
 - added: 2026-11-19
 
 Mooyah is selling a limited-time 6-STAR Combo online from 19 to 29 November, a nod to the wanted-level stars. Rewards members who order it while logged in get an entry to win a PS5 Digital Edition and a GTA VI code.
+
+## MrBeast: MrBeast's 100-hour GTA VI challenge ends 43 seconds short of $166,000
+
+- id: uno-mrbeast-gta-vi-100-hour-challenge
+- category: unofficial
+- status: confirmed
+- type: video
+- date: 2026-12-05
+- location: Global
+- source_name: Dexerto
+- source_url: https://www.dexerto.com/youtube/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/
+- added: 2026-12-08
+
+MrBeast's gaming channel released a video on 5 December 2026 in which his friend Darius had 100 hours to earn money legally inside GTA VI, with MrBeast matching whatever he banked in real life for his mother's cake business. Darius built up roughly $166,000 by finding cash, selling relics, hunting deer and winning races, then faced a final twist revealed only during the video: to keep the money he had to reach a six-star wanted level and survive until the clock ran out, and his character died with 43 seconds left. MrBeast still gave Darius's mother $25,000 for her cake business and said Darius would get another shot, but ixbt.games reported that some viewers accused MrBeast of "fraud" over the late-added condition, calling it an unfair twist.
 
 ## Muzeum Narodowe w Krakowie: National Museum in Kraków turns paintings into gaming and sick-day memes
 
