@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-08"
-entries: 541
+snapshot: "2026-12-09"
+entries: 551
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 8 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 9 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 8 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 9 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1000,6 +1000,18 @@ Named as a location category on the official IGN / MapGenie GTA VI map of Leonid
 
 Named beauty salon in official Ultimate Edition material, listed by Leonidaguide as written by Rockstar.
 
+## Scooter Bros: Scooter Bros
+
+- id: ing-scooter-bros
+- category: ingame
+- status: new
+- source_name: GamesRadar
+- source_url: https://www.gamesradar.com/games/grand-theft-auto/18-years-later-gta-6-redeems-grand-theft-autos-most-annoying-meme-by-turning-it-into-something-useful/
+- added: 2026-11-26
+- updated: 2026-12-08
+
+An in-game phone app that delivers your stored car for a fee, with a courier leaving on a scooter. It can also repair cars and retrieve them from impound, and a one-time Premium upgrade, priced at $12,500, adds free daily services.
+
 ## Sessanta Nove
 
 - id: ing-sessanta-nove
@@ -1354,9 +1366,9 @@ Andrew, a Miami skate shop, released a limited 20-piece GTA VI capsule of jacket
 - source_name: Rockstar Newswire
 - source_url: https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19
 - added: 2026-11-02
-- updated: 2026-11-30
+- updated: 2026-12-08
 
-Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. On 29 November Billboard reported the album debuted at number 1 on the Billboard 200 (chart dated 5 December) with 165,000 equivalent album units in the United States in the week ending 26 November, according to Luminate. Album sales were 85,000 of that. Billboard said it is the first game soundtrack to top the chart, or even reach the top 20. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto.
+Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. On 29 November Billboard reported the album debuted at number 1 on the Billboard 200 (chart dated 5 December) with 165,000 equivalent album units in the United States in the week ending 26 November, according to Luminate. Album sales were 85,000 of that. Billboard said it is the first game soundtrack to top the chart, or even reach the top 20. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto. In the chart week of 6 to 12 December 2026, Burna Boy's "Bigger (from GTAVI: The Album)" reached No. 1 on the UK Official Afrobeats Chart, up from No. 2. On 7 December Hypebeast, citing Billboard, reported a second week at number 1 on the Billboard 200 (chart dated 12 December), with 109,000 equivalent album units in the United States in the week ending 3 December, 34% down on its debut, according to Luminate.
 
 ## Atlantic Records / Rockstar Games: Deluxe edition of GTA VI: The Album adds 23 original songs
 
@@ -1484,9 +1496,9 @@ The official Cactus Jack shop is selling a Grand Theft Auto VI apparel range. Co
 - source_name: Nacionale
 - source_url: https://www.nacionale.com/en/articles/is-carly-rae-jepsen-run-away-with-me-in-gta-6-uk-top-40-chart
 - added: 2026-11-29
-- updated: 2026-12-06
+- updated: 2026-12-09
 
-Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together." The song has since climbed further, to number 12 on the UK singles chart, and on 4 December 2026 Jepsen, who called herself a "late in life gamer", posted her own video playing through the mission on a PS5 she bought for her birthday, posting on X: "This is so so wild. Run Away With Me on GTA6 and a new life for a song I love so dearly." Rockstar Games' official X account replied the same day quoting her lyrics, "TAKE ME TO THE FEELING", and adding "So great to have you in Vice City", turning the sync placement into a public two-way exchange between the brand and the artist.
+Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together." The song has since climbed further, to number 12 on the UK singles chart, and on 4 December 2026 Jepsen, who called herself a "late in life gamer", posted her own video playing through the mission on a PS5 she bought for her birthday, posting on X: "This is so so wild. Run Away With Me on GTA6 and a new life for a song I love so dearly." Rockstar Games' official X account replied the same day quoting her lyrics, "TAKE ME TO THE FEELING", and adding "So great to have you in Vice City", turning the sync placement into a public two-way exchange between the brand and the artist. The song went on to enter the US Billboard Hot 100 for the first time, debuting at number 89, more than a decade after its 2015 release and a chart Billboard had once listed among the greatest pop songs never to reach it.
 
 ## CircoLoco Records / Rockstar Games: CircoLoco Records announces a "Vice City Dreamin'" album from GTA VI's dance radio station
 
@@ -1714,8 +1726,9 @@ Game Informer revealed a GTA VI cover for issue 382 with a 14-page story, availa
 - source_name: Gfinity Esports
 - source_url: https://www.gfinityesports.com/article/latest-gta-6-marketing-stunt-sees-rockstar-launch-vice-city-blimp
 - added: 2026-11-02
+- updated: 2026-12-08
 
-Wingfoot Three left Ohio on 12 October in a Vice City livery, heading south towards Florida. On 3 November Goodyear confirmed a blimp with "a special Grand Theft Auto VI livery created in collaboration with Rockstar Games" would fly over Homestead-Miami Speedway for NASCAR Championship Weekend, 6 to 8 November.
+Wingfoot Three left Ohio on 12 October in a Vice City livery, heading south towards Florida. On 3 November Goodyear confirmed a blimp with "a special Grand Theft Auto VI livery created in collaboration with Rockstar Games" would fly over Homestead-Miami Speedway for NASCAR Championship Weekend, 6 to 8 November. On 7 December Rockstar Games posted six photos of the blimp over South Florida on X, writing: "The Vice City Blimp, high above Leonida. Thank you @GoodyearBlimp for an amazing ride."
 
 ## Hard Rock Stadium / Miami Dolphins: "In for VI" message at Dolphins v Bengals
 
@@ -2032,6 +2045,20 @@ Rockstar opened pre-orders on 24 September for a $399.99 collectible set themed 
 - updated: 2026-12-06
 
 On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set. On 4 December 2026, Sports Trading Cards UK listed a hobby-box pre-order at £170, with an estimated ship date of 18 December 2026. Panini America's own product page was still marked coming soon, with no price. GameStop opened pre-orders for the hobby box on 4 December 2026 at $299.99, with an estimated release date of 18 December 2026 that Panini says may still change.
+
+## PlayStation: PlayStation calls GTA VI the biggest launch in PlayStation history
+
+- id: off-playstation-biggest-launch-in-playstation-history
+- category: official
+- status: confirmed
+- type: digital
+- date: 2026-11-23
+- location: Global
+- source_name: PlayStation Blog
+- source_url: https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/
+- added: 2026-11-28
+
+A PlayStation Blog post said more than 39 million unique players on PS5 logged 683 million hours (17.4 hours each on average) from 19 to 22 November, with a new PlayStation record for concurrent players. GTA VI was the first game played on 70% of new PS5s, and the most new PS5s connected in a single day since the console launched, outside the end-of-year holidays.
 
 ## PlayStation: GTA VI theatre at the PlayStation booth, Tokyo Game Show 2026
 
@@ -3038,10 +3065,11 @@ Wynwood Walls announced a partnership with Rockstar covering new murals by artis
 - date: 2026-11-10
 - location: Supported Xbox Cloud Gaming markets
 - source_name: Xbox Wire
-- source_url: https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/
+- source_url: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/
 - added: 2026-11-12
+- updated: 2026-12-09
 
-Xbox announced that owners of GTA VI can stream it through Xbox Cloud Gaming on Xbox Series X|S and Xbox One from 1am ET on 19 November, the only way to play it on Xbox One. The game must be bought separately and is not in Game Pass, and at launch it will not stream to PC, phones, TVs or browsers.
+Xbox announced that owners of GTA VI can stream it through Xbox Cloud Gaming on Xbox Series X|S and Xbox One from 1am ET on 19 November, the only way to play it on Xbox One. The game must be bought separately and is not in Game Pass, and at launch it will not stream to PC, phones, TVs or browsers. On 8 December 2026, Xbox said GTA VI can also be streamed through Xbox Cloud Gaming on select Samsung Smart TVs from 2021 onwards (via the Xbox app and a Bluetooth controller), with no console needed; players who already own the game on Xbox do not need to buy it again, and cloud playtime is included with Game Pass, purchasable as needed, or free with ads. Xbox named no new deal with Samsung.
 
 ## YouTube: YouTube reports 3.5bn+ global views of GTAVI videos on release day
 
@@ -3623,7 +3651,7 @@ Wirtualnemedia.pl reports that Canal+ commissioned illustrator Kuba Kwiatkowski 
 
 On 21 Nov, per Rolling Stone, citing Luminate.
 
-## Caviar: Caviar's gold GTA VI 'Ocean Drive' Galaxy Z Fold 8
+## Caviar: Caviar expands its GTA VI phone line into the 'Most Wanted' collection
 
 - id: uno-caviar-galaxy-z-fold-8-ocean-drive-edition
 - category: unofficial
@@ -3634,8 +3662,9 @@ On 21 Nov, per Rolling Stone, citing Luminate.
 - source_name: Android Authority
 - source_url: https://www.androidauthority.com/galaxy-z-fold-8-gta-vi-edition-3736869/
 - added: 2026-11-21
+- updated: 2026-12-09
 
-Luxury customisation brand Caviar released an Ocean Drive edition of the Samsung Galaxy Z Fold 8 series to mark the launch. It has geometric Art Deco patterns over two layers of 24K gold plating and a six-star wanted level on the back. Android Authority reports prices from $11,130 for the Fold 8 and $11,560 for the Fold 8 Ultra. It is a third-party customisation, not a Rockstar or Samsung deal.
+Luxury customisation brand Caviar released an Ocean Drive edition of the Samsung Galaxy Z Fold 8 series to mark the launch. It has geometric Art Deco patterns over two layers of 24K gold plating and a six-star wanted level on the back. Android Authority reports prices from $11,130 for the Fold 8 and $11,560 for the Fold 8 Ultra. It is a third-party customisation, not a Rockstar or Samsung deal. On 8 December 2026, SlashGear reported Caviar had expanded the range into a wider 'Most Wanted' collection, adding 'Neon Vice' and 'Gangster' editions across the iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo and Galaxy Z Fold 8 Ultra, from $11,130 to $12,840. The Gangster edition features palm-leaf engraving and a gold-plated bas-relief of a Beretta 92FS pistol; other editions use crocodile-leather backs and titanium frames. It remains a third-party customisation, not a Rockstar, Apple or Samsung deal.
 
 ## Ceres: Ceres puts 'bad advice' billboards up in Milan, 'but only in V. City'
 
@@ -4503,6 +4532,20 @@ French creative studio Flair Studio, founded by Quentin Fèvre and Dylan Rosain-
 
 Ford posted its Bronco, Ranger and Puma in game-like scenes, according to Autoblog.it. There is no Rockstar deal.
 
+## Ford Ecuador: Ford Ecuador: You Know When You See It
+
+- id: uno-ford-ecuador-you-know-when-you-see-it
+- category: unofficial
+- status: confirmed
+- type: outdoor ad
+- date: 2026-11
+- location: Ecuador
+- source_name: Ads of the World
+- source_url: https://www.adsoftheworld.com/campaigns/you-know-when-you-see-it
+- added: 2026-11-26
+
+Print and outdoor ads by BBA Ecuador that put recognisable Ford models into GTA VI-style scenes, playing on Ford-like cars showing up in the trailers with no paid placement.
+
 ## fynk: fynk writes a work leave contract for GTA 6 launch week
 
 - id: uno-fynk-gta-6-contracts-generator
@@ -4544,6 +4587,20 @@ G Fuel posted a memo on X saying customer support replies would be slower in lau
 - added: 2026-11-22
 
 G FUEL's own giveaway page and X post (21 November) offer a grand prize of a PS5 Pro, a GTA VI game copy, a limited-edition GTA VI DualSense controller and a year's supply of G FUEL. Two runners-up each get a four-tub G FUEL bundle and a GTA VI copy. Entries run 1 to 30 November, US only, 18+, with missions to complete and a crew to recruit for extra entries. There is no Rockstar deal.
+
+## G2A: G2A publishes its GTA VI sales data
+
+- id: uno-g2a-gta-vi-sales-data-press-release
+- category: unofficial
+- status: confirmed
+- type: digital
+- date: 2026-11-24
+- location: Global (Amsterdam release)
+- source_name: EIN Presswire (G2A.COM)
+- source_url: https://einpresswire.com/article/958750666/gta-vi-on-g2a-com-netflix-trailer-tripled-the-weekly-sales-pace-while-launch-week-drove-nearly-of-campaign-gmv
+- added: 2026-11-26
+
+Key marketplace G2A says launch week (16 to 22 November) made up 74% of its GTA VI sales value, with buyers in 164 countries and the UK the top market at 20%. Its figures are self-reported and not independently checked.
 
 ## GameSir: GameSir launches two GTA VI-inspired G7 Pro controllers
 
@@ -4587,6 +4644,21 @@ On GTA VI's launch eve, Ryan Cohen told Bloomberg that the move to all digital '
 - added: 2026-11-23
 
 Garagem Espetinhos, a skewer restaurant in Pindamonhangaba, worked with an iFood store manager on a launch-day combo for couples to share while playing, announced in the game's visual style. Its video got five times its usual engagement. There is no Rockstar deal.
+
+## Garmin: Garmin Argentina takes a GTA VI line into the shops
+
+- id: uno-garmin-argentina-heart-cannot-tell-it-is-a-game
+- category: unofficial
+- status: confirmed
+- type: retail
+- date: 2026-12-04
+- location: Argentina
+- source_name: TotalMedios
+- source_url: https://www.totalmedios.com/nota/66092/garmin-argentina-y-human-friendly-llevan-el-fenomeno-de-gta-vi-a-los-puntos-de-venta
+- added: 2026-12-08
+- updated: 2026-12-09
+
+Garmin Argentina and agency Human Friendly ran a GTA VI-themed smartwatch campaign ahead of Black Friday, under the line 'Por si tu corazón no distingue que es un juego' (in case your heart cannot tell it is a game). Three print pieces went up at points of sale where Garmin watches sit near PS5 consoles, backed by e-commerce banners.
 
 ## Geekay Games: GTA VI midnight launch events in Dubai
 
@@ -5354,6 +5426,20 @@ Fragrance brand Lattafa India posted a graphic reading "Grand Theft Aroma", invi
 
 Lawnkeepers Landscaping is giving its six employees Thursday off for GTA VI. Co-owner Angad Toor proposed it months ago; his father and co-owner Bal Toor told CBC the team has been working six days a week and will get together and order pizza.
 
+## LBank: LBank and SHIB offer GTA VI in an Esports Thanksgiving trading campaign
+
+- id: uno-lbank-shib-esports-thanksgiving-gta-vi-rewards
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-11-18
+- location: Global (online)
+- source_name: Chainwire
+- source_url: https://chainwire.org/2026/11/18/lbank-and-shib-team-up-for-esports-thanksgiving-campaign-featuring-150000-in-rewards/
+- added: 2026-11-26
+
+Crypto exchange LBank and SHIB launched an Esports Thanksgiving campaign, running to 4 December, using GTA VI hype as its hook. Prizes worth up to 150,000 USDT include GTA VI Ultimate Edition, a PS5 Pro and an RTX 5090.
+
 ## Le Grand Rex / Iconic Production: "Let's Play GTA VI" launch night at Le Grand Rex
 
 - id: uno-le-grand-rex-let-s-play-gta-vi-launch-night
@@ -5451,6 +5537,20 @@ Wirtualnemedia.pl reports that Linkhouse joked about employees taking time off f
 - added: 2026-11-21
 
 The London Internet Exchange said traffic at midnight was up 16.14% against the six-week average across its networks, with LINX Manchester up 41% as northern networks exchanged traffic locally. Its CEO said the launch had gone better than the Call of Duty: Modern Warfare III launch in 2023.
+
+## Little Caesars: Little Caesars builds gamers 'An Extra Set of Pizza Hands'
+
+- id: uno-little-caesars-an-extra-set-of-pizza-hands
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-11-19
+- location: USA
+- source_name: Creapills
+- source_url: https://creapills.com/little-caesars-mains-pizza-gamers-manette-20261123
+- added: 2026-11-24
+
+Little Caesars and McKinney made a one-off, neck-worn pair of fake hands that feeds a player pizza, alongside a $6 Slices-N-Stix deal with code GAMEON when you buy a 2-litre Mountain Dew (19 to 22 November). It nods to GTA VI without naming it.
 
 ## Logitech: Logitech gives its staff a day off for GTA VI launch
 
@@ -5637,6 +5737,21 @@ MediaMarkt ran 19 event days and more than 100 hours of activity in five stores 
 
 Prediction market Melee, posting as @meleemarkets on 18 November 2026, launched a week-long competition for people who create GTA VI markets on its beta site. Entrants open the GTA VI category, create markets about the game, and climb a leaderboard as others trade them; everyone started from scratch. First place won a copy of GTA VI, second to fifth won $10, sixth to 100th a GTA VI creator badge, and the top 100 traders a GTA quant badge. Only markets resolved before 25 November, 23:59 UTC, counted towards the score.
 
+## Mercado Libre: Mercado Libre's GTA VI-style trailer: some deliveries are worth years of waiting
+
+- id: uno-mercado-libre-deliveries-worth-years-of-waiting
+- category: unofficial
+- status: confirmed
+- type: video
+- date: 2026-11-20
+- location: Latin America
+- source_name: TotalMedios
+- source_url: https://www.totalmedios.com/nota/65935/mercado-libre-presenta-una-campana-inspirada-en-gta-vi-con-celebridades-streamers-y-pilotos-de-formula
+- added: 2026-12-08
+- updated: 2026-12-09
+
+Mercado Libre launched a regional campaign by Monks under the line 'Hay entregas que valen años de espera' (some deliveries are worth years of waiting). A cinematic trailer in the style of an open-world game follows a Mercado Libre courier racing to complete a delivery, with cameos and hidden coupons, across Argentina, Mexico, Brazil, Colombia, Chile, Uruguay and Peru.
+
 ## Mercedes-Benz: Mercedes-Benz: no Carl and Bertha Benz, no auto to steal
 
 - id: uno-mercedes-benz-andrew-mytro-art-post
@@ -5743,11 +5858,12 @@ During the Minnesota Vikings' home game against the Atlanta Falcons on 29 Novemb
 - type: video
 - date: 2026-11-20
 - location: Mexico
-- source_name: LBB
-- source_url: https://lbbonline.com/news/modelo-brings-responsible-drinking-to-gta
+- source_name: PRODU
+- source_url: https://www.produ.com/mercadeo/noticias/cerveza-modelo-y-gut-lanzan-grand-theft-ad/
 - added: 2026-11-21
+- updated: 2026-12-08
 
-Cerveza Modelo and agency GUT recreated recognisable GTA VI scenes shot for shot, with the same characters, wardrobe and locations, as responsible drinking ads for its zero-alcohol Model0% under the line 'Real life has no restart'. The campaign started when fans spotted a Modelo bottle in the game's trailers, according to LBB.
+Cerveza Modelo and agency GUT recreated recognisable GTA VI scenes shot for shot, with the same characters, wardrobe and locations, as responsible drinking ads for its zero-alcohol Model0% under the line 'La vida real no tiene Restart' (real life has no restart). The campaign started when fans spotted a Modelo bottle in the game's trailers, according to PRODU.
 
 ## Mooyah Burgers, Fries & Shakes: Mooyah sells a '6-STAR Combo' for GTA VI week
 
@@ -6766,6 +6882,20 @@ TIM gathered creators João Dias, Malena and Gabriel Peixinho at its concept sto
 
 Toblerone posted a game-style image of a giant bar in a car boot with the words 'Caught with 4.5kg', a nod to the wanted-level system.
 
+## Toronto Police Service: Toronto Police recruiting posts a GTA-style reel: don't wait 13 years
+
+- id: uno-toronto-police-gta-style-recruitment-reel
+- category: unofficial
+- status: confirmed
+- type: social post
+- date: 2026-11-19
+- location: Toronto, Canada
+- source_name: NOW Toronto
+- source_url: https://nowtoronto.com/news/grand-theft-auto-gta-6-ontario-police-services-reaction/
+- added: 2026-11-28
+
+On GTA VI launch day, the Toronto Police Service recruiting Instagram posted a reel cut in the game's font and sunset colours, showing officers on patrol and in training and telling viewers not to wait 13 years to make their next move. Peel and Waterloo Regional Police also posted GTA-themed warnings that day.
+
 ## Tourism New Zealand: Tourism New Zealand welcomes the 'New Zealand trick' crowd
 
 - id: uno-tourism-new-zealand-getting-gta-6-first-post
@@ -6909,7 +7039,7 @@ Mars Snacking's Twix and the Publicis Groupe OneMars team, which includes Leo UK
 
 Uber Eats France posted a mock 'official statement' on a palm-tree and pink gradient background saying 19 November is no longer a public holiday but a 'sacred' day, with meal breaks allowed between missions as long as they are delivered: 'Ne quittez pas votre partie. On s'occupe du reste.' There is no Rockstar deal.
 
-## Uber Eats Germany: Uber Eats sprays a giant graffiti billboard in Berlin for launch day
+## Uber Eats Germany: Uber Eats sprays giant GTA VI graffiti billboards from Berlin to New York
 
 - id: uno-uber-eats-germany-berlin-graffiti-billboard
 - category: unofficial
@@ -6920,8 +7050,9 @@ Uber Eats France posted a mock 'official statement' on a palm-tree and pink grad
 - source_name: Campaign Germany
 - source_url: https://campaigngermany.de/news/beitrag/4605-gta-vi-hype-uber-eats-positioniert-sich-als-erste-adresse-fuer-hungrige-gamer.html
 - added: 2026-11-23
+- updated: 2026-12-09
 
-Uber Eats had its own billboard on Gneisenaustrasse in Berlin-Kreuzberg covered in oversized graffiti on launch day, as part of an international outdoor campaign aimed at gamers that never names the game. Mother Berlin is the agency. There is no Rockstar deal.
+Uber Eats had its own billboard on Gneisenaustrasse in Berlin-Kreuzberg covered in oversized graffiti on launch day, as part of an international outdoor campaign aimed at gamers that never names the game. Mother Berlin is the agency. There is no Rockstar deal. On 8 December 2026, agency SEEN brought the same graffiti-style campaign to New York with a billboard and a street-level wallscape, inviting fans to find hidden promo codes across the creative as a real-world challenge; exact locations and run dates were not given, but the New York creative itself reveals the hidden code: BIGSCORE6.
 
 ## Uber Eats: Uber Eats' 'ONAMISSION' launch-day code
 
@@ -7334,6 +7465,20 @@ Yamaha's European accounts posted GTA VI-style artwork, with Yamaha Motor France
 - added: 2026-11-16
 
 Miami bakery Zak the Baker has a limited-edition GTA VI cookie tin, with a GTA tote bag for the first 100 in-store buyers. No Rockstar partnership is stated.
+
+## Zepto: Zepto says 100,000 users searched for GTA VI and PS5s in a week
+
+- id: uno-zepto-gta-vi-ps5-search-surge-in-india
+- category: unofficial
+- status: confirmed
+- type: retail
+- date: 2026-11-20
+- location: India
+- source_name: Business Today
+- source_url: https://www.businesstoday.in/technology/news/story/gta-6-launch-sparks-frenzy-on-zepto-as-1-lakh-users-search-for-game-ps5-and-controllers-in-a-week-568658-2026-11-20
+- added: 2026-11-26
+
+Indian quick commerce app Zepto said more than 100,000 users searched for GTA VI, PS5 consoles and controllers in a week, and its CEO said stock sold out faster than ever. Social Samosa says it made the products available in 12 cities, which Business Today does not mention.
 
 ## ZOO Wrocław: Wrocław Zoo pairs GTA V and GTA VI logos with a penguin-numbers message
 
