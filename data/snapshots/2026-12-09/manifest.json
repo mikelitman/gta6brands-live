@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "name": "GTA 6 Brands tracker",
  "snapshot": "2026-12-09",
- "generated_at": "2026-12-09T04:54:22+00:00",
+ "generated_at": "2026-12-09T13:13:40+00:00",
  "source": "https://www.gta6brands.com/tracker/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "cite_as": "GTA 6 Brands tracker, gta6brands.com, snapshot 9 Dec 2026. https://www.gta6brands.com/data/",
@@ -73,20 +73,20 @@
   {
    "name": "tracker.json",
    "url": "https://www.gta6brands.com/data/snapshots/2026-12-09/tracker.json",
-   "bytes": 483284,
-   "sha256": "c6c4f28ce7d52dbb57f08a6969c1f278b73dc5f1fd9c9e1d41285a9606bf3d73"
+   "bytes": 483870,
+   "sha256": "b2c84ccf20bd8dfd77817f69b38d222650bd445a060be406e872efac94b0f8df"
   },
   {
    "name": "tracker.csv",
    "url": "https://www.gta6brands.com/data/snapshots/2026-12-09/tracker.csv",
-   "bytes": 312401,
-   "sha256": "271658191f4607d3efec6be683e5a8ed7d9cb4e679e0e2ec39c1075e158c9d4f"
+   "bytes": 312987,
+   "sha256": "74719a08f54db391b9f60b8a0a01fe3b5a594dbf8e44f292aa3c0c6aeae4a72a"
   },
   {
    "name": "tracker.md",
    "url": "https://www.gta6brands.com/data/snapshots/2026-12-09/tracker.md",
-   "bytes": 363015,
-   "sha256": "cca834427e41911d2073ad62123d40dc8879b0f8bb4969d032e281ee4c8c329c"
+   "bytes": 363601,
+   "sha256": "422dde442b19a2373ee40f0fd1af10cde835d5c1b74365960e55c667ff54af53"
   },
   {
    "name": "LICENSE.md",
