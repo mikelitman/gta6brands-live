@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-09"
-entries: 551
+snapshot: "2026-12-11"
+entries: 558
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 9 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 11 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 9 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 11 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -101,6 +101,17 @@ Tyre brand moulded into the Riata's tyre in official vehicle imagery.
 - updated: 2026-11-14
 
 The GTA VI launch trailer shows a plane reading 'DacityCoin AudaCity', a fictional meme-coin brand. Decrypt says leaked footage had Lucia skydiving in an AudaCity parachute, and the GTA wiki describes the stunt as advertising the brand and the coin. A real Solana token of the same name rose sharply after the trailer. Rockstar did not respond to Decrypt about it.
+
+## B&G
+
+- id: ing-b-and-g
+- category: ingame
+- status: new
+- source_name: Modern Retail
+- source_url: https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/
+- added: 2026-12-10
+
+B&G is GTA VI's parody of Audemars Piguet; its Ark Royal model is based on the Royal Oak. Bezel founder Quaid Walker told Modern Retail on 9 December 2026 that watch collectors have been cataloguing the game's analogues, including a green-and-black real-world Rolex GMT-Master II colourway nicknamed a "Sprite", which the game calls a "Sprunk" after its fictional soda brand.
 
 ## Beige
 
@@ -345,7 +356,7 @@ Named tattoo studio in official Ultimate Edition material, listed by Leonidaguid
 - added: 2026-11-02
 - updated: 2026-11-26
 
-Nike-style sportswear brand from GTA IV and V, on a dirt biker's trainers in Trailer 1 and maker of the Manatees jersey Dre'Quan wears. In the game it also has a sneaker line. GQ, on 19 November 2026, names models including the Rise Low, Strife 360, Strife 90 and Rook 1 High. An in-game sponsored post from the brand's @ERIS account introduces a shoe called the Strife.
+Nike-style sportswear brand from GTA IV and V, on a dirt biker's trainers in Trailer 1 and maker of the Manatees jersey Dre'Quan wears. In GTA VI its Rook 1 sneaker is closely modelled on the Air Jordan 1, and Modern Retail reported on 9 December 2026 that fans have been cataloguing the real-world analogue as part of a wider trend of recreating the game's in-game fashion. In the game it also has a sneaker line. GQ, on 19 November 2026, names models including the Rise Low, Strife 360, Strife 90 and Rook 1 High. An in-game sponsored post from the brand's @ERIS account introduces a shoe called the Strife.
 
 ## Facade
 
@@ -701,6 +712,17 @@ Motorcycle maker in official GTA 6 videos, widely read as probably Kawasaki.
 
 Superclub teased on a plane banner in Trailer 1 and danced in during Trailer 2 and the Extended Look.
 
+## Novak Laurent
+
+- id: ing-novak-laurent
+- category: ingame
+- status: new
+- source_name: Modern Retail
+- source_url: https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/
+- added: 2026-12-10
+
+Novak Laurent is GTA VI's fictional luxury watchmaker standing in for Patek Philippe, Modern Retail reported on 9 December 2026, part of a wider set of in-game watch brands with real-world analogues.
+
 ## Obey
 
 - id: ing-obey
@@ -788,6 +810,17 @@ Vehicle repair and respray facilities in Leonida, described in the IGN official 
 - added: 2026-11-21
 
 In-game name with a PeeWee Billboards page in the IGN official strategy guide. GTA Wiki records Peewees as a chicken restaurant visible in official Extended Look footage.
+
+## Perseus
+
+- id: ing-perseus
+- category: ingame
+- status: new
+- source_name: Modern Retail
+- source_url: https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/
+- added: 2026-12-10
+
+A Perseus handbag in GTA VI is closely modelled on the Hermès Birkin, Modern Retail reported on 9 December 2026, one of several luxury accessories in the game based on real designs.
 
 ## Pfister
 
@@ -1088,6 +1121,17 @@ Named clothing store in official Ultimate Edition material, listed by Leonidagui
 - added: 2026-11-09
 
 GTA V's Los Santos taco chain returns on a Rockstar GTA VI tour-bus ad in Miami.
+
+## Takio
+
+- id: ing-takio
+- category: ingame
+- status: new
+- source_name: Modern Retail
+- source_url: https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/
+- added: 2026-12-10
+
+Takio is GTA VI's fictional maker of retro-looking, affordably priced digital watches, standing in for Casio, Modern Retail reported on 9 December 2026.
 
 ## Tenebrae Lux
 
@@ -1856,8 +1900,9 @@ French electronic duo Justice, who composed the Grand Theft Auto VI original sco
 - source_name: Beebom
 - source_url: https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
 - added: 2026-12-05
+- updated: 2026-12-11
 
-Geoff Keighley announced on 4 December 2026 that The Game Awards, airing free on 10 December 2026, will include a special one-night-only live performance of "The Music of Grand Theft Auto VI". Beebom reports it is the first time Justice, who scored GTA VI, will perform tracks from the GTA VI Original Score and the GTA VI Music Album live on stage, one day before the Original Score's 11 December release, with the article noting the possibility of surprise guest appearances from featured artists such as Travis Scott.
+Geoff Keighley announced on 4 December 2026 that The Game Awards would include a one-night-only live set called "The Music of Grand Theft Auto VI", the first time Justice would perform tracks from the GTA VI Original Score and Music Album live, ahead of the score's 11 December release. At the 10 December ceremony, Beebom reports The Weeknd debuted "My Only Vice" live and Michael McDonald performed "Starting From Zero", before the two performed the GTA VI intro song together. VGC reports GTA VI went on to win Game of the Year at the ceremony.
 
 ## LOVE Magazine: LOVE issue 27 GTA VI cover
 
@@ -2984,6 +3029,20 @@ Zurich musician Tillmann Ostendarp, also known as DJ Real Madrid and the drummer
 
 Tove Lo released 'Blood In Your Eyes', the latest single from Grand Theft Auto VI: The Album, on 10 November. NME reports the track also features on a new GTA VI video announcing that pre-loads are live. The album of 34 original tracks is due on 20 November, the day after the game, and eight songs from it had already been released.
 
+## Travis Scott: Travis Scott reportedly films a music video with GTA VI's Lucia
+
+- id: off-travis-scott-burn-this-down-music-video
+- category: official
+- status: rumoured
+- type: music
+- date: 2026-12-09
+- location: Miami, US
+- source_name: Beebom
+- source_url: https://beebom.com/travis-scott-gta-6-song-music-video-rumor/
+- added: 2026-12-10
+
+Travis Scott is reportedly filming a new music video for "Burn This Sh*t Down", his song on the GTA VI soundtrack, starring Manni L. Perez, the actress who plays Lucia Caminos. Behind-the-scenes photos surfaced online on 9 December 2026 showing Scott and Perez with a film crew in Miami's Little Haiti neighbourhood, and GTA BOOM reports further set photos from NFR Podcast on X showing cameras and filming equipment. Neither Scott, Perez nor Rockstar has confirmed the video or a release date, and it remains unclear whether Perez is reprising her role as Lucia on screen.
+
 ## Tripping Animals Brewing: Pißwasser, Patriot and No Mames Vice City beers go on sale
 
 - id: off-tripping-animals-brewing-pisswasser-patriot-and-no-mame
@@ -3480,6 +3539,20 @@ Bolt, the European ride-hailing and food delivery platform, launched 'Grand Trip
 - updated: 2026-11-23
 
 Booby Trap On The River hosted a GTA VI takeover on launch night, Thursday 19 November. Cardi B hosted a pink-carpet event and performed, including "Don't Chart" from GTA VI: The Album. Travis Scott later hosted an official after-party at the same venue following the GTA VI festival on 21 November. There is no sign Rockstar is involved.
+
+## British Heart Foundation: British Heart Foundation says GTA 6 song is the perfect CPR tempo
+
+- id: uno-british-heart-foundation-cpr-tempo
+- category: unofficial
+- status: rumoured
+- type: social post
+- date: 2026-11-28
+- location: UK
+- source_name: Yahoo Entertainment (IGN)
+- source_url: https://www.yahoo.com/entertainment/music/articles/british-heart-foundation-using-one-154618705.html
+- added: 2026-12-10
+
+The British Heart Foundation posted a TikTok on 28 November 2026 saying "Plot twist: the GTA 6 soundtrack could actually help you save a life", pointing to Carly Rae Jepsen's "Run Away With Me", which soundtracks a jet ski and car-chase scene in GTA VI, as "the right tempo for CPR". The charity says the song runs at 119 beats per minute, inside the 100 to 120 BPM range recommended for chest compressions, and the post carried a mission-style card reading "Learn CPR. Lucia will appreciate this", pointing viewers to its free online CPR session. No Rockstar involvement or agency is named, and the charity's framing is reported rather than an official tie-in.
 
 ## BT: BT says GTA VI pre-downloads caused its second-biggest traffic peak
 
@@ -5397,6 +5470,20 @@ Singapore's Land Transport Authority set the MRT system map next to Rockstar's m
 - added: 2026-12-07
 
 Landing.Jobs, a Portuguese tech talent recruitment hub, is giving away a copy of GTA VI for PlayStation 5 to one of its Instagram followers in a contest running from 7 to 18 December. Entrants must be 18 or over and resident in mainland Portugal, and win points by spotting hidden codes in daily clues posted to the brand's Instagram Stories, with the highest scorer across the ten challenges taking the prize.
+
+## Latin Café / Miami-Dade County: Latin Café renames Miami-Dade's pig pardon "Grand Theft Lechón"
+
+- id: uno-latin-cafe-grand-theft-lechon-pig-pardon
+- category: unofficial
+- status: confirmed
+- type: event
+- date: 2026-12-09
+- location: Miami, US
+- source_name: WUSF
+- source_url: https://www.wusf.org/arts-culture/2026-12-09/jason-and-lucia-pardoned-pigs-named-after-gta-vi-given-clemency-in-miami-dade
+- added: 2026-12-11
+
+The ninth annual Miami-Dade holiday pig pardon, co-hosted by Latin Café and the mayor's office, was branded "Grand Theft Lechón" and the two pigs were named Jason and Lucia after GTA VI's leads. Mayor Daniella Levine Cava joked the pigs would live "happily with zero wanted stars". WLRN notes this is a county event rather than a Rockstar tie-in, although the county has a separate Vice City marketing deal with Rockstar.
 
 ## Lattafa India: Lattafa India plays on GTA with "Grand Theft Aroma"
 
