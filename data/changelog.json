@@ -1,7 +1,12 @@
 {
- "snapshot": "2026-12-11",
+ "snapshot": "2026-12-12",
  "note": "Built from each entry's added date and the published snapshots.",
  "changes": [
+  {
+   "date": "2026-12-12",
+   "kind": "release",
+   "text": "Snapshot 12 Dec 2026 published: CSV, JSON, Markdown and a ZIP."
+  },
   {
    "date": "2026-12-11",
    "kind": "release",
