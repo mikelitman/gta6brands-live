@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-12"
+snapshot: "2026-12-13"
 entries: 558
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 12 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 13 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 12 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 13 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1870,9 +1870,9 @@ The launch trailer, released on 15 October, confirmed French duo Justice as comp
 - source_name: Rockstar Newswire
 - source_url: https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice
 - added: 2026-11-02
-- updated: 2026-11-28
+- updated: 2026-12-12
 
-Rockstar announced Grand Theft Auto VI: Original Score, composed by Justice (Gaspard Augé and Xavier de Rosnay). It has 30 tracks plus digital bonus tracks, and comes out on 11 December 2026 on streaming, CD and vinyl. Physical editions listed by the official shop and the label include a double CD, a triple black vinyl and a limited triple crystal clear vinyl, out via Because Music, Ed Banger and Rockstar Games. The single "Pusher" with Gesaffelstein came out the same day as the announcement. Rolling Stone Canada reports an unreleased track, "My Only Vice", credits The Weeknd (Abel Tesfaye) as a performer and co-writer alongside Justice's Gaspard Augé and Xavier de Rosnay; it stays unreleased until the 11 December score album. Wealth of Geeks says a claim that the song was "game-exclusive" came from a misreported TV interview, not from Justice or Rockstar.
+Rockstar announced Grand Theft Auto VI: Original Score, composed by Justice (Gaspard Augé and Xavier de Rosnay), with the single "Pusher" with Gesaffelstein out on the day of the announcement. The score came out on 11 December 2026 on streaming, CD and vinyl via Because Music, Ed Banger and Rockstar Games, with physical editions including a double CD, a triple black vinyl and a limited triple crystal clear vinyl. Billboard reports the released project has 51 tracks and runs for three hours and 20 minutes. It includes the earlier singles "Starting From Zero" with Michael McDonald, "Pusher" with Gesaffelstein and "Flower In a Hurricane" with Tame Impala, SZA and King Gizzard and the Lizard Wizard, plus two new collaborations: "The Night's Coming" featuring Djo and "My Only Vice" featuring The Weeknd. Rolling Stone Canada had reported before release that The Weeknd was a performer and co-writer on "My Only Vice". Wealth of Geeks says a claim that the song was "game-exclusive" came from a misreported TV interview, not from Justice or Rockstar.
 
 ## Justice: Justice to play a GTA VI DJ set at Mia Mao in Paris
 
