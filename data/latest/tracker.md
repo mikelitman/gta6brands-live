@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-13"
-entries: 558
+snapshot: "2026-12-14"
+entries: 559
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 13 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 14 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 13 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 14 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1041,9 +1041,9 @@ Named beauty salon in official Ultimate Edition material, listed by Leonidaguide
 - source_name: GamesRadar
 - source_url: https://www.gamesradar.com/games/grand-theft-auto/18-years-later-gta-6-redeems-grand-theft-autos-most-annoying-meme-by-turning-it-into-something-useful/
 - added: 2026-11-26
-- updated: 2026-12-08
+- updated: 2026-12-14
 
-An in-game phone app that delivers your stored car for a fee, with a courier leaving on a scooter. It can also repair cars and retrieve them from impound, and a one-time Premium upgrade, priced at $12,500, adds free daily services.
+An in-game phone app that delivers your stored car for a fee, with a courier leaving on a scooter. It can also repair cars and retrieve them from impound, and a one-time Premium upgrade, priced at $12,500, adds free daily services. An in-game TV advert for the service, shared widely on 13 December, shows its couriers breaking into impounds, climbing mountains and getting into fights to return players' cars, and calls the drivers "trained professionals", which TheGamer says gives a canon reason for the app's deliveries.
 
 ## Sessanta Nove
 
@@ -2883,6 +2883,21 @@ The Grand Theft Auto VI experience at Selfridges on Oxford Street opened on 9 No
 - added: 2026-11-02
 
 The Bayside observation wheel was reported lit in the game's pink-to-purple colours, with Pier 5 relabelled "Pier VI" in neon and a jet ski in game livery on display. No primary source or official confirmation was found.
+
+## Slayer / Rockstar Games (The Chamber 106.6): Slayer's Kerry King says Rockstar let him pick songs for GTA VI's metal station The Chamber 106.6
+
+- id: off-slayer-the-chamber-106-6-kerry-king-station-picks
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-12-07
+- location: Global
+- source_name: Loaded Radio
+- source_url: https://loadedradio.com/avenged-sevenfold-gta-6-kerry-king-blocked/
+- added: 2026-12-14
+- updated: 2026-12-14
+
+Slayer's Kerry King, who co-hosts GTA VI's all-metal station The Chamber 106.6 with Tom Araya, told Colombia's Radioacktiva (interview posted 7 December) that Rockstar asked him to pick songs, then sent his list back with extra names, some of which he said he would never pick, until they agreed. On 10 December Avenged Sevenfold's M. Shadows replied "Basically" when a fan asked if that was why the band is not in the game, and said they "were paid for music and likeness yet it hasn't shown up yet". Loaded Radio notes the Avenged Sevenfold claim is the band's own and Rockstar has not responded.
 
 ## South Park (Comedy Central): South Park episode airs new GTA VI gameplay
 

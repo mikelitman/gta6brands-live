@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "13 Dec 2026",
- "read_on_iso": "2026-12-13",
+ "read_on": "14 Dec 2026",
+ "read_on_iso": "2026-12-14",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 558,
+ "count": 559,
  "items": [
   {
    "id": "ing-24-7",
@@ -1589,10 +1589,10 @@
    "location": "",
    "source_name": "GamesRadar",
    "source_url": "https://www.gamesradar.com/games/grand-theft-auto/18-years-later-gta-6-redeems-grand-theft-autos-most-annoying-meme-by-turning-it-into-something-useful/",
-   "source_lang": "",
-   "summary": "An in-game phone app that delivers your stored car for a fee, with a courier leaving on a scooter. It can also repair cars and retrieve them from impound, and a one-time Premium upgrade, priced at $12,500, adds free daily services.",
+   "source_lang": "en",
+   "summary": "An in-game phone app that delivers your stored car for a fee, with a courier leaving on a scooter. It can also repair cars and retrieve them from impound, and a one-time Premium upgrade, priced at $12,500, adds free daily services. An in-game TV advert for the service, shared widely on 13 December, shows its couriers breaking into impounds, climbing mountains and getting into fights to return players' cars, and calls the drivers \"trained professionals\", which TheGamer says gives a canon reason for the app's deliveries.",
    "added": "2026-11-26",
-   "updated": "2026-12-08",
+   "updated": "2026-12-14",
    "status_label": "new"
   },
   {
@@ -3911,6 +3911,23 @@
    "added": "2026-11-02",
    "updated": "",
    "status_label": "reported"
+  },
+  {
+   "id": "off-slayer-the-chamber-106-6-kerry-king-station-picks",
+   "brand": "Slayer / Rockstar Games (The Chamber 106.6)",
+   "title": "Slayer's Kerry King says Rockstar let him pick songs for GTA VI's metal station The Chamber 106.6",
+   "category": "official",
+   "status": "confirmed",
+   "type": "music",
+   "date": "2026-12-07",
+   "location": "Global",
+   "source_name": "Loaded Radio",
+   "source_url": "https://loadedradio.com/avenged-sevenfold-gta-6-kerry-king-blocked/",
+   "source_lang": "en",
+   "summary": "Slayer's Kerry King, who co-hosts GTA VI's all-metal station The Chamber 106.6 with Tom Araya, told Colombia's Radioacktiva (interview posted 7 December) that Rockstar asked him to pick songs, then sent his list back with extra names, some of which he said he would never pick, until they agreed. On 10 December Avenged Sevenfold's M. Shadows replied \"Basically\" when a fan asked if that was why the band is not in the game, and said they \"were paid for music and likeness yet it hasn't shown up yet\". Loaded Radio notes the Avenged Sevenfold claim is the band's own and Rockstar has not responded.",
+   "added": "2026-12-14",
+   "updated": "2026-12-14",
+   "status_label": "confirmed"
   },
   {
    "id": "off-south-park-comedy-central-south-park-airs-gta-vi-gameplay",
