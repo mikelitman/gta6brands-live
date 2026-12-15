@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-14"
-entries: 559
+snapshot: "2026-12-15"
+entries: 562
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 14 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 15 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 14 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 15 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -6107,6 +6107,20 @@ Under the line 'Dein Game. Deine Nacht.', Netto sold the PS5 Standard Edition in
 
 On 16 November the official @nhs Instagram account posted a four-photo carousel of its social media manager's heavily bandaged thumb after surgery to remove a lump, with on-screen text reading "NHS England Social Media Manager in race to be fit for release of GTA6", and advised people planning to game later that week to take regular breaks and be mindful of repetitive strain injury.
 
+## Nin Nin Game: Nin Nin Game gives away a GTA VI limited edition DualSense controller
+
+- id: uno-nin-nin-game-gta-vi-dualsense-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-11
+- location: Online
+- source_name: Nin Nin Game (X)
+- source_url: https://x.com/Nin_Nin_Game/status/2131403381382021196
+- added: 2026-12-14
+
+On 11 December 2026, Nin Nin Game posted a giveaway on X, tied to GTA VI's eight Game Awards wins, for a Sony DualSense Wireless Controller - Grand Theft Auto VI Limited Edition, with one winner choosing black or white. Entrants follow the account, like and repost the post and tag a friend, with a bonus entry for also entering on Instagram. The winner is due to be announced on 18 December. It is Nin Nin Game's own giveaway, with no Rockstar involvement stated.
+
 ## Nissan France: Nissan thanks the games its 1990s classics inspired, with a Jason or Lucia contest
 
 - id: uno-nissan-france-open-letter-havas-play
@@ -6729,6 +6743,20 @@ UK convenience delivery app Snappy Shopper is running a 'GTA 6 Snack Bundle' in 
 
 The US breakfast chain is offering free nationwide delivery on 19 and 20 November through its own online ordering with the promo code GTADELIVERY, with no minimum order.
 
+## Solflare: Solflare offers up to 23% off GTA 6 through its Benefits tab
+
+- id: uno-solflare-gta-6-holiday-discount
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-11
+- location: Online
+- source_name: Solflare (X)
+- source_url: https://x.com/solflare/status/2131403663570768140
+- added: 2026-12-14
+
+On 11 December 2026, Solana wallet Solflare posted on X, with a 24-second video, "Don't pay full price for GTA 6 this holiday". It tells users to open Explore, tap Benefits, and "save up to 23% with Solflare". The post gives no other terms, and it is Solflare's own promotion rather than a Rockstar tie-in.
+
 ## South Australia Police: SA Police: 'In real life, there are no respawns'
 
 - id: uno-south-australia-police-sa-police-in-real-life-there-are-no-respawns
@@ -6799,6 +6827,20 @@ Marketing Herald reports that Spectrum ran scavenger hunts in New York and Los A
 - added: 2026-11-05
 
 Charter's Spectrum is giving eligible US home internet customers a free boost to 1 Gig (2 Gig for some existing 1 Gig customers) from 9 to 30 November, opted into via the My Spectrum app. It pitches the offer as a way to download Grand Theft Auto VI "in less than 30 minutes", with no sign of a deal with Rockstar.
+
+## Spotify: Spotify congratulates GTA VI on winning Best Score and Music at The Game Awards
+
+- id: uno-spotify-congratulates-gta-vi-game-awards-best-score
+- category: unofficial
+- status: confirmed
+- type: social post
+- date: 2026-12-11
+- location: Global
+- source_name: Spotify (X)
+- source_url: https://x.com/Spotify/status/2131219482773533053
+- added: 2026-12-14
+
+On 11 December 2026, Spotify posted on X: "Congratulations to the Grand Theft Auto VI team for winning the Best Score and Music category at @thegameawards", with an image. It is a congratulations post only, and the post describes no sponsorship or partnership.
 
 ## Spotify: Spotify shares GTA VI trailer streaming spike data
 

@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "14 Dec 2026",
- "read_on_iso": "2026-12-14",
+ "read_on": "15 Dec 2026",
+ "read_on_iso": "2026-12-15",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 559,
+ "count": 562,
  "items": [
   {
    "id": "ing-24-7",
@@ -7962,6 +7962,24 @@
    "brand_page": "https://www.gta6brands.com/brands/nhs-england/"
   },
   {
+   "id": "uno-nin-nin-game-gta-vi-dualsense-giveaway",
+   "brand": "Nin Nin Game",
+   "title": "Nin Nin Game gives away a GTA VI limited edition DualSense controller",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "promotion",
+   "date": "2026-12-11",
+   "location": "Online",
+   "source_name": "Nin Nin Game (X)",
+   "source_url": "https://x.com/Nin_Nin_Game/status/2131403381382021196",
+   "source_lang": "en",
+   "summary": "On 11 December 2026, Nin Nin Game posted a giveaway on X, tied to GTA VI's eight Game Awards wins, for a Sony DualSense Wireless Controller - Grand Theft Auto VI Limited Edition, with one winner choosing black or white. Entrants follow the account, like and repost the post and tag a friend, with a bonus entry for also entering on Instagram. The winner is due to be announced on 18 December. It is Nin Nin Game's own giveaway, with no Rockstar involvement stated.",
+   "added": "2026-12-14",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/nin-nin-game/"
+  },
+  {
    "id": "uno-nissan-france-open-letter-havas-play",
    "brand": "Nissan France",
    "title": "Nissan thanks the games its 1990s classics inspired, with a Jason or Lucia contest",
@@ -8747,6 +8765,24 @@
    "brand_page": "https://www.gta6brands.com/brands/snooze/"
   },
   {
+   "id": "uno-solflare-gta-6-holiday-discount",
+   "brand": "Solflare",
+   "title": "Solflare offers up to 23% off GTA 6 through its Benefits tab",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "promotion",
+   "date": "2026-12-11",
+   "location": "Online",
+   "source_name": "Solflare (X)",
+   "source_url": "https://x.com/solflare/status/2131403663570768140",
+   "source_lang": "en",
+   "summary": "On 11 December 2026, Solana wallet Solflare posted on X, with a 24-second video, \"Don't pay full price for GTA 6 this holiday\". It tells users to open Explore, tap Benefits, and \"save up to 23% with Solflare\". The post gives no other terms, and it is Solflare's own promotion rather than a Rockstar tie-in.",
+   "added": "2026-12-14",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/solflare/"
+  },
+  {
    "id": "uno-south-australia-police-sa-police-in-real-life-there-are-no-respawns",
    "brand": "South Australia Police",
    "title": "SA Police: 'In real life, there are no respawns'",
@@ -8835,6 +8871,24 @@
    "updated": "",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/spectrum/"
+  },
+  {
+   "id": "uno-spotify-congratulates-gta-vi-game-awards-best-score",
+   "brand": "Spotify",
+   "title": "Spotify congratulates GTA VI on winning Best Score and Music at The Game Awards",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "social post",
+   "date": "2026-12-11",
+   "location": "Global",
+   "source_name": "Spotify (X)",
+   "source_url": "https://x.com/Spotify/status/2131219482773533053",
+   "source_lang": "en",
+   "summary": "On 11 December 2026, Spotify posted on X: \"Congratulations to the Grand Theft Auto VI team for winning the Best Score and Music category at @thegameawards\", with an image. It is a congratulations post only, and the post describes no sponsorship or partnership.",
+   "added": "2026-12-14",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/spotify/"
   },
   {
    "id": "uno-spotify-extended-look-streaming-spike-data",
