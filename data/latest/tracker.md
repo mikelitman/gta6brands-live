@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-15"
-entries: 562
+snapshot: "2026-12-16"
+entries: 564
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 15 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 16 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 15 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 16 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1252,9 +1252,9 @@ Basketball side whose cap Dre'Quan wears in Trailer 2, with its logo on the Saha
 - source_name: Business Insider (via AOL)
 - source_url: https://www.aol.com/articles/rydeme-sahara-whatup-gta-6-192437000.html
 - added: 2026-11-22
-- updated: 2026-11-28
+- updated: 2026-12-16
 
-Phone app that scans vehicles to show a car's type, security features and whether it has a tracker. Business Insider calls it vaguely Carvana-ish; Rockstar has not explained the name. Billboard, 24 Nov 2026, also describes using the WAiNK app to scan four posters in North Vice City to unlock the radio station The Sniper of La Perle.
+Phone app that scans vehicles to show a car's type, security features and whether it has a tracker. Business Insider calls it vaguely Carvana-ish; Rockstar has not explained the name. Billboard, 24 Nov 2026, also describes using the WAiNK app to scan four posters in North Vice City to unlock the radio station The Sniper of La Perle. On 15 December Dexerto reported a fan-made site, WAiNK In Public, that lets people scan real cars and collect them in the style of the game's app, with friends able to compete.
 
 ## Watkins Auto Parts
 
@@ -1511,7 +1511,7 @@ Billboard's 23 November 2026 issue put Jason and Lucia on the cover, with Carl L
 - source_name: NBA.com / Miami HEAT
 - source_url: https://www.nba.com/heat/vicecity
 - added: 2026-11-02
-- updated: 2026-11-13
+- updated: 2026-12-15
 
 Versions of the in-game fast food chains opened as concession stands inside Kaseya Center. The HEAT lists Burger Shot at sections 105, 120, 308 and 324 and Cluckin' Bell at section 325. Reports say Burger Shot took over a Skinny Louie stand, with staff in GTA-style uniforms. IGN reports that from 13 November to 31 December Burger Shot is expanding to Skinny Louie's standalone stores across Florida, with Burger Shot signage, uniforms and a game-themed menu including The Bleeder triple smash burger and a caramel milkshake.
 
@@ -1734,14 +1734,14 @@ Pitchside LED boards at Spotify Camp Nou showed the GTA VI logo and "Coming Nove
 
 - id: off-freebee-freebee-electric-shuttles-in-game-liveries
 - category: official
-- status: confirmed
+- status: rumoured
 - type: outdoor ad
 - date: 2026-10-15
 - location: Miami, USA
 - source_name: GTANotes
 - source_url: https://gtanotes.com/en/news/gta-6-freebee-vice-city-cart/
 - added: 2026-11-02
-- updated: 2026-12-06
+- updated: 2026-12-15
 
 Freebee says 20 wrapped vehicles in GTA 6 liveries ran in six Miami areas from 15 October 2026 to 7 January 2027: six in Downtown Miami, four in Miami Gardens, four in South Beach, and two each at the University of Miami, Florida International University and Wynwood, with Welcome to Vice City, Vice City Manatees and Weazel News wraps. Freebee said it was not told the campaign's purpose. Rockstar has not confirmed.
 
@@ -1986,9 +1986,9 @@ The Miami HEAT Store sells a Court Culture Vice City collection in store and onl
 - source_name: NBA.com / Miami HEAT
 - source_url: https://www.nba.com/heat/vicecity
 - added: 2026-11-02
-- updated: 2026-11-20
+- updated: 2026-12-16
 
-On 2 October the HEAT announced "A Night in Vice City" for 18 November, the eve of launch, against the Milwaukee Bucks at Kaseya Center on a one-off court. On 6 November it revealed the Nike x Cactus Jack "Vice City" uniform. On the night, the HEAT played as the Vice City Heat; fans queued in the rain for the merch, $120 Vice City jerseys were limited to one per ticket, and reporter Cameron Wolfe said all the HEAT x Vice City gear sold out in under 90 minutes. Macca the Gator, from an in-game GTA VI cartoon, appeared on court. A HEAT representative later said the team sold more than $1.5 million of Vice City merchandise that evening, and the Vice City Heat beat the Bucks 137-130.
+On 2 October the HEAT announced "A Night in Vice City" for 18 November, the eve of launch, against the Milwaukee Bucks at Kaseya Center on a one-off court. On 6 November it revealed the Nike x Cactus Jack "Vice City" uniform. On the night, the HEAT played as the Vice City Heat; fans queued in the rain for the merch, $120 Vice City jerseys were limited to one per ticket, and reporter Cameron Wolfe said all the HEAT x Vice City gear sold out in under 90 minutes. Macca the Gator, from an in-game GTA VI cartoon, appeared on court. A HEAT representative later said the team sold more than $1.5 million of Vice City merchandise that evening, and the Vice City Heat beat the Bucks 137-130. On 15 December RockstarINTEL, citing a Sports Business Journal report, said the HEAT put merch revenue at around $2 million for the night, an NBA franchise record against about $150,000 on a good night, and roughly $5 million in total revenue. It reports 19,446 scanned tickets, the team's best regular-season gate, an average spend of $77.23 a head, about 86% of attendees first-time game buyers and 30% travelling more than 250 miles. It says the idea began with a LinkedIn message to Rockstar's marketing team and a first meeting in February 2024.
 
 ## Michael's Genuine: Michael's Genuine serves a Vice City menu with Rockstar Games
 
@@ -2275,6 +2275,20 @@ PlayStation Direct is selling the PlayStation Sunset Shapes Tee, a black T-shirt
 - updated: 2026-11-11
 
 PlayStation posted on X on 10 November that Grand Theft Auto VI is the most pre-ordered game in PlayStation Store history, marking it with a video on why the game 'plays best on PS5' and urging players to clear storage and pre-load. The same day Xbox CEO Asha Sharma said it is the most pre-ordered game ever on the Xbox and Microsoft Store, and pointed to a new 10-year partnership with publisher Take-Two, without giving details.
+
+## Pull / Rockstar Games: Pull reveals it is the cover band playing in GTA VI's Rusty Anchor bar
+
+- id: off-pull-rusty-anchor-cover-band
+- category: official
+- status: confirmed
+- type: music
+- date: 2026-12-01
+- location: New York, USA
+- source_name: Pull Studios (Instagram)
+- source_url: https://www.instagram.com/pullstudios/reel/DgbHh1iy-O9/
+- added: 2026-12-15
+
+New York music production company Pull posted on its Instagram account on 1 December 2026: "Yep! That's us in the game. 3 years in the making. 16 hours of motion capture. Huge thanks to @rockstargames for reaching out to cover and perform some 80s classics for @grandtheftvi". Pull is the cover band that plays in the game's Rusty Anchor bar, where it performs '80s covers.
 
 ## RIMOWA: RIMOWA and Rockstar make a one-off GTA VI PS5 case
 
@@ -2903,14 +2917,14 @@ Slayer's Kerry King, who co-hosts GTA VI's all-metal station The Chamber 106.6 w
 
 - id: off-south-park-comedy-central-south-park-airs-gta-vi-gameplay
 - category: official
-- status: confirmed
+- status: rumoured
 - type: tv
 - date: 2026-10-28
 - location: USA (Comedy Central)
 - source_name: Deadline
 - source_url: https://deadline.com/2026/10/south-park-parodies-gta-vi-dog-poop-gameplay-1237207932/
 - added: 2026-11-02
-- updated: 2026-11-26
+- updated: 2026-12-15
 
 The South Park episode "Guinea Pig on a Stick" showed a short clip of GTA VI gameplay, with Jason on a Vice City beach in a dog mess gag. Outlets report the credits thank Rockstar, but no formal partnership has been announced. South Park's season 29 finale, which aired this week, leaned on GTA VI again: a power cut leaves South America unable to play the newly released game, with one resident warning that losing power mid-mission means losing everything, before the story turns out billionaires are diverting the town's electricity to AI data centres.
 
@@ -3055,21 +3069,22 @@ Tove Lo released 'Blood In Your Eyes', the latest single from Grand Theft Auto V
 - source_name: Beebom
 - source_url: https://beebom.com/travis-scott-gta-6-song-music-video-rumor/
 - added: 2026-12-10
+- updated: 2026-12-15
 
-Travis Scott is reportedly filming a new music video for "Burn This Sh*t Down", his song on the GTA VI soundtrack, starring Manni L. Perez, the actress who plays Lucia Caminos. Behind-the-scenes photos surfaced online on 9 December 2026 showing Scott and Perez with a film crew in Miami's Little Haiti neighbourhood, and GTA BOOM reports further set photos from NFR Podcast on X showing cameras and filming equipment. Neither Scott, Perez nor Rockstar has confirmed the video or a release date, and it remains unclear whether Perez is reprising her role as Lucia on screen.
+Travis Scott is reportedly filming a new music video for "Burn This Sh*t Down", his song on the GTA VI soundtrack, starring Manni L. Perez, the actress who plays Lucia Caminos. Behind-the-scenes photos surfaced online on 9 December 2026 showing Scott and Perez with a film crew in Miami's Little Haiti neighbourhood, and GTA BOOM reports further set photos from NFR Podcast on X showing cameras and filming equipment. Neither Scott, Perez nor Rockstar has confirmed the video or a release date, and it remains unclear whether Perez is reprising her role as Lucia on screen. On 14 December 2026, Beebom and GTA BOOM reported that Perez appeared in an Instagram gallery shared that day by Barry Hefner, wearing a gold dress that resembles one Lucia can wear in the game. Both say neither Perez nor Scott has confirmed what the photos are for, and that nothing reported so far ties them to the rumoured video.
 
 ## Tripping Animals Brewing: Pißwasser, Patriot and No Mames Vice City beers go on sale
 
 - id: off-tripping-animals-brewing-pisswasser-patriot-and-no-mame
 - category: official
-- status: confirmed
+- status: rumoured
 - type: food and drink
 - date: 2026-10-30
 - location: Doral (Miami), USA
 - source_name: GTA6Wire
 - source_url: https://gta6wire.net/news/gta-6-beer
 - added: 2026-11-02
-- updated: 2026-12-06
+- updated: 2026-12-15
 
 Tripping Animals Brewing put Pißwasser, Patriot and No Mames Vice City on sale in cans at its Doral taproom and selected Miami venues from 30 October, according to GTA6Wire, which cites the brewery's own 30 October Instagram post. Rockstar has not confirmed a licence.
 
@@ -3728,7 +3743,7 @@ Wirtualnemedia.pl reports that Canal+ commissioned illustrator Kuba Kwiatkowski 
 ## Carly Rae Jepsen: 'Run Away With Me' streams jump 288%
 
 - id: uno-carly-rae-jepsen-run-away-with-me-streaming-boost
-- category: unofficial
+- category: official
 - status: confirmed
 - type: music
 - date: 2026-11-21
@@ -3736,6 +3751,7 @@ Wirtualnemedia.pl reports that Canal+ commissioned illustrator Kuba Kwiatkowski 
 - source_name: Rolling Stone
 - source_url: https://www.rollingstone.com/music/music-news/carly-rae-jepsens-run-away-with-me-gta-vi-streaming-bump-1235663046/
 - added: 2026-11-24
+- updated: 2026-12-15
 
 On 21 Nov, per Rolling Stone, citing Luminate.
 
@@ -6914,6 +6930,20 @@ On 3 December 2026, clip tool StreamLadder said contest participants had generat
 
 Subway has renamed its existing Cubano Pulled Pork Melt the Vice City Cubano for the GTA VI launch, with hardwood-smoked pulled pork, Black Forest ham, provolone, pickles and mustard on Italian bread. It is sold only in Miami, in six-inch and footlong sizes, in store, online and through the Subway app, with delivery. No Rockstar partnership is stated.
 
+## Swedish House Mafia: Swedish House Mafia mash up the GTA VI theme 'Flower In A Hurricane' at Tomorrowland Thailand
+
+- id: uno-swedish-house-mafia-flower-in-a-hurricane-tomorrowland-thailand
+- category: unofficial
+- status: confirmed
+- type: music
+- date: 2026-12-13
+- location: Tomorrowland Thailand
+- source_name: 1001Tracklists Media (X)
+- source_url: https://x.com/1001TLtv/status/2132582230702653729
+- added: 2026-12-15
+
+Swedish House Mafia mashed up the GTA VI theme 'Flower In A Hurricane', by Justice with SZA, Tame Impala and King Gizzard and the Lizard Wizard from the Grand Theft Auto VI: Original Score, with 'Calling' as they closed out their set at Tomorrowland Thailand on 13 December 2026. 1001Tracklists Media posted a clip on 14 December. It is the band's own set, with no Rockstar involvement stated.
+
 ## Tâm Tâm: Downtown Miami restaurant Tâm Tâm gets a Vice City mural
 
 - id: uno-tam-tam-vice-city-mural-on-downtown-miami-restaurant
@@ -7294,7 +7324,7 @@ Dutch TV channel Veronica offered five viewers €300 each to cover a day off on
 - source_name: Beebom
 - source_url: https://beebom.com/gta-6-real-life-coffee-blend-released/
 - added: 2026-11-14
-- updated: 2026-11-14
+- updated: 2026-12-15
 
 Miami coffee shop Vice City Bean is selling 'Leonida', a limited-edition medium roast of Colombian and Ethiopian beans, for $23 a 10-ounce bag through its online store. The shop's description says it celebrates Miami and the release of Rockstar Games' GTA VI. Beebom and Miami New Times both say the shop partnered with Rockstar, but the shop's own wording quoted by them does not say so, so treat the Rockstar link as reported.
 
