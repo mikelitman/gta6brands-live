@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-16"
-entries: 564
+snapshot: "2026-12-17"
+entries: 568
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 16 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 17 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 16 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 17 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1730,6 +1730,20 @@ UK network EE opened GTA VI pre-orders on 6 July with an add-to-plan offer of £
 
 Pitchside LED boards at Spotify Camp Nou showed the GTA VI logo and "Coming November 19" during Barcelona v Real Madrid on 25 October. The report is based on fan footage; there is no statement from Rockstar or the club.
 
+## FFFPOSTALSERVICE / Rockstar Games: FFFPOSTALSERVICE x Rockstar Games custom Biker Zip Jacket for The Weeknd at The Game Awards
+
+- id: off-fffpostalservice-weeknd-biker-zip-jacket-game-awards
+- category: official
+- status: confirmed
+- type: merch
+- date: 2026-12-11
+- location: Global
+- source_name: Hypebeast
+- source_url: https://hypebeast.com/2026/12/closer-look-custom-fffpostalservice-biker-zip-jacket-for-the-weeknds-grand-theft-auto-vi-performance
+- added: 2026-12-16
+
+FFFPOSTALSERVICE made a custom Biker Zip Jacket for The Weeknd to wear for his live performance of "My Only Vice" with Justice at The Game Awards on 10 December 2026. On 11 December 2026 the brand posted on Instagram: "The Weeknd wearing a custom FFFPOSTALSERVICE Biker Zip Jacket for “My Only Vice” with @etjusticepourtous in collaboration with @rockstargames for GTA 6. Created for his live performance at The Game Awards and reimagined digitally within the world of Grand Theft Auto VI." Hypebeast reported on 14 December 2026 that the jacket was created in collaboration with Rockstar Games and has been digitally rendered within the world of GTA 6, so the piece worn on stage also exists inside the game.
+
 ## Freebee: Freebee electric shuttles in game liveries
 
 - id: off-freebee-freebee-electric-shuttles-in-game-liveries
@@ -1988,7 +2002,7 @@ The Miami HEAT Store sells a Court Culture Vice City collection in store and onl
 - added: 2026-11-02
 - updated: 2026-12-16
 
-On 2 October the HEAT announced "A Night in Vice City" for 18 November, the eve of launch, against the Milwaukee Bucks at Kaseya Center on a one-off court. On 6 November it revealed the Nike x Cactus Jack "Vice City" uniform. On the night, the HEAT played as the Vice City Heat; fans queued in the rain for the merch, $120 Vice City jerseys were limited to one per ticket, and reporter Cameron Wolfe said all the HEAT x Vice City gear sold out in under 90 minutes. Macca the Gator, from an in-game GTA VI cartoon, appeared on court. A HEAT representative later said the team sold more than $1.5 million of Vice City merchandise that evening, and the Vice City Heat beat the Bucks 137-130. On 15 December RockstarINTEL, citing a Sports Business Journal report, said the HEAT put merch revenue at around $2 million for the night, an NBA franchise record against about $150,000 on a good night, and roughly $5 million in total revenue. It reports 19,446 scanned tickets, the team's best regular-season gate, an average spend of $77.23 a head, about 86% of attendees first-time game buyers and 30% travelling more than 250 miles. It says the idea began with a LinkedIn message to Rockstar's marketing team and a first meeting in February 2024.
+On 2 October the HEAT announced "A Night in Vice City" for 18 November, the eve of launch, against the Milwaukee Bucks at Kaseya Center on a one-off court. On 6 November it revealed the Nike x Cactus Jack "Vice City" uniform. On the night, the HEAT played as the Vice City Heat; fans queued in the rain for the merch, $120 Vice City jerseys were limited to one per ticket, and reporter Cameron Wolfe said all the HEAT x Vice City gear sold out in under 90 minutes. Macca the Gator, from an in-game GTA VI cartoon, appeared on court. A HEAT representative later said the team sold more than $1.5 million of Vice City merchandise that evening, and the Vice City Heat beat the Bucks 137-130. On 14 December 2026, Sports Business Journal reported that the HEAT sold $1.5 million in retail at the arena, a record for an NBA franchise, during the four-hour window for the midweek game, plus another $1.5 million in online sales, and pulled in nearly $5 million of revenue. It said a strong revenue night for the team is roughly $2 million in total, and a good retail showing about $150,000. Sports Business Journal reports 19,446 scanned tickets, the team's best regular-season gate, an average spend of $77.23 a head, nearly 86% of attendees first-time game buyers and 30% travelling more than 250 miles. It says the idea began with a LinkedIn message to Rockstar's marketing team and a first meeting in February 2024.
 
 ## Michael's Genuine: Michael's Genuine serves a Vice City menu with Rockstar Games
 
@@ -3400,6 +3414,20 @@ The HR software firm released data showing time-off requests for 19 November run
 - added: 2026-11-23
 
 Banco do Brasil ran a livestream through the night of 18 November into launch day, with influencers running activations and special offers for the online audience. There is no Rockstar deal.
+
+## Bangalore International Airport: Bangalore International Airport styles Terminal 2 in GTA 6's visual style
+
+- id: uno-bangalore-international-airport-feels-like-blr-terminal-2
+- category: unofficial
+- status: confirmed
+- type: social post
+- date: 2026-12
+- location: Bengaluru, India
+- source_name: The Times of India
+- source_url: https://timesofindia.indiatimes.com/business/india-business/gta-6-frenzy-gets-india-inc-into-the-game/articleshow/136511946.cms
+- added: 2026-12-17
+
+The Times of India reported on 7 December 2026 that Bangalore International Airport used GTA 6's visual style for Terminal 2 as part of its "Feels Like BLR" campaign. The airport's CMO, Shalini Rao, said: "GTA has a distinctive visual language and a strong cultural following, and bringing that aesthetic together with the approach to Terminal 2 created a natural intersection between global pop culture and a recognisable \"Feels Like BLR\" setting. This was a considered, trend-led execution within our larger social media strategy." There is no deal with Rockstar.
 
 ## Benza: Russian firm gives staff GTA VI release day off
 
@@ -6305,6 +6333,20 @@ Pastelerías La Esperanza illustrated two GTA-style characters with a car outsid
 
 Burger chain Patties gave out 400 symbolic time-off notes across five restaurants on 18 and 19 November, playing on players skipping work for the launch, and turned its restaurants into meeting points for fans. There is no Rockstar deal.
 
+## Paytm: Paytm ties its everyday services to the GTA 6 moment
+
+- id: uno-paytm-gta-6-moment-marketing
+- category: unofficial
+- status: confirmed
+- type: social post
+- date: 2026-11-18
+- location: India / Online
+- source_name: The Times of India
+- source_url: https://timesofindia.indiatimes.com/business/india-business/gta-6-frenzy-gets-india-inc-into-the-game/articleshow/136511946.cms
+- added: 2026-12-17
+
+The Times of India reported on 7 December 2026 that Paytm used moment marketing around the GTA 6 launch. A Paytm spokesperson said: "Our idea was to tap into this global cultural moment and creatively connect everyday use cases across Paytm's businesses with the gaming narrative." On 18 November 2026, Paytm Insurance Broking posted on LinkedIn: "GTA 6 garage plans are in the group chat. Your actual car deserves a game plan too.", pointing readers to its car insurance options. There is no deal with Rockstar.
+
 ## Pemex: Pemex presents energy sovereignty as a Vice City 'new mission'
 
 - id: uno-pemex-petrol-station-new-mission
@@ -7013,6 +7055,20 @@ Telia offered a digital code for GTA 6 Standard Edition to customers signing up 
 - added: 2026-11-19
 
 New York City cannabis dispensary Terp Bros, with its marketing firm Bud Authority, has run a 'Stock up before GTA VI drops' countdown banner since 9 November and is giving away four copies of the game, one a week from launch.
+
+## Three Sweden: Three Sweden turns its "3" logo into a "6" for the GTA 6 launch
+
+- id: uno-three-sweden-grand-theft-logo-outdoor
+- category: unofficial
+- status: confirmed
+- type: outdoor ad
+- date: 2026-11-19
+- location: Sweden
+- source_name: Best Ads on TV
+- source_url: https://www.bestadsontv.com/ad/194883/Three-Sweden-Grand-Theft-Logo
+- added: 2026-12-17
+
+Swedish telco Three Sweden, with agency Garbergs, turned its "3" logo into a "6" to mark the GTA 6 launch, pairing Three's signature gradient with the game's colours and palm trees. The line "Long wait. Fast download." linked the launch to Three broadband, offering speeds of up to 1,000 Mbps. The ad ran on selected digital outdoor screens near game retailers on launch day, 19 November 2026, and in the days that followed. There is no deal with Rockstar.
 
 ## Thuisbezorgd.nl: Thuisbezorgd.nl's 'Cheat Knop' controller orders a meal mid-game
 
