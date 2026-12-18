@@ -1,0 +1,104 @@
+{
+ "schema_version": "1.0",
+ "name": "GTA 6 Brands tracker",
+ "snapshot": "2026-12-18",
+ "generated_at": "2026-12-18T04:25:44+00:00",
+ "source": "https://www.gta6brands.com/tracker/",
+ "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
+ "cite_as": "GTA 6 Brands tracker, gta6brands.com, snapshot 18 Dec 2026. https://www.gta6brands.com/data/",
+ "corrections": "npc@gta6brands.com",
+ "counts": {
+  "entries": 570,
+  "official": 130,
+  "unofficial": 318,
+  "in_game": 122,
+  "brands": 397,
+  "publishers": 279
+ },
+ "fields": [
+  {
+   "name": "id",
+   "description": "Stable entry ID. Prefix shows the category: off-, uno- or ing-."
+  },
+  {
+   "name": "brand",
+   "description": "The brand named in the entry."
+  },
+  {
+   "name": "title",
+   "description": "Short headline for the move. Blank on in-game rows."
+  },
+  {
+   "name": "category",
+   "description": "Official, unofficial or ingame (rockstar's fictional in-game brands)."
+  },
+  {
+   "name": "status",
+   "description": "Confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)."
+  },
+  {
+   "name": "type",
+   "description": "Kind of move, e.g. social post, outdoor ad, stunt. Blank on in-game rows."
+  },
+  {
+   "name": "date",
+   "description": "Yyyy-mm-dd where the source gives a day, yyyy-mm or yyyy otherwise, blank on in-game rows."
+  },
+  {
+   "name": "location",
+   "description": "Where it happened, when the source says."
+  },
+  {
+   "name": "source_name",
+   "description": "Publisher of the source."
+  },
+  {
+   "name": "source_url",
+   "description": "Link to the source. Link to it when you repeat a claim."
+  },
+  {
+   "name": "summary",
+   "description": "One or two sentences, drawn from the source."
+  },
+  {
+   "name": "added",
+   "description": "Date the entry joined the tracker (YYYY-MM-DD)."
+  },
+  {
+   "name": "updated",
+   "description": "Date the entry was last changed, if it has been."
+  }
+ ],
+ "files": [
+  {
+   "name": "tracker.json",
+   "url": "https://www.gta6brands.com/data/snapshots/2026-12-18/tracker.json",
+   "bytes": 505066,
+   "sha256": "7488ae711aade02e3053c632bbd5ad34c64b3a11472c906d36cf0659e014e4fb"
+  },
+  {
+   "name": "tracker.csv",
+   "url": "https://www.gta6brands.com/data/snapshots/2026-12-18/tracker.csv",
+   "bytes": 328444,
+   "sha256": "b95770a3e8d896f698baeaf16b71ea1a0f5c62ed25062c786c975387ab69cc4c"
+  },
+  {
+   "name": "tracker.md",
+   "url": "https://www.gta6brands.com/data/snapshots/2026-12-18/tracker.md",
+   "bytes": 380666,
+   "sha256": "1bcb5ba5782010baff7188fc3c2637724957f2cc0d73c68c04cad199ae3958b1"
+  },
+  {
+   "name": "LICENSE.md",
+   "url": "https://www.gta6brands.com/data/snapshots/2026-12-18/LICENSE.md",
+   "bytes": 1027,
+   "sha256": "c746184669a1d8bbac00e82d19bd689d9d3f71f846acea01275652db8fb2264c"
+  },
+  {
+   "name": "README.md",
+   "url": "https://www.gta6brands.com/data/snapshots/2026-12-18/README.md",
+   "bytes": 851,
+   "sha256": "5e78ac2bc243e4e356caacdfc441e8324d68bae3f43e3b729cf4ba34ce5eb644"
+  }
+ ]
+}

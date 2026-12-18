@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-17"
-entries: 568
+snapshot: "2026-12-18"
+entries: 570
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 17 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 18 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 17 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 18 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -622,6 +622,17 @@ Named as a location category on the official IGN / MapGenie GTA VI map of Leonid
 - added: 2026-11-02
 
 New Mexican-style beer whose name means dishwater, seen on Uncle Jack's shelves in Trailer 1 and on a billboard and Jason's coffee table in Trailer 2.
+
+## Le Godet
+
+- id: ing-le-godet
+- category: ingame
+- status: new
+- source_name: PositiveLad (X)
+- source_url: https://x.com/PositiveLad/status/2133324506055995532
+- added: 2026-12-17
+
+A cookware shop in the released game, with a teal awning, a "LE GODET" sign with a small red casserole-pot icon, and white enamel casserole pots on display shelves in the window. It is widely read as a parody of Le Creuset. Seen in an in-game screenshot posted by @PositiveLad on X on 16 December 2026, captioned: "Everyone else in Vice City: GUNS. COKE. CARS. STRIPPERS. Me: Ooh, a "Le Creuset" shop. #GTA6".
 
 ## Logger Beer
 
@@ -2058,9 +2069,9 @@ Rockstar and Netflix announced on 6 August that GTA VI: An Extended Look would p
 - source_name: Culted
 - source_url: https://culted.com/sneakers/travis-scott-unveils-exclusive-gta-vi-nike-air-force-1-collaboration/
 - added: 2026-11-06
-- updated: 2026-12-04
+- updated: 2026-12-18
 
-On 5 November Travis Scott showed a black, camo and pink Air Force 1 Low with "GTA" on the midsole and six Wanted stars, saying only a few pairs were made for fans and friends. Complex confirms Travis Scott unveiled the Cactus Jack x Rockstar Games x Nike shoe on Instagram. Sneaker Bar Detroit reports the White and Black pairs release on 21 November via a SNKRS app raffle, expected at $130 each, while the multi-colour pair stays Friends and Family only, limited to 600 pairs. Citing Cactus Jack's Instagram, it adds a GTA 6 apparel collection of tees and hoodies on Nike SNKRS on 21 November at 10am ET, with more pieces on cactusjack.com from 23 November. A Cactus Jack pop-up styled as a bank vault opened at 2300 N Miami Ave in Miami from 19 to 22 November (11am to 6pm daily), selling the Air Force 1 Low, Vice City Jersey, Nike, GTA 6 and Miami Heat collections, according to Sneaker News. On 24 November at 5pm ET, Travis Scott opened a public raffle on his own website for all three Air Force 1 Lows, including the previously friends-and-family-only multi-colour "Gradient Camo" pair (limited to 600 numbered pairs): entrants play a mini-game to collect six AF1 pairs before they can enter, according to Sole Retriever. On 3 December 2026, Grail Call reported that Nike opened a surprise SNKRS launch of the already-released Black/Fire Pink pair (style JJ7604-001) at $130.
+On 5 November Travis Scott showed a black, camo and pink Air Force 1 Low with "GTA" on the midsole and six Wanted stars, saying only a few pairs were made for fans and friends. Complex confirms Travis Scott unveiled the Cactus Jack x Rockstar Games x Nike shoe on Instagram. Sneaker Bar Detroit reports the White and Black pairs release on 21 November via a SNKRS app raffle, expected at $130 each, while the multi-colour pair stays Friends and Family only, limited to 600 pairs. Citing Cactus Jack's Instagram, it adds a GTA 6 apparel collection of tees and hoodies on Nike SNKRS on 21 November at 10am ET, with more pieces on cactusjack.com from 23 November. A Cactus Jack pop-up styled as a bank vault opened at 2300 N Miami Ave in Miami from 19 to 22 November (11am to 6pm daily), selling the Air Force 1 Low, Vice City Jersey, Nike, GTA 6 and Miami Heat collections, according to Sneaker News. On 24 November at 5pm ET, Travis Scott opened a public raffle on his own website for all three Air Force 1 Lows, including the previously friends-and-family-only multi-colour "Gradient Camo" pair (limited to 600 numbered pairs): entrants play a mini-game to collect six AF1 pairs before they can enter, according to Sole Retriever. On 3 December 2026, Grail Call reported that Nike opened a surprise SNKRS launch of the already-released Black/Fire Pink pair (style JJ7604-001) at $130. On its 17 December earnings call, Nike CEO Elliott Hill said the Vice City jersey sold out at the stadium, the NBA shop and the Cactus Jack site, and that Nike sold nearly 100,000 pairs of Air Force 1s within a week of the 19 November pop-up launch, according to Modern Retail.
 
 ## Nike / Giannis Antetokounmpo: Giannis previews a GTA VI-inspired Nike Freak 8 for the HEAT's 'A Night in Vice City'
 
@@ -2897,6 +2908,20 @@ Pitchside LED boards at AC Milan v Inter on 31 October were reported with no pri
 - updated: 2026-11-13
 
 The Grand Theft Auto VI experience at Selfridges on Oxford Street opened on 9 November as a merchandise pop-up. Video Games Chronicle reports more than 60 items for sale; GTA BOOM reports prices from around £5 to a £2,500 jacket. Its centrepiece is a real Grotti Cheetah, a customised Ferrari Testarossa that Rockstar built with West Coast Customs and flew in from Miami, which Selfridges lists for sale at £1 million through its Personal Shopping service. Reports say the pop-up runs until 28 November and that some lines sold out quickly; those details are reported, not confirmed by Selfridges. First announced by Selfridges on Instagram on 5 November after a Vice City scene in its Christmas windows. On 12 November Video Games Chronicle reported that photos of a stylised GTA VI map, apparently from the Collector's Edition set on display at Selfridges, had leaked online; a post said the set was also on show at Selfridges in Manchester's Exchange Square. The Collector's Edition is not sold at Selfridges.
+
+## Sideshow Collectibles / Rockstar Games: Sideshow and Rockstar announce official GTA VI sixth-scale collectibles
+
+- id: off-sideshow-rockstar-gta-vi-sixth-scale-collectibles
+- category: official
+- status: confirmed
+- type: merch
+- date: 2026-12-17
+- location: Global
+- source_name: GTA BOOM
+- source_url: https://www.gtaboom.com/sideshow-is-making-official-gta-6-sixth-scale-figures-with-rockstar-games-dafe
+- added: 2026-12-18
+
+On 17 December Sideshow Collectibles announced a partnership with Rockstar Games for official sixth-scale GTA VI collectibles. Sideshow has opened an RSVP list on its website for updates. According to GTA BOOM and Beebom, the characters, prices, pre-order dates and release window have not been announced.
 
 ## Skyviews Miami / Bayside Marketplace: Skyviews wheel lit in Vice City colours and Pier 5 renamed "Pier VI"
 

@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "17 Dec 2026",
- "read_on_iso": "2026-12-17",
+ "read_on": "18 Dec 2026",
+ "read_on_iso": "2026-12-18",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 568,
+ "count": 570,
  "items": [
   {
    "id": "ing-24-7",
@@ -946,6 +946,23 @@
    "source_lang": "",
    "summary": "New Mexican-style beer whose name means dishwater, seen on Uncle Jack's shelves in Trailer 1 and on a billboard and Jason's coffee table in Trailer 2.",
    "added": "2026-11-02",
+   "updated": "",
+   "status_label": "new"
+  },
+  {
+   "id": "ing-le-godet",
+   "brand": "Le Godet",
+   "title": "",
+   "category": "ingame",
+   "status": "new",
+   "type": "",
+   "date": "",
+   "location": "",
+   "source_name": "PositiveLad (X)",
+   "source_url": "https://x.com/PositiveLad/status/2133324506055995532",
+   "source_lang": "",
+   "summary": "A cookware shop in the released game, with a teal awning, a \"LE GODET\" sign with a small red casserole-pot icon, and white enamel casserole pots on display shelves in the window. It is widely read as a parody of Le Creuset. Seen in an in-game screenshot posted by @PositiveLad on X on 16 December 2026, captioned: \"Everyone else in Vice City: GUNS. COKE. CARS. STRIPPERS. Me: Ooh, a \"Le Creuset\" shop. #GTA6\".",
+   "added": "2026-12-17",
    "updated": "",
    "status_label": "new"
   },
@@ -2927,9 +2944,9 @@
    "source_name": "Culted",
    "source_url": "https://culted.com/sneakers/travis-scott-unveils-exclusive-gta-vi-nike-air-force-1-collaboration/",
    "source_lang": "",
-   "summary": "On 5 November Travis Scott showed a black, camo and pink Air Force 1 Low with \"GTA\" on the midsole and six Wanted stars, saying only a few pairs were made for fans and friends. Complex confirms Travis Scott unveiled the Cactus Jack x Rockstar Games x Nike shoe on Instagram. Sneaker Bar Detroit reports the White and Black pairs release on 21 November via a SNKRS app raffle, expected at $130 each, while the multi-colour pair stays Friends and Family only, limited to 600 pairs. Citing Cactus Jack's Instagram, it adds a GTA 6 apparel collection of tees and hoodies on Nike SNKRS on 21 November at 10am ET, with more pieces on cactusjack.com from 23 November. A Cactus Jack pop-up styled as a bank vault opened at 2300 N Miami Ave in Miami from 19 to 22 November (11am to 6pm daily), selling the Air Force 1 Low, Vice City Jersey, Nike, GTA 6 and Miami Heat collections, according to Sneaker News. On 24 November at 5pm ET, Travis Scott opened a public raffle on his own website for all three Air Force 1 Lows, including the previously friends-and-family-only multi-colour \"Gradient Camo\" pair (limited to 600 numbered pairs): entrants play a mini-game to collect six AF1 pairs before they can enter, according to Sole Retriever. On 3 December 2026, Grail Call reported that Nike opened a surprise SNKRS launch of the already-released Black/Fire Pink pair (style JJ7604-001) at $130.",
+   "summary": "On 5 November Travis Scott showed a black, camo and pink Air Force 1 Low with \"GTA\" on the midsole and six Wanted stars, saying only a few pairs were made for fans and friends. Complex confirms Travis Scott unveiled the Cactus Jack x Rockstar Games x Nike shoe on Instagram. Sneaker Bar Detroit reports the White and Black pairs release on 21 November via a SNKRS app raffle, expected at $130 each, while the multi-colour pair stays Friends and Family only, limited to 600 pairs. Citing Cactus Jack's Instagram, it adds a GTA 6 apparel collection of tees and hoodies on Nike SNKRS on 21 November at 10am ET, with more pieces on cactusjack.com from 23 November. A Cactus Jack pop-up styled as a bank vault opened at 2300 N Miami Ave in Miami from 19 to 22 November (11am to 6pm daily), selling the Air Force 1 Low, Vice City Jersey, Nike, GTA 6 and Miami Heat collections, according to Sneaker News. On 24 November at 5pm ET, Travis Scott opened a public raffle on his own website for all three Air Force 1 Lows, including the previously friends-and-family-only multi-colour \"Gradient Camo\" pair (limited to 600 numbered pairs): entrants play a mini-game to collect six AF1 pairs before they can enter, according to Sole Retriever. On 3 December 2026, Grail Call reported that Nike opened a surprise SNKRS launch of the already-released Black/Fire Pink pair (style JJ7604-001) at $130. On its 17 December earnings call, Nike CEO Elliott Hill said the Vice City jersey sold out at the stadium, the NBA shop and the Cactus Jack site, and that Nike sold nearly 100,000 pairs of Air Force 1s within a week of the 19 November pop-up launch, according to Modern Retail.",
    "added": "2026-11-06",
-   "updated": "2026-12-04",
+   "updated": "2026-12-18",
    "status_label": "confirmed"
   },
   {
@@ -3928,6 +3945,23 @@
    "updated": "2026-11-13",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/selfridges/"
+  },
+  {
+   "id": "off-sideshow-rockstar-gta-vi-sixth-scale-collectibles",
+   "brand": "Sideshow Collectibles / Rockstar Games",
+   "title": "Sideshow and Rockstar announce official GTA VI sixth-scale collectibles",
+   "category": "official",
+   "status": "confirmed",
+   "type": "merch",
+   "date": "2026-12-17",
+   "location": "Global",
+   "source_name": "GTA BOOM",
+   "source_url": "https://www.gtaboom.com/sideshow-is-making-official-gta-6-sixth-scale-figures-with-rockstar-games-dafe",
+   "source_lang": "en",
+   "summary": "On 17 December Sideshow Collectibles announced a partnership with Rockstar Games for official sixth-scale GTA VI collectibles. Sideshow has opened an RSVP list on its website for updates. According to GTA BOOM and Beebom, the characters, prices, pre-order dates and release window have not been announced.",
+   "added": "2026-12-18",
+   "updated": "",
+   "status_label": "confirmed"
   },
   {
    "id": "off-skyviews-miami-bayside-marketplace-skyviews-wheel-lit",
