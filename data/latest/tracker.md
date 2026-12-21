@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-20"
-entries: 570
+snapshot: "2026-12-21"
+entries: 573
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 20 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 21 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 20 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 21 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1534,9 +1534,10 @@ Versions of the in-game fast food chains opened as concession stands inside Kase
 - type: merch
 - date: 2026-11-23
 - location: Global
-- source_name: Cactus Jack (official shop)
-- source_url: https://shop.travisscott.com/products/cj-x-grand-theft-auto-vi-logo-vice-city-tee
+- source_name: GTA BOOM
+- source_url: https://www.gtaboom.com/this-is-the-full-cactus-jack-x-nike-x-gta-6-apparel-drop-11cb
 - added: 2026-11-25
+- updated: 2026-12-20
 
 The official Cactus Jack shop is selling a Grand Theft Auto VI apparel range. Confirmed tee prices include the Logo Vice City Tee, Jack of Hearts Security Tee and I Didn't Work Today Tee at $55, the Leonida Collage Tee at $60, the Cactus Jack Nike x Grand Theft Auto VI x Miami Heat Athletic Dept Tee at $58, and the Vice City women's baby tee at $52. An apparel collection had already been mentioned in the Air Force 1 entry, with pieces on Nike SNKRS from 21 November and more on the Cactus Jack shop from 23 November.
 
@@ -1803,15 +1804,16 @@ Wingfoot Three left Ohio on 12 October in a Vice City livery, heading south towa
 
 - id: off-hard-rock-stadium-miami-dolphins-in-for-vi-message-a
 - category: official
-- status: rumoured
+- status: confirmed
 - type: sports partnership
 - date: 2026-10-11
 - location: Miami Gardens, USA
-- source_name: LLLLITL
-- source_url: https://www.llllitl.fr/2026/10/gta-vi-marketing-campaign/
+- source_name: IGN
+- source_url: https://www.ign.com/articles/rockstars-multi-million-dollar-miami-takeover-continues-to-expand-ahead-of-gta-6-launch-despite-protests-from-some-officials
 - added: 2026-11-02
+- updated: 2026-12-20
 
-An "In for VI" message with the GTA VI logo and release date was reported on the stadium screens during Dolphins v Bengals on 11 October. No primary source or official confirmation was found.
+An "In for VI" message with the GTA VI logo and release date was reported on the stadium screens during Dolphins v Bengals on 11 October. No primary source or official confirmation was found. IGN reported on 13 October 2026 that Miami's Hard Rock Stadium, home of the Miami Dolphins, was covered in GTA 6 ads over the weekend, with ads for the game and its release date on the stadium's jumbotron, and that during touchdowns the screen showed a GTA 6-themed animation with text that read "In for VI", a reference to the team scoring six points. IGN embeds an 11 October post by X user videotech showing the stadium marketing.
 
 ## Heroiks: Agency Heroiks runs GTA VI's national media campaign in France
 
@@ -2580,15 +2582,16 @@ Large GTA VI artworks appeared on walls and scaffolding on Turiner Straße near 
 
 - id: off-rockstar-games-gta-vi-screens-at-london-waterloo-station
 - category: official
-- status: rumoured
+- status: confirmed
 - type: outdoor ad
 - date: 2026-11-09
 - location: London Waterloo station, UK
-- source_name: videotech on X
-- source_url: https://x.com/videotech/status/2119774896217874561
+- source_name: Alamy (stock photo by amer ghazzal)
+- source_url: https://www.alamy.com/grand-theft-auto-vi-gta-6-digital-billboard-advertisement-at-london-waterloo-station-image761026099.html
 - added: 2026-11-10
+- updated: 2026-12-20
 
-A fan video posted on 9 November by X user videotech shows GTA VI key art and the 19 November date across the large digital screen above the platforms at London Waterloo, carrying PlayStation branding. It is seen only in social posts so far, with no news report or official confirmation of the booking.
+A fan video posted on 9 November by X user videotech shows GTA VI key art and the 19 November date across the large digital screen above the platforms at London Waterloo, carrying PlayStation branding. It is seen only in social posts so far, with no news report or official confirmation of the booking. An Alamy stock photo by contributor amer ghazzal, captioned 'Grand Theft Auto VI (GTA 6) digital billboard advertisement at London Waterloo Station' and dated 23 November 2026 at Waterloo, London, shows the advertisement.
 
 ## Rockstar Games: GTA VI wraps a King's Cross Underground tunnel
 
@@ -2884,15 +2887,16 @@ Rupa Biswas's 1982 Bengali disco track "Aaj Shanibar", which plays on Worldwide 
 
 - id: off-san-siro-stade-de-france-stadium-ads-at-milan-derby-an
 - category: official
-- status: rumoured
+- status: confirmed
 - type: sports partnership
 - date: 2026-10-31
 - location: Milan, Italy and Paris, France
-- source_name: LLLLITL
-- source_url: https://www.llllitl.fr/2026/10/gta-vi-marketing-campaign/
+- source_name: Everyeye
+- source_url: https://www.everyeye.it/notizie/vice-city-milano-gta-6-colorato-rosa-derby-milan-inter-909139.html
 - added: 2026-11-02
+- updated: 2026-12-20
 
-Pitchside LED boards at AC Milan v Inter on 31 October were reported with no primary source or official confirmation. Stade de France's own LinkedIn post confirms a separate display: 9 event banners covering 2,700 square metres of Vice City artwork on the stadium's facades, facing the A1/A86 motorway interchange, up through November around GTA VI's 19 November launch. The San Siro LED boards remain unconfirmed.
+Pitchside LED boards at AC Milan v Inter on 31 October were reported with no primary source or official confirmation. Stade de France's own LinkedIn post confirms a separate display: 9 event banners covering 2,700 square metres of Vice City artwork on the stadium's facades, facing the A1/A86 motorway interchange, up through November around GTA VI's 19 November launch. Everyeye reported on 1 November 2026 that GTA 6 turned San Siro pink for the Milan derby, with the pink GTA 6 advertising banner surrounding the whole pitch during Milan v Inter on the evening of 31 October, and shows a photo captioned as the GTA 6 advertising banner during Milan - Inter on 31 October 2026.
 
 ## Selfridges: GTA VI pop-up opens at Selfridges London, with a £1m Grotti Cheetah
 
@@ -3636,6 +3640,20 @@ Booby Trap On The River hosted a GTA VI takeover on launch night, Thursday 19 No
 - added: 2026-12-10
 
 The British Heart Foundation posted a TikTok on 28 November 2026 saying "Plot twist: the GTA 6 soundtrack could actually help you save a life", pointing to Carly Rae Jepsen's "Run Away With Me", which soundtracks a jet ski and car-chase scene in GTA VI, as "the right tempo for CPR". The charity says the song runs at 119 beats per minute, inside the 100 to 120 BPM range recommended for chest compressions, and the post carried a mission-style card reading "Learn CPR. Lucia will appreciate this", pointing viewers to its free online CPR session. No Rockstar involvement or agency is named, and the charity's framing is reported rather than an official tie-in.
+
+## Brownstein Group: Brownstein Group's holiday card is a playable GTA-style agency game
+
+- id: uno-brownstein-group-grind-time-advertising-xxvi-holiday-game
+- category: unofficial
+- status: confirmed
+- type: digital
+- date: 2026-12-18
+- location: Philadelphia, US / Online
+- source_name: Campaign US
+- source_url: https://www.campaignlive.com/article/grand-theft-auto-vi-meets-agency-life-playable-holiday-card/1978124
+- added: 2026-12-20
+
+Philadelphia agency Brownstein Group made its 2026 holiday card, Grind Time Advertising 'XXVI, a browser game that riffs on GTA. Players take the role of a creative director who has to launch a campaign for a made-up soda brand before the end of the business day, or miss the office holiday party, while dealing with an influencer meltdown, an AI tool wiping out creative assets, a press crisis and a client going dark on approvals. Players can mock up designs in an in-game tool and see them on virtual billboards, and a human resources team chases players who push workplace antics too far, riffing on GTA's wanted levels. The game threads in Philadelphia landmarks and real Brownstein client work, carries a tongue-in-cheek content rating ("Rated M for Marketers") and runs on desktop and mobile browsers at holiday.brownstein.group. Campaign US covered it on 18 December 2026. There is no deal with Rockstar.
 
 ## BT: BT says GTA VI pre-downloads caused its second-biggest traffic peak
 
@@ -4842,7 +4860,7 @@ UAE games retailer Geekay announced midnight launch events across its Dubai stor
 - source_name: STT Info (Gigantti press release)
 - source_url: https://www.sttinfo.fi/tiedote/72408572/gta-vi-lahestyy-gigantin-pelirauhasopimus-pelastaa-kodit-riidoilta?lang=fi
 - added: 2026-11-10
-- updated: 2026-12-06
+- updated: 2026-12-20
 
 Finnish electronics retailer Gigantti published printable contracts for households to agree GTA VI play time: release day (Easy), release week (Normal) or a month in return for favours like chores (Hard). Uploading a signed contract gives a 10% code on regular-priced gaming accessories and entry into a draw for a PS5 Slim and GTA VI, until 15 November; Gigantti says Rockstar, Take-Two and Sony are not involved.
 
@@ -4915,6 +4933,20 @@ Grubhub offered $10 off orders of $10 or more with the code OUTOFOFFICE from 9am
 - added: 2026-11-02
 
 Guinness World Records responded to the delay by pointing to Duke Nukem Forever's record for the longest video game development, 14 years and 43 days.
+
+## Haedal Law Office: Haedal Law Office's GTA-style parody trailer: "you call your lawyer"
+
+- id: uno-haedal-law-office-gta-style-parody-trailer
+- category: unofficial
+- status: confirmed
+- type: video
+- date: 2026-12-17
+- location: Seoul, South Korea / Online
+- source_name: Haedal Law Office (YouTube)
+- source_url: https://www.youtube.com/watch?v=khezpePAIvU
+- added: 2026-12-20
+
+Haedal Law Office, a law office in Seoul, posted a 77-second GTA-style parody trailer on YouTube on 17 December 2026, on the channel of its lawyer Min Sang Bin. The trailer, presented as a GTA-style parody with a palm tree emoji in its title, carries the line "When it all goes wrong, you don't run. You call your lawyer." and ends with one message: tell your lawyer everything, from the beginning. The description says it is a parody and not affiliated with Rockstar Games.
 
 ## Havan: Havan's Osasco store offers free GTA VI play stations over launch weekend
 
@@ -5969,14 +6001,15 @@ Hoy Como Ayer, The Scapegoat and Chug's Diner are serving limited-time GTA VI co
 
 - id: uno-mibtl-media-two-paid-days-to-play-gta-vi
 - category: unofficial
-- status: rumoured
+- status: confirmed
 - type: stunt
 - date: 2026-06-30
-- source_name: Fonk magazine
-- source_url: https://fonkmagazine.com/artikelen/gaming/werkgever-staat-medewerkers-toe-twee-dagen-betaald-te-gamen-77043.html
+- source_name: MIBTL Media (LinkedIn)
+- source_url: https://nl.linkedin.com/posts/mibtl-media_gta-fever-press-release-activity-7477995235558490112-hIYx
 - added: 2026-11-15
+- updated: 2026-12-20
 
-Fonk magazine reports that MIBTL Media, a media agency, has an internal arrangement giving employees two paid days, Thursday 19 and Friday 20 November, to play GTA VI, with conditions: staff share screenshots, complete challenges and document moments as proof of progress. Quotes managing director Viktor Wubbe. The article is dated 30 June 2026 and is the only source found, so treat the arrangement as reported rather than confirmed.
+Fonk magazine reports that MIBTL Media, a media agency, has an internal arrangement giving employees two paid days, Thursday 19 and Friday 20 November, to play GTA VI, with conditions: staff share screenshots, complete challenges and document moments as proof of progress. Quotes managing director Viktor Wubbe. The article is dated 30 June 2026 and is the only source found, so treat the arrangement as reported rather than confirmed. MIBTL Media's own LinkedIn post, headed 'GTA Fever [press release]' and published on 1 July 2026, confirms the arrangement: 'GTA Fever bij ons officieel toegestaan. Sterker nog: 48 hours of GTA Fever is vooraf approved', on the condition that staff share screenshots, completed challenges and stories at lunch. In the comments the agency links the Fonk magazine article and an Emerce report, both headlined as two paid days to game.
 
 ## Migros: "Migi City" AI trailer in GTA VI style
 
@@ -6614,6 +6647,21 @@ Posh Management posted a GTA VI holiday notice for launch day that read: "Thursd
 
 PostNL's 'Midnight Release' had a PostNL employee and a creator deliver a GTA 6 Ultimate Edition package in the middle of the night to three gamers, Morrog, Ayv3e and Martin Verschoor, around the night of 11 to 12 November. The Invaders was the agency. There is no Rockstar deal.
 
+## PowerA: PowerA launches Vice City-styled Tropical Vibes controllers
+
+- id: uno-powera-tropical-vibes-vice-city-controllers
+- category: unofficial
+- status: confirmed
+- type: product
+- date: 2026-11-19
+- location: Global
+- source_name: PowerA
+- source_url: https://www.powera.com/tropical-vibes/
+- added: 2026-12-21
+- updated: 2026-12-21
+
+PowerA's Tropical Vibes range of Xbox Series X|S controllers, Beach Vibes (wireless) and Moonlit Palms (wired), was teased by PowerA on X on 19 November with the line "Vice City is waiting. Choose your side." On 19 December Amazon Video Games promoted the Beach Vibes Advantage Wireless Controller with "Vibe and Ride. Welcome back to the sunshine state of mind." There is no licensing deal with Rockstar.
+
 ## Privé Porter / Moneybags: One-of-one Vice City Hermès Birkin, covered in Swarovski crystals
 
 - id: uno-prive-porter-moneybags-vice-city-hermes-birkin
@@ -7215,10 +7263,10 @@ Car rental marketplace Turo ran a free one-day 'Cheat Codes' event at Campbells 
 - type: promotion
 - date: 2026-12-01
 - location: Miami and London / Online
-- source_name: Turtle Beach
-- source_url: https://www.turtlebeachpalmhunt.com/
+- source_name: IGN
+- source_url: https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl
 - added: 2026-12-02
-- updated: 2026-12-02
+- updated: 2026-12-20
 
 On 1 December 2026, headset brand Turtle Beach and agency GUT New York launched Palm Hunt, a contest offering $25,000 to the player who finds the palm tree in GTA VI that most closely resembles the brand's logo. Players upload an unedited in-game screenshot to turtlebeachpalmhunt.com between 1 and 10 December 2026; the site scores each image on trunk position and curvature, frond count and angle, and overall silhouette, and professional arborist Andrew the Arborist helps choose the winner from the shortlist. The campaign is supported by mobile billboards in Miami and London, plus Miami wild postings that previewed the launch. CMO Kate Zibell said, "This moment belongs to gamers, and we wanted to be part of the experience, not an ad running beside it." Turtle Beach calls the prize the largest real-world cash prize tied to the GTA VI launch. The contest is Turtle Beach's own promotion, not a Rockstar partnership.
 
