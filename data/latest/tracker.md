@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-21"
-entries: 573
+snapshot: "2026-12-23"
+entries: 577
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 21 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 23 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 21 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 23 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1897,9 +1897,9 @@ The launch trailer, released on 15 October, confirmed French duo Justice as comp
 - source_name: Rockstar Newswire
 - source_url: https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice
 - added: 2026-11-02
-- updated: 2026-12-12
+- updated: 2026-12-23
 
-Rockstar announced Grand Theft Auto VI: Original Score, composed by Justice (Gaspard Augé and Xavier de Rosnay), with the single "Pusher" with Gesaffelstein out on the day of the announcement. The score came out on 11 December 2026 on streaming, CD and vinyl via Because Music, Ed Banger and Rockstar Games, with physical editions including a double CD, a triple black vinyl and a limited triple crystal clear vinyl. Billboard reports the released project has 51 tracks and runs for three hours and 20 minutes. It includes the earlier singles "Starting From Zero" with Michael McDonald, "Pusher" with Gesaffelstein and "Flower In a Hurricane" with Tame Impala, SZA and King Gizzard and the Lizard Wizard, plus two new collaborations: "The Night's Coming" featuring Djo and "My Only Vice" featuring The Weeknd. Rolling Stone Canada had reported before release that The Weeknd was a performer and co-writer on "My Only Vice". Wealth of Geeks says a claim that the song was "game-exclusive" came from a misreported TV interview, not from Justice or Rockstar.
+Rockstar announced Grand Theft Auto VI: Original Score, composed by Justice (Gaspard Augé and Xavier de Rosnay), with the single "Pusher" with Gesaffelstein out on the day of the announcement. The score came out on 11 December 2026 on streaming, CD and vinyl via Because Music, Ed Banger and Rockstar Games, with physical editions including a double CD, a triple black vinyl and a limited triple crystal clear vinyl. Billboard reports the released project has 51 tracks and runs for three hours and 20 minutes. It includes the earlier singles "Starting From Zero" with Michael McDonald, "Pusher" with Gesaffelstein and "Flower In a Hurricane" with Tame Impala, SZA and King Gizzard and the Lizard Wizard, plus two new collaborations: "The Night's Coming" featuring Djo and "My Only Vice" featuring The Weeknd. Rolling Stone Canada had reported before release that The Weeknd was a performer and co-writer on "My Only Vice". Wealth of Geeks says a claim that the song was "game-exclusive" came from a misreported TV interview, not from Justice or Rockstar. On 22 December 2026, Billboard reported that the score debuted at No. 1 on its Top Dance Albums chart dated 26 December, with 41,000 equivalent album units in the US from 11 to 17 December, Justice's fourth No. 1 on that chart.
 
 ## Justice: Justice to play a GTA VI DJ set at Mia Mao in Paris
 
@@ -2331,6 +2331,20 @@ New York music production company Pull posted on its Instagram account on 1 Dece
 - updated: 2026-12-04
 
 RIMOWA partnered with Rockstar Games on a special-edition case holding a custom PlayStation 5, its controllers and a copy of GTA VI. It is an exclusive Friends & Family edition and will not be sold to the public. On 2 December, GTA creator TGG posted a thank-you to Rockstar Games and PlayStation for a custom kit, calling it one of the coolest things he had ever received. His photos show a black custom PlayStation 5 with palm-tree panels, a RIMOWA case, themed controllers, a copy of the game, and a Rockstar plaque marked 067/100. On 3 December, Hideo Kojima posted a thank-you for a gift; 3DM International and FluxGamer report that his kit was a white custom PlayStation 5 Pro in a RIMOWA case.
+
+## Rockstar Games / 1XRUN: 1xRUN helps bring real artists' tattoos and murals into GTA VI
+
+- id: off-rockstar-1xrun-gta-vi-real-tattoo-artists
+- category: official
+- status: confirmed
+- type: digital
+- date: 2026-11-19
+- location: Global
+- source_name: Noticias de Navarra
+- source_url: https://www.noticiasdenavarra.com/gente/2026/12/22/oniricottt-tatuador-vasco-creado-130-disenos-gta-vi-tiene-propio-estudio-videojuego-bilbao-11882835.html
+- added: 2026-12-23
+
+Noticias de Navarra reported on 22 December 2026 that Bilbao tattooist Oniricottt is one of 25 tattoo artists credited in GTA VI, and is said to have made about 130 designs and to have his own tattoo studio in the game. Citing USA Today, it says Rockstar worked with the creative agency 1XRUN, which acted as intermediary with the artists. Paris Match Belgium reported on 20 December that Brussels tattooist Indy Voet made 50 to 60 designs for the game, which players can get at its Freedom Tattoo parlour. On 20 November, WDIV in Detroit reported that Detroit art company 1xRUN helped curate street art, murals and tattoos from more than 50 real artists for the game, including a van with artwork by Denial and a tattoo shop created by the artist collective Faile.
 
 ## Rockstar Games / Atlantic Records: GTA VI album listening parties in 230-plus US record stores
 
@@ -3053,8 +3067,9 @@ Sylvie Vartan's song "Danse ta vie", released more than 40 years ago, plays on K
 - source_name: GTA BOOM
 - source_url: https://www.gtaboom.com/ad-experts-say-rockstar-is-wasting-gta-6-billboards-on-fake-brands-c809
 - added: 2026-12-08
+- updated: 2026-12-23
 
-GTA BOOM reported on 7 December 2026 that marketing podcast hosts Camille Moore and Phillip Millar, of The Art of the Brand, said advertising executives are frustrated that Rockstar Games will not sell real brand placements inside GTA VI. Moore said "there are so many CMOs that are so pissed" at being locked out of what Millar called "the most valuable advertising real estate on the planet", pointing to the paid in-game placement models used by NBA 2K and Fortnite. Take-Two Interactive chief executive Strauss Zelnick has ruled out product placement, saying "it's a fictional world and everything in it is fictional... we're not even at risk of doing brand partnerships because all the brands are made up", and that ads in a $70 to $80 game "would seem unfair".
+GTA BOOM reported on 7 December 2026 that marketing podcast hosts Camille Moore and Phillip Millar, of The Art of the Brand, said advertising executives are frustrated that Rockstar Games will not sell real brand placements inside GTA VI. Moore said "there are so many CMOs that are so pissed" at being locked out of what Millar called "the most valuable advertising real estate on the planet", pointing to the paid in-game placement models used by NBA 2K and Fortnite. Take-Two Interactive chief executive Strauss Zelnick has ruled out product placement, saying "it's a fictional world and everything in it is fictional... we're not even at risk of doing brand partnerships because all the brands are made up", and that ads in a $70 to $80 game "would seem unfair". On 22 December 2026, Reel 360 News reported a Metricform study of social posts from 14 October to 13 December: of 680 comments specifically about real advertising in GTA VI, about 93% opposed it, while 18% of 1,240 mentions of the game's parody brands wanted the products to exist in real life. Reel 360 notes it is not a representative survey of players.
 
 ## The Weather Channel: The Weather Channel forecasts Leonida's weather with Rockstar screenshots
 
@@ -3101,20 +3116,20 @@ Zurich musician Tillmann Ostendarp, also known as DJ Real Madrid and the drummer
 
 Tove Lo released 'Blood In Your Eyes', the latest single from Grand Theft Auto VI: The Album, on 10 November. NME reports the track also features on a new GTA VI video announcing that pre-loads are live. The album of 34 original tracks is due on 20 November, the day after the game, and eight songs from it had already been released.
 
-## Travis Scott: Travis Scott reportedly films a music video with GTA VI's Lucia
+## Travis Scott: Travis Scott's "Burn This Sh*t Down" video with GTA VI's Lucia due 23 December
 
 - id: off-travis-scott-burn-this-down-music-video
 - category: official
-- status: rumoured
+- status: confirmed
 - type: music
-- date: 2026-12-09
+- date: 2026-12-23
 - location: Miami, US
 - source_name: Beebom
 - source_url: https://beebom.com/travis-scott-gta-6-song-music-video-rumor/
 - added: 2026-12-10
-- updated: 2026-12-15
+- updated: 2026-12-23
 
-Travis Scott is reportedly filming a new music video for "Burn This Sh*t Down", his song on the GTA VI soundtrack, starring Manni L. Perez, the actress who plays Lucia Caminos. Behind-the-scenes photos surfaced online on 9 December 2026 showing Scott and Perez with a film crew in Miami's Little Haiti neighbourhood, and GTA BOOM reports further set photos from NFR Podcast on X showing cameras and filming equipment. Neither Scott, Perez nor Rockstar has confirmed the video or a release date, and it remains unclear whether Perez is reprising her role as Lucia on screen. On 14 December 2026, Beebom and GTA BOOM reported that Perez appeared in an Instagram gallery shared that day by Barry Hefner, wearing a gold dress that resembles one Lucia can wear in the game. Both say neither Perez nor Scott has confirmed what the photos are for, and that nothing reported so far ties them to the rumoured video.
+On 22 December 2026, Manni L. Perez, the actress who plays Lucia Caminos in GTA VI, posted a 70-second teaser on Instagram for Travis Scott's "Burn This Sh*t Down" video, captioned "TOMORROW" and tagging Scott, pointing to a 23 December release. Inven Global notes the caption gives no time or platform, does not say what role Perez plays and does not mention Rockstar Games or GTA VI. The song is on Grand Theft Auto VI: The Album (Deluxe Edition). It follows reports from 9 December of a shoot in Miami's Little Haiti neighbourhood.
 
 ## Tripping Animals Brewing: Pißwasser, Patriot and No Mames Vice City beers go on sale
 
@@ -4621,6 +4636,20 @@ Employment platform Employment Hero says annual leave bookings for Thursday 19 N
 - added: 2026-11-23
 
 Travel agency eSky Group said searches for flights from Poland to Miami rose 215% year on year from 21 September to 15 November, with Miami package searches up 545% in Romania and 500% in Bulgaria.
+
+## Europe 2: Europe 2 gives away Justice's GTA VI score on vinyl
+
+- id: uno-europe-2-justice-gta-vi-score-vinyl-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-21
+- location: France
+- source_name: Europe 2
+- source_url: https://www.europe2.fr/news/gagnez-le-vinyle-de-justice-la-bande-originale-de-gta-vi-avec-europe-2-149905.html
+- added: 2026-12-23
+
+On 21 December 2026, French radio station Europe 2 published a competition offering the vinyl of GTA VI: Original Score, the soundtrack by French duo Justice released on 11 December.
 
 ## Fair Work Ombudsman: Australian workplace regulator uses GTA 6 to explain unpaid leave
 
@@ -6477,6 +6506,20 @@ PETA supporters protested outside a GTA VI Burger Shot pop-up restaurant at Skin
 
 Philips TV in France posted an Ambilight ad: 'Si tu vas passer des heures à semer la police... autant avoir les gyrophares qui continuent jusque sur les murs'. Virginie Guimaraes, marketing lead France, posted it on LinkedIn, according to RMC. There is no Rockstar deal.
 
+## Pickswise: Pickswise runs a Christmas PS5 and GTA VI giveaway
+
+- id: uno-pickswise-ps5-gta-vi-christmas-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-22
+- location: United States
+- source_name: Pickswise on X
+- source_url: https://x.com/Pickswise/status/2135420560330854822
+- added: 2026-12-23
+
+On 22 December 2026, sports betting media brand Pickswise posted on X that one day was left to win a PS5 and GTA VI. The post says the giveaway ends on 23 December at 8pm ET, needs no purchase and is open to people aged 21 and over in the US and DC, with entry through its pinned post. The post states no Rockstar partnership.
+
 ## Pima County Sheriff's Office: Pima County Sheriff: 'Real-life laws don't come with cheat codes'
 
 - id: uno-pima-county-sheriff-s-office-pima-county-sheriff-real-life-laws-don-t-come-with-cheat-cod
@@ -6732,6 +6775,20 @@ Lewis Tutssel, Industry Creative Lead for Gaming at Reddit, told Marketing Chief
 - added: 2026-11-14
 
 HR and payroll platform Remote says leave booked for 19 November is 32% higher than the same Thursday in 2025, the biggest jump for any game launch since 2022, with the UK at 1.42x and Gen Z at nearly double. Its 'Wanted: Time Off' page uses bookings as of 5 November and says about 1 in 170 leave notes name the game.
+
+## RIG Gaming (Nacon): RIG pitches headset Mod-Sets as a gift for GTA 6 grinders
+
+- id: uno-rig-gaming-horizon-haze-gta-6-christmas-gift
+- category: unofficial
+- status: confirmed
+- type: social post
+- date: 2026-12-22
+- location: Online
+- source_name: RIG Gaming on X
+- source_url: https://x.com/RIGGaming/status/2135504913857740825
+- added: 2026-12-23
+
+On 22 December 2026, RIG Gaming posted on X pitching its Horizon Haze Mod-Sets as "the perfect Christmas gift for that friend or family member who's been grinding GTA 6 for a month with no breaks", with a link to Nacon's US shop. The post states no Rockstar partnership.
 
 ## Rosa Sky Rooftop: Rosa Sky rooftop hosts a 'Vice City: Game On' launch night
 
