@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-23"
-entries: 577
+snapshot: "2026-12-24"
+entries: 585
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 23 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 24 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 23 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 24 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -312,6 +312,17 @@ Fictional makeup brand on Rockstar's real-world Miami ads, including a multi-sto
 - added: 2026-11-21
 
 Art deco hotel in Trailer 2, with tables under pink awnings.
+
+## Drip Drops
+
+- id: ing-drip-drops
+- category: ingame
+- status: new
+- source_name: Mizlygames (X)
+- source_url: https://x.com/Mizlygames/status/2135424303243886940
+- added: 2026-12-23
+
+Streetwear clothing store in La Perle, Vice City, selling its own branded T-shirts, sweatshirts, hoodies, track pants and caps from $32 to $165. Its storefront sign and in-game map label appear in gameplay clips posted on X by @Mizlygames on 22 December 2026 and @RoundtableSpace on 23 December 2026, which show a hidden back room with two safes, jewellery and a pickup the game labels "Purple Drank".
 
 ## eCola
 
@@ -1255,6 +1266,17 @@ Aqua-kitted football team whose jersey appears in Trailer 2, on Dre'Quan and on 
 
 Basketball side whose cap Dre'Quan wears in Trailer 2, with its logo on the Sahara Arena in screenshots.
 
+## Vice Vinyl
+
+- id: ing-vice-vinyl
+- category: ingame
+- status: new
+- source_name: HELLOO_YT (X)
+- source_url: https://x.com/HELLOO_YT/status/2135414942350389441
+- added: 2026-12-23
+
+Mod shop in the Stockyard area of Vice City, described on the in-game map as a "Mod shop known for its custom wraps and liveries". It first appeared in Trailer 1 and sells its own branded sweatshirts, T-shirts and caps. Its map label appears in a gameplay clip posted on X by @HELLOO_YT on 22 December 2026, where the player removes a livery from a Drifter Elegy.
+
 ## WAiNK
 
 - id: ing-waink
@@ -2114,9 +2136,9 @@ Rockstar opened pre-orders on 24 September for a $399.99 collectible set themed 
 - source_name: Panini America
 - source_url: https://blog.paniniamerica.net/panini-and-rockstar-games-announce-grand-theft-auto-vi-trading-card-collection/
 - added: 2026-11-24
-- updated: 2026-12-09
+- updated: 2026-12-23
 
-On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set. On 4 December 2026, Sports Trading Cards UK listed a hobby-box pre-order at £170, with an estimated ship date of 18 December 2026. Panini America's own product page was still marked coming soon, with no price. GameStop opened pre-orders for the hobby box on 4 December 2026 at $299.99, with an estimated release date of 18 December 2026 that Panini says may still change. As of 9 December 2026, Panini America's product page still shows the hobby box as Coming Soon with no price or release date, and lists football, NIL, basketball, BIG3 and English Football League sets, four packs of four cards per box and 16 boxes per case. Game Rant (5 December) reports hobby boxes from $299.99 at GameStop or $249.95 at some stores, with an estimated 18 December release that may change, and about $4,000 for a 16-box case. Those retailer prices are not confirmed by Panini, and the roughly $4,000 case price in particular is unconfirmed.
+On 24 November 2026, Panini America announced a partnership with Rockstar Games for officially licensed trading cards, the GTA VI: Sports Trading Card Collection, going on sale 18 December 2026. The collection features real-world versions of in-game card collectibles found throughout the world of Grand Theft Auto VI, built around fictional sports stars and teams, mixing stylised artwork with in-game character renders. The 70-card base set breaks down into 30 normal cards, 9 illustrated, 9 retro, 10 rookie and 12 wrestling cards, plus Legend and Legacy parallels in Bronze (numbered to 49), Silver (numbered to 25) and 1-of-1 Gold. Each four-pack hobby box includes on average two Rookies, one Retro, one Illustrated and four Special Silvers, plus rare-numbered cards and team colour parallels including Silver, Pink, Teal and Light Blue. Retailers have started listing a 16-box hobby case for the 18 December release, including Steel City Collectibles at $3,999.95. Cardlines reported Dave & Adam's taking hobby-box preorders at $299.95. Panini's own product page still lists the hobby box as coming soon, with no price, and has not confirmed a box or case price or which regions beyond the US will get the set. On 4 December 2026, Sports Trading Cards UK listed a hobby-box pre-order at £170, with an estimated ship date of 18 December 2026. Panini America's own product page was still marked coming soon, with no price. GameStop opened pre-orders for the hobby box on 4 December 2026 at $299.99, with an estimated release date of 18 December 2026 that Panini says may still change. As of 9 December 2026, Panini America's product page still shows the hobby box as Coming Soon with no price or release date, and lists football, NIL, basketball, BIG3 and English Football League sets, four packs of four cards per box and 16 boxes per case. Game Rant (5 December) reports hobby boxes from $299.99 at GameStop or $249.95 at some stores, with an estimated 18 December release that may change, and about $4,000 for a 16-box case. Those retailer prices are not confirmed by Panini, and the roughly $4,000 case price in particular is unconfirmed. The collection went on sale on 18 December 2026. GTA BOOM reported on 20 December 2026 that Panini's own product page lists the hobby box at $100 and now marks it sold out, that it sold out in minutes, that Midwest Cards listed the same box at $299.95, and that boxes reportedly appeared on resale sites within hours at up to $599.99, with Panini yet to say whether a second print run is coming. HobbyMonitor reported that sealed boxes sold for a median of about $250 on release day and had slid to about $200 since.
 
 ## PlayStation: PlayStation calls GTA VI the biggest launch in PlayStation history
 
@@ -3116,7 +3138,7 @@ Zurich musician Tillmann Ostendarp, also known as DJ Real Madrid and the drummer
 
 Tove Lo released 'Blood In Your Eyes', the latest single from Grand Theft Auto VI: The Album, on 10 November. NME reports the track also features on a new GTA VI video announcing that pre-loads are live. The album of 34 original tracks is due on 20 November, the day after the game, and eight songs from it had already been released.
 
-## Travis Scott: Travis Scott's "Burn This Sh*t Down" video with GTA VI's Lucia due 23 December
+## Travis Scott: Travis Scott releases "Burn This Sh*t Down" video starring GTA VI's Lucia
 
 - id: off-travis-scott-burn-this-down-music-video
 - category: official
@@ -3124,12 +3146,12 @@ Tove Lo released 'Blood In Your Eyes', the latest single from Grand Theft Auto V
 - type: music
 - date: 2026-12-23
 - location: Miami, US
-- source_name: Beebom
-- source_url: https://beebom.com/travis-scott-gta-6-song-music-video-rumor/
+- source_name: NME
+- source_url: https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830
 - added: 2026-12-10
 - updated: 2026-12-23
 
-On 22 December 2026, Manni L. Perez, the actress who plays Lucia Caminos in GTA VI, posted a 70-second teaser on Instagram for Travis Scott's "Burn This Sh*t Down" video, captioned "TOMORROW" and tagging Scott, pointing to a 23 December release. Inven Global notes the caption gives no time or platform, does not say what role Perez plays and does not mention Rockstar Games or GTA VI. The song is on Grand Theft Auto VI: The Album (Deluxe Edition). It follows reports from 9 December of a shoot in Miami's Little Haiti neighbourhood.
+On 23 December 2026, Travis Scott released the music video for "Burn This Sh*t Down", a song from Grand Theft Auto VI: The Album (Deluxe Edition), starring Manni L. Perez, the actress who plays Lucia Caminos in the game. Directed by Gabriel Moses and filmed in Miami, it takes its cue from GTA VI, with scenes of police, robberies and Scott's crew playing the game on PS5. RockstarINTEL notes the song plays in the game's first chapter as Lucia flees the police. It follows a teaser Perez posted on 22 December and reports from 9 December of a shoot in Little Haiti.
 
 ## Tripping Animals Brewing: Pißwasser, Patriot and No Mames Vice City beers go on sale
 
@@ -3541,6 +3563,20 @@ Big Americans renamed 19 November 'Ultimate Game Day' on its socials and ran a R
 - added: 2026-11-21
 
 Big Brand Tire & Service and its family of brands, including Belle Tire and Tire World, offered free locking lug nuts with a qualifying wheel purchase on 19 November, worth up to $200,000 in total. CEO Joe Buscaglia said the aim was to make sure the only thing stolen that day was virtual. The release was issued on 16 November.
+
+## Binance Wallet: Binance Wallet puts Panini's GTA VI card boxes in a crypto gacha
+
+- id: uno-binance-wallet-panini-gta-vi-sealed-break
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-21
+- location: Global
+- source_name: Binance Wallet on X
+- source_url: https://x.com/BinanceWallet/status/2134942746251350049
+- added: 2026-12-22
+
+On 21 December 2026, Binance Wallet announced a "Sealed Break" gacha, powered by Renaiss, with 160 factory-sealed 2026 Panini GTA VI Hobby Boxes as the top prizes. Each draw costs 4.44 USDT, and the pool also includes football player cards.
 
 ## Bitget: Bitget CEO trades a day off for an in-game crypto screenshot
 
@@ -4394,6 +4430,20 @@ A Facebook post announcing a new product joked that Domino's had delivered, so n
 - added: 2026-11-02
 
 Replying to Rockstar's delay announcement, Domino's UK told Rockstar to call if it needed help delivering. The account has made earlier GTA 6 jokes on X.
+
+## Domitys: Domitys senior residences put GTA VI in residents' hands
+
+- id: uno-domitys-gta-vi-senior-residence-sessions
+- category: unofficial
+- status: confirmed
+- type: event
+- date: 2026-12-08
+- location: L'Union, Haute-Garonne, France
+- source_name: La Dépêche du Midi
+- source_url: https://www.ladepeche.fr/2026/12/23/reportage-quand-des-residents-dune-maison-pour-seniors-se-challengent-avec-le-jeu-video-phenomene-gta-6-pres-de-toulouse-cest-un-peu-trop-violent-pour-13690807.php
+- added: 2026-12-24
+
+French senior living company Domitys ran a GTA VI session at its residence in L'Union near Toulouse on 8 December, La Dépêche reports, with just under ten residents trying the game, one of them aged 98. Staff took the idea from another Domitys residence, and the company runs a weekly technology activity to get residents used to digital tools. Dexerto reported an earlier session at the Domitys residence in Serris, near Paris, on 20 November.
 
 ## DoorDash: DoorDash: Miami late-night orders up nearly 25% on GTA VI launch night
 
@@ -6364,6 +6414,20 @@ One Day Agency commissioned a YouGov survey of 1,000 UK adults on launch day pla
 
 The Indonesian eyewear retailer posted GTA-style art of its stores, products and customers: 'GTA VI drops this week. Our 100th is still loading. 99 will do for now.'
 
+## Orange España: Orange España makes a PS5 with GTA VI its Christmas prize
+
+- id: uno-orange-espana-gta-vi-christmas-ps5-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-21
+- location: Spain
+- source_name: Orange España on X
+- source_url: https://x.com/orange_es/status/2134967116478423384
+- added: 2026-12-22
+
+On 21 December 2026, Orange España launched a Christmas competition on X with a PlayStation 5 and GTA VI as the prize, inviting people to "conquer Vice City with Orange". To enter, people follow the account, repost, and name who they would take on their first GTA VI mission with the hashtag #LaNAVIDADdeOrange.
+
 ## Panther Coffee: Panther Coffee releases a limited GTA VI coffee collection
 
 - id: uno-panther-coffee-gta-vi-coffee-blends-and-cups
@@ -6804,6 +6868,20 @@ On 22 December 2026, RIG Gaming posted on X pitching its Horizon Haze Mod-Sets a
 
 The Brickell rooftop bar is running a one-night GTA-inspired takeover on launch day, with themed cocktails like Sky City and 5 Star, a 'Caviar on Credit' tequila shot with a caviar bump and a free caviar bump for those who RSVP. It is not a Rockstar partnership.
 
+## Royal Caribbean: Royal Caribbean uses GTA VI's lookalike cruise ship to sell real trips
+
+- id: uno-royal-caribbean-gta-vi-cruise-ship-lookalike
+- category: unofficial
+- status: confirmed
+- type: digital
+- date: 2026-12-21
+- location: United Kingdom
+- source_name: Verge Magazine
+- source_url: https://vergemagazine.co.uk/decades-most-anticipated-video-game-inspires-real-world-miami-adventures-with-royal-caribbean/
+- added: 2026-12-22
+
+On 21 December 2026, Verge Magazine published a piece tagged GTA that points to the cruise ship in "the decade's most anticipated video game", which resembles Royal Caribbean's Voyager Class, and promotes the line's December offers and Miami sailings without naming the game in its text. Travel Weekly reported on 26 November that the company was using fans' interest in the ship to encourage real-life Miami and Voyager Class holidays, and that no official link between the line and the game's ship has been confirmed.
+
 ## Samsung Benelux: Samsung and ID.nl host a 'Miami Mansion' in Amsterdam for launch week
 
 - id: uno-samsung-benelux-miami-mansion-amsterdam
@@ -6860,6 +6938,20 @@ The market data firm launched a GTA VI sales tracker and estimated about 12 mill
 - added: 2026-11-19
 
 Real estate firm SERHANT's founder Ryan Serhant told an employee in a video they needed 400,000 likes to close the office; it passed 1.6 million. A memo seen by Business Insider gives all employees an extra floating holiday this year, usable on launch day.
+
+## SickKids Foundation / Ryan Reynolds: Ryan Reynolds turns GTA VI into "Nice City" for SickKids' holiday appeal
+
+- id: uno-sickkids-ryan-reynolds-nice-city-holiday-video
+- category: unofficial
+- status: confirmed
+- type: video
+- date: 2026-12-16
+- location: Canada
+- source_name: Collider
+- source_url: https://collider.com/ryan-reynolds-gta-6-christmas-video-sickkids-foundation-2026/
+- added: 2026-12-18
+
+Ryan Reynolds' eighth holiday video for the SickKids Foundation in Toronto spoofs GTA VI with a 45-second clip set in "Nice City", where characters line up outside the hospital with bags of money to donate instead of committing crimes. Reynolds voices a character in his Christmas sweater. Collider reports that Maximum Effort developed the concept, with visual effects by Christos Mavridis. RBC is matching donations up to $500,000 until midnight on 31 December, and the campaign has raised more than $5.2 million over the years.
 
 ## FairPrice / Visit Singapore / Life4Cuts: Singapore brands join the viral CJ meme trend
 
@@ -7483,7 +7575,7 @@ Universal Pictures posted a Bruce Almighty GIF of Jim Carrey captioned "me finis
 - source_url: https://fortune.com/2026/08/20/grand-theft-auto-six-days-off-from-work-anticipating-gen-z-millennial-hype-rockstar-games-take-two-interactive/
 - added: 2026-11-02
 
-A memo dated 28 July offered soldiers of the 9th Engineer Battalion who re-enlisted between 1 August and 14 November a four-day pass from 20 to 23 November to play GTA 6. Dexerto noted the Army had not confirmed the memo; Fortune later reported 20 soldiers had taken up the offer.
+A memo dated 28 July offered soldiers of the 9th Engineer Battalion who re-enlisted between 1 August and 14 November a four-day pass from 20 to 23 November to play GTA 6. Dexerto noted the Army had not confirmed the memo; Fortune later reported 20 soldiers had taken up the offer. Good Morning America reported on 19 November that 43 of 130 eligible soldiers in the end took the offer.
 
 ## Veronica: Veronica offers five viewers €300 each to take 19 November off
 
@@ -7513,6 +7605,20 @@ Dutch TV channel Veronica offered five viewers €300 each to cover a day off on
 - updated: 2026-12-15
 
 Miami coffee shop Vice City Bean is selling 'Leonida', a limited-edition medium roast of Colombian and Ethiopian beans, for $23 a 10-ounce bag through its online store. The shop's description says it celebrates Miami and the release of Rockstar Games' GTA VI. Beebom and Miami New Times both say the shop partnered with Rockstar, but the shop's own wording quoted by them does not say so, so treat the Rockstar link as reported.
+
+## ViceMaps: ViceMaps turns Android Auto navigation into a Vice City minimap
+
+- id: uno-vicemaps-gta-style-android-auto-navigation
+- category: unofficial
+- status: confirmed
+- type: product
+- date: 2026-12-13
+- location: Global
+- source_name: Autoblog.nl
+- source_url: https://www.autoblog.nl/nieuws/deze-gta-6-truc-maakt-je-auto-een-stuk-leuker
+- added: 2026-12-24
+
+ViceMaps is an unofficial navigation app for Android Auto that restyles the map to look like a GTA VI minimap, with Vice City colours and game-style icons. Autoblog reports that it has no live traffic or speed limits, does not work on iPhone, and charges a monthly subscription for each style after a short free trial. It is not made by Rockstar.
 
 ## Virgin Media Ireland: Get paid €100 an hour to play GTA 6
 
