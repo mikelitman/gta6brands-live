@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "24 Dec 2026",
- "read_on_iso": "2026-12-24",
+ "read_on": "25 Dec 2026",
+ "read_on_iso": "2026-12-25",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 585,
+ "count": 589,
  "items": [
   {
    "id": "ing-24-7",
@@ -1267,7 +1267,7 @@
    "source_name": "IGN official strategy guide",
    "source_url": "https://www.ign.com/wikis/gta-6/PeeWee_Billboards",
    "source_lang": "",
-   "summary": "In-game name with a PeeWee Billboards page in the IGN official strategy guide. GTA Wiki records Peewees as a chicken restaurant visible in official Extended Look footage.",
+   "summary": "In-game fast food chain Peewees, a chicken restaurant visible in official Extended Look footage, per GTA Wiki. In the game it also runs the Chicken Challenge, led by Mr Enigma, which asks players to scan four of its billboards, one in each of four counties, for a grand prize, Push Square reports.",
    "added": "2026-11-21",
    "updated": "",
    "status_label": "new"
@@ -4496,6 +4496,24 @@
    "brand_page": "https://www.gta6brands.com/brands/amul/"
   },
   {
+   "id": "uno-android-headlines-gta-vi-friday-giveaway",
+   "brand": "Android Headlines",
+   "title": "Android Headlines gives away a copy of GTA VI every Friday",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "promotion",
+   "date": "2026-11-20",
+   "location": "United States",
+   "source_name": "Android Headlines",
+   "source_url": "https://www.androidheadlines.com/gta-6-giveaway",
+   "source_lang": "en",
+   "summary": "Tech site Android Headlines is running a GTA VI giveaway for US residents, with one copy of the game drawn each Friday from 20 November to 1 January. A grand prize of a PS5 Digital Edition and the game is drawn on 4 January. The site promoted it again on Christmas Eve, and the page states no Rockstar involvement.",
+   "added": "2026-12-25",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/android-headlines/"
+  },
+  {
    "id": "uno-armee-de-terre-recruitment-video-gta-vi",
    "brand": "Armée de terre",
    "title": "French Army riffs on GTA VI in a recruitment video",
@@ -4583,6 +4601,23 @@
    "updated": "",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/axe/"
+  },
+  {
+   "id": "uno-azov-brigade-gta-vi-style-recruitment-trailer",
+   "brand": "Azov (1st Corps, National Guard of Ukraine)",
+   "title": "Ukraine's Azov releases a GTA VI-style recruitment trailer",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "video",
+   "date": "2026-11-16",
+   "location": "Ukraine",
+   "source_name": "RFI",
+   "source_url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter",
+   "source_lang": "fr",
+   "summary": "Berliner Zeitung reported on 19 November that Ukraine's 1st Azov Corps of the National Guard had released a recruitment trailer in the style of GTA VI three days earlier, with the message that war is not a game. RFI reported on 25 December that an Azov trailer set in the world of the game had drawn two million views on Instagram. There is no link to Rockstar.",
+   "added": "2026-12-25",
+   "updated": "",
+   "status_label": "confirmed"
   },
   {
    "id": "uno-azucar-ice-cream-coconut-305-flavour",
@@ -4780,6 +4815,24 @@
    "updated": "",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/binance-wallet/"
+  },
+  {
+   "id": "uno-bingx-gta-vi-christmas-giveaway",
+   "brand": "BingX",
+   "title": "BingX hands its strategy chief three copies of GTA VI to give away",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "promotion",
+   "date": "2026-12-23",
+   "location": "Global",
+   "source_name": "Kevin Lee (X)",
+   "source_url": "https://x.com/kevinlee_bingx/status/2135738612692205804",
+   "source_lang": "en",
+   "summary": "On 23 December 2026, Kevin Lee, BingX's Chief Strategy Officer, posted on X that the crypto exchange's team had given him three copies of GTA VI to give away. Entrants follow the BingX account and Lee's, repost and tag a friend, and can enter until 3 January. No Rockstar involvement is stated.",
+   "added": "2026-12-25",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/bingx/"
   },
   {
    "id": "uno-bitget-ceo-trades-day-off-for-in-game-crypto-screenshot",
@@ -5855,18 +5908,18 @@
   {
    "id": "uno-domitys-gta-vi-senior-residence-sessions",
    "brand": "Domitys",
-   "title": "Domitys senior residences put GTA VI in residents' hands",
+   "title": "GTA VI fan Jacqueline, 82, gets her own console for Christmas",
    "category": "unofficial",
    "status": "confirmed",
    "type": "event",
    "date": "2026-12-08",
    "location": "L'Union, Haute-Garonne, France",
-   "source_name": "La Dépêche du Midi",
-   "source_url": "https://www.ladepeche.fr/2026/12/23/reportage-quand-des-residents-dune-maison-pour-seniors-se-challengent-avec-le-jeu-video-phenomene-gta-6-pres-de-toulouse-cest-un-peu-trop-violent-pour-13690807.php",
+   "source_name": "ICI",
+   "source_url": "https://www.ici.fr/ile-de-france/seine-et-marne-77/serris/video-une-belle-surprise-ici-offre-une-console-a-jacqueline-la-mamie-de-serris-passionnee-par-gta-vi-6944951",
    "source_lang": "fr",
-   "summary": "French senior living company Domitys ran a GTA VI session at its residence in L'Union near Toulouse on 8 December, La Dépêche reports, with just under ten residents trying the game, one of them aged 98. Staff took the idea from another Domitys residence, and the company runs a weekly technology activity to get residents used to digital tools. Dexerto reported an earlier session at the Domitys residence in Serris, near Paris, on 20 November.",
+   "summary": "On 23 December 2026, French public radio station ICI Paris Île-de-France gave Jacqueline, 82, a resident of a senior living residence in Serris, a console for Christmas, with a letter saying Microsoft was offering it so she could play GTA VI when she likes. The gift came with the game installed, three extra controllers and a headset, about ten days after she asked for a console on air. Her discovery of the game, filmed by ICI, had become a phenomenon. Domitys also ran a GTA VI session at its residence in L'Union near Toulouse on 8 December, La Dépêche reports.",
    "added": "2026-12-24",
-   "updated": "",
+   "updated": "2026-12-25",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/domitys/"
   },
@@ -8865,6 +8918,24 @@
    "updated": "2026-11-14",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/reddit/"
+  },
+  {
+   "id": "uno-reifen-lamprecht-gta-style-christmas-giveaway",
+   "brand": "Reifen Lamprecht",
+   "title": "Villach tyre shop uses a GTA-style video to give away a PS5 and GTA VI",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "promotion",
+   "date": "2026-12-24",
+   "location": "Villach, Austria",
+   "source_name": "5min.at",
+   "source_url": "https://www.5min.at/5lokales/villacher-aufgepasst-diese-firma-verschenkt-eine-ps5-samt-gta-6/",
+   "source_lang": "de",
+   "summary": "Reifen Lamprecht, a tyre business in Villach, is running an Instagram competition from 24 December to 6 January, according to a paid feature on 5min.at. Its video borrows the look of GTA, with a game-style menu and mini map as the company car pulls up outside the workshop. First prize is a PlayStation 5 with GTA VI, followed by a digital motorway vignette and a 40 euro fuel voucher, open to adults living in Austria.",
+   "added": "2026-12-25",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/reifen-lamprecht/"
   },
   {
    "id": "uno-remote-gta-vi-launch-day-leave-data",

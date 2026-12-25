@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-24"
-entries: 585
+snapshot: "2026-12-25"
+entries: 589
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 24 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 25 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 24 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 25 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -831,7 +831,7 @@ Vehicle repair and respray facilities in Leonida, described in the IGN official 
 - source_url: https://www.ign.com/wikis/gta-6/PeeWee_Billboards
 - added: 2026-11-21
 
-In-game name with a PeeWee Billboards page in the IGN official strategy guide. GTA Wiki records Peewees as a chicken restaurant visible in official Extended Look footage.
+In-game fast food chain Peewees, a chicken restaurant visible in official Extended Look footage, per GTA Wiki. In the game it also runs the Chicken Challenge, led by Mr Enigma, which asks players to scan four of its billboards, one in each of four counties, for a grand prize, Push Square reports.
 
 ## Perseus
 
@@ -3354,6 +3354,20 @@ The American Heart Association posted: "If you're calling in sick to play GTA VI
 
 Amul called its TriCone ice creams the 'Rockstars of Chill' in a GTA launch topical, one of several Indian brands including Haldiram's, Subway, Bikaji and Red Label that CNBC TV18 said went full Vice City.
 
+## Android Headlines: Android Headlines gives away a copy of GTA VI every Friday
+
+- id: uno-android-headlines-gta-vi-friday-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-11-20
+- location: United States
+- source_name: Android Headlines
+- source_url: https://www.androidheadlines.com/gta-6-giveaway
+- added: 2026-12-25
+
+Tech site Android Headlines is running a GTA VI giveaway for US residents, with one copy of the game drawn each Friday from 20 November to 1 January. A grand prize of a PS5 Digital Edition and the game is drawn on 4 January. The site promoted it again on Christmas Eve, and the page states no Rockstar involvement.
+
 ## Armée de terre: French Army riffs on GTA VI in a recruitment video
 
 - id: uno-armee-de-terre-recruitment-video-gta-vi
@@ -3423,6 +3437,20 @@ AXE showed its deodorant bottles as collectibles in a poolside villa in GTA VI a
 - added: 2026-11-19
 
 Axe shared an image of a billboard for its product set against the game's city, captioned 'Not available in the game, but you can get yours in real life.'
+
+## Azov (1st Corps, National Guard of Ukraine): Ukraine's Azov releases a GTA VI-style recruitment trailer
+
+- id: uno-azov-brigade-gta-vi-style-recruitment-trailer
+- category: unofficial
+- status: confirmed
+- type: video
+- date: 2026-11-16
+- location: Ukraine
+- source_name: RFI
+- source_url: https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter
+- added: 2026-12-25
+
+Berliner Zeitung reported on 19 November that Ukraine's 1st Azov Corps of the National Guard had released a recruitment trailer in the style of GTA VI three days earlier, with the message that war is not a game. RFI reported on 25 December that an Azov trailer set in the world of the game had drawn two million views on Instagram. There is no link to Rockstar.
 
 ## Azucar Ice Cream: Azucar Ice Cream makes a 'Coconut 305' flavour for GTA VI
 
@@ -3577,6 +3605,20 @@ Big Brand Tire & Service and its family of brands, including Belle Tire and Tire
 - added: 2026-12-22
 
 On 21 December 2026, Binance Wallet announced a "Sealed Break" gacha, powered by Renaiss, with 160 factory-sealed 2026 Panini GTA VI Hobby Boxes as the top prizes. Each draw costs 4.44 USDT, and the pool also includes football player cards.
+
+## BingX: BingX hands its strategy chief three copies of GTA VI to give away
+
+- id: uno-bingx-gta-vi-christmas-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-23
+- location: Global
+- source_name: Kevin Lee (X)
+- source_url: https://x.com/kevinlee_bingx/status/2135738612692205804
+- added: 2026-12-25
+
+On 23 December 2026, Kevin Lee, BingX's Chief Strategy Officer, posted on X that the crypto exchange's team had given him three copies of GTA VI to give away. Entrants follow the BingX account and Lee's, repost and tag a friend, and can enter until 3 January. No Rockstar involvement is stated.
 
 ## Bitget: Bitget CEO trades a day off for an in-game crypto screenshot
 
@@ -4431,7 +4473,7 @@ A Facebook post announcing a new product joked that Domino's had delivered, so n
 
 Replying to Rockstar's delay announcement, Domino's UK told Rockstar to call if it needed help delivering. The account has made earlier GTA 6 jokes on X.
 
-## Domitys: Domitys senior residences put GTA VI in residents' hands
+## Domitys: GTA VI fan Jacqueline, 82, gets her own console for Christmas
 
 - id: uno-domitys-gta-vi-senior-residence-sessions
 - category: unofficial
@@ -4439,11 +4481,12 @@ Replying to Rockstar's delay announcement, Domino's UK told Rockstar to call if 
 - type: event
 - date: 2026-12-08
 - location: L'Union, Haute-Garonne, France
-- source_name: La Dépêche du Midi
-- source_url: https://www.ladepeche.fr/2026/12/23/reportage-quand-des-residents-dune-maison-pour-seniors-se-challengent-avec-le-jeu-video-phenomene-gta-6-pres-de-toulouse-cest-un-peu-trop-violent-pour-13690807.php
+- source_name: ICI
+- source_url: https://www.ici.fr/ile-de-france/seine-et-marne-77/serris/video-une-belle-surprise-ici-offre-une-console-a-jacqueline-la-mamie-de-serris-passionnee-par-gta-vi-6944951
 - added: 2026-12-24
+- updated: 2026-12-25
 
-French senior living company Domitys ran a GTA VI session at its residence in L'Union near Toulouse on 8 December, La Dépêche reports, with just under ten residents trying the game, one of them aged 98. Staff took the idea from another Domitys residence, and the company runs a weekly technology activity to get residents used to digital tools. Dexerto reported an earlier session at the Domitys residence in Serris, near Paris, on 20 November.
+On 23 December 2026, French public radio station ICI Paris Île-de-France gave Jacqueline, 82, a resident of a senior living residence in Serris, a console for Christmas, with a letter saying Microsoft was offering it so she could play GTA VI when she likes. The gift came with the game installed, three extra controllers and a headset, about ten days after she asked for a console on air. Her discovery of the game, filmed by ICI, had become a phenomenon. Domitys also ran a GTA VI session at its residence in L'Union near Toulouse on 8 December, La Dépêche reports.
 
 ## DoorDash: DoorDash: Miami late-night orders up nearly 25% on GTA VI launch night
 
@@ -6825,6 +6868,20 @@ Rapido restyled its auto rickshaws, bikes and drivers in GTA VI vector illustrat
 - updated: 2026-11-14
 
 Lewis Tutssel, Industry Creative Lead for Gaming at Reddit, told Marketing Chief that Grand Theft Auto generated more than 247 million views in the UK between August and October, while the r/GTA6 community grew by more than 50 per cent. He said interest spiked around the extended trailer and kept going as fans dissected footage and hunted for Easter eggs. His advice to brands thinking about joining in: "create real value for players, putting them before your own marketing objectives".
+
+## Reifen Lamprecht: Villach tyre shop uses a GTA-style video to give away a PS5 and GTA VI
+
+- id: uno-reifen-lamprecht-gta-style-christmas-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-24
+- location: Villach, Austria
+- source_name: 5min.at
+- source_url: https://www.5min.at/5lokales/villacher-aufgepasst-diese-firma-verschenkt-eine-ps5-samt-gta-6/
+- added: 2026-12-25
+
+Reifen Lamprecht, a tyre business in Villach, is running an Instagram competition from 24 December to 6 January, according to a paid feature on 5min.at. Its video borrows the look of GTA, with a game-style menu and mini map as the company car pulls up outside the workshop. First prize is a PlayStation 5 with GTA VI, followed by a digital motorway vignette and a 40 euro fuel voucher, open to adults living in Austria.
 
 ## Remote: Remote data shows GTA VI launch-day leave up 32%
 
