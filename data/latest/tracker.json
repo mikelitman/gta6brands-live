@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "25 Dec 2026",
- "read_on_iso": "2026-12-25",
+ "read_on": "26 Dec 2026",
+ "read_on_iso": "2026-12-26",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 589,
+ "count": 590,
  "items": [
   {
    "id": "ing-24-7",
@@ -2155,6 +2155,24 @@
    "added": "2026-11-14",
    "updated": "2026-11-26",
    "status_label": "confirmed"
+  },
+  {
+   "id": "off-akamai-gta-vi-launch-delivery",
+   "brand": "Akamai",
+   "title": "Akamai says it delivered nearly 2 exabytes of GTA VI at launch",
+   "category": "official",
+   "status": "confirmed",
+   "type": "platform partnership",
+   "date": "2026-12-22",
+   "location": "Global",
+   "source_name": "Akamai",
+   "source_url": "https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch",
+   "source_lang": "en",
+   "summary": "In a blog post on 22 December 2026, Akamai said it delivered more than 1,990 petabytes, nearly 2 exabytes, of GTA VI to consoles between preloads opening on 9 November and the unlock on 19 November. The company says it provides network, web and API security for Rockstar Games and Take-Two, and blocked dozens of DDoS attacks on Rockstar in launch week, the largest at 471 Gbps. The post quotes Rockstar's Tom Shepherd, who said Akamai's global delivery system was critical to the launch. The figures are Akamai's own.",
+   "added": "2026-12-26",
+   "updated": "",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/akamai/"
   },
   {
    "id": "off-andrew-20-piece-gta-vi-capsule-collection",

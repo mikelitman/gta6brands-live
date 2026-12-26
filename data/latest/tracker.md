@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-25"
-entries: 589
+snapshot: "2026-12-26"
+entries: 590
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 25 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 26 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 25 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 26 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1417,6 +1417,20 @@ Lucerne street artist 1010, named by Newly Swissed as Martin Wojciechowski, crea
 - updated: 2026-11-26
 
 2K confirmed a 'first-of-its-kind partnership with Rockstar Games': NBA 2K27 Season 3 plays from 27 November 2026 to 15 January 2027, with a Vice City-inspired park, the Sahara Arena and Bam Adebayo on the limited Vice City Edition cover. An official NBA 2K trailer posted on 25 November, branded Vice City Edition, shows the Pro Pass rewards, including a Nike x Cactus Jack 'Vice City' swingman jersey at level 21, a Cluckin' Bell employee outfit at level 36 and Macca the Gator at level 39. The season rewards track adds a Burger Shot employee outfit at level 38, a Rockstar Games sweatshirt at level 36 and a Sprunk race suit at level 39. A $39.99 Vice City Edition includes the Season 3 Pro Pass, and GTA+ members on PS5 and Xbox Series X|S can play the Standard Edition at no extra cost during the season.
+
+## Akamai: Akamai says it delivered nearly 2 exabytes of GTA VI at launch
+
+- id: off-akamai-gta-vi-launch-delivery
+- category: official
+- status: confirmed
+- type: platform partnership
+- date: 2026-12-22
+- location: Global
+- source_name: Akamai
+- source_url: https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch
+- added: 2026-12-26
+
+In a blog post on 22 December 2026, Akamai said it delivered more than 1,990 petabytes, nearly 2 exabytes, of GTA VI to consoles between preloads opening on 9 November and the unlock on 19 November. The company says it provides network, web and API security for Rockstar Games and Take-Two, and blocked dozens of DDoS attacks on Rockstar in launch week, the largest at 471 Gbps. The post quotes Rockstar's Tom Shepherd, who said Akamai's global delivery system was critical to the launch. The figures are Akamai's own.
 
 ## Andrew (Miami skate shop): Miami skate shop Andrew drops a 20-piece GTA VI capsule
 
