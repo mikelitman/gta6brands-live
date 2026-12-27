@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "26 Dec 2026",
- "read_on_iso": "2026-12-26",
+ "read_on": "27 Dec 2026",
+ "read_on_iso": "2026-12-27",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 590,
+ "count": 591,
  "items": [
   {
    "id": "ing-24-7",
@@ -5246,6 +5246,24 @@
    "updated": "2026-12-09",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/caviar/"
+  },
+  {
+   "id": "uno-centro-joven-el-casar-gta-vi-marathon",
+   "brand": "Centro Joven de El Casar",
+   "title": "Youth centre in El Casar lists a GTA VI marathon for 4 and 5 January",
+   "category": "unofficial",
+   "status": "rumoured",
+   "type": "event",
+   "date": "2027-01-04",
+   "location": "El Casar, Guadalajara, Spain",
+   "source_name": "Guadanews",
+   "source_url": "https://www.guadanews.es/noticia/96837/guadalajara/el-casar-celebrara-un-game-fest-con-torneos-y-una-maraton-de-gta-vi-el-4-y-5-de-enero.html",
+   "source_lang": "es",
+   "summary": "Local outlet Guadanews reported on 25 December 2026 that the Centro Joven de El Casar, a youth centre in the Spanish province of Guadalajara, will hold a GAME FEST billed as a Grand Theft Auto VI marathon on 4 and 5 January. The programme also lists an EA Sports FC 27 tournament on 4 January and a Rocket League pairs tournament on 5 January, with registration by QR code. No hours or format are given for the GTA VI marathon, and no Rockstar involvement is mentioned.",
+   "added": "2026-12-27",
+   "updated": "",
+   "status_label": "reported",
+   "brand_page": "https://www.gta6brands.com/brands/centro-joven-de-el-casar/"
   },
   {
    "id": "uno-ceres-milan-bad-advice-billboards",

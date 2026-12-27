@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-26"
-entries: 590
+snapshot: "2026-12-27"
+entries: 591
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 26 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 27 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 26 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 27 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -3947,6 +3947,20 @@ On 21 Nov, per Rolling Stone, citing Luminate.
 - updated: 2026-12-09
 
 Luxury customisation brand Caviar released an Ocean Drive edition of the Samsung Galaxy Z Fold 8 series to mark the launch. It has geometric Art Deco patterns over two layers of 24K gold plating and a six-star wanted level on the back. Android Authority reports prices from $11,130 for the Fold 8 and $11,560 for the Fold 8 Ultra. It is a third-party customisation, not a Rockstar or Samsung deal. On 8 December 2026, SlashGear reported Caviar had expanded the range into a wider 'Most Wanted' collection, adding 'Neon Vice' and 'Gangster' editions across the iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo and Galaxy Z Fold 8 Ultra, from $11,130 to $12,840. The Gangster edition features palm-leaf engraving and a gold-plated bas-relief of a Beretta 92FS pistol; other editions use crocodile-leather backs and titanium frames. It remains a third-party customisation, not a Rockstar, Apple or Samsung deal.
+
+## Centro Joven de El Casar: Youth centre in El Casar lists a GTA VI marathon for 4 and 5 January
+
+- id: uno-centro-joven-el-casar-gta-vi-marathon
+- category: unofficial
+- status: rumoured
+- type: event
+- date: 2027-01-04
+- location: El Casar, Guadalajara, Spain
+- source_name: Guadanews
+- source_url: https://www.guadanews.es/noticia/96837/guadalajara/el-casar-celebrara-un-game-fest-con-torneos-y-una-maraton-de-gta-vi-el-4-y-5-de-enero.html
+- added: 2026-12-27
+
+Local outlet Guadanews reported on 25 December 2026 that the Centro Joven de El Casar, a youth centre in the Spanish province of Guadalajara, will hold a GAME FEST billed as a Grand Theft Auto VI marathon on 4 and 5 January. The programme also lists an EA Sports FC 27 tournament on 4 January and a Rocket League pairs tournament on 5 January, with registration by QR code. No hours or format are given for the GTA VI marathon, and no Rockstar involvement is mentioned.
 
 ## Ceres: Ceres puts 'bad advice' billboards up in Milan, 'but only in V. City'
 
