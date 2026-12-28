@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-27"
-entries: 591
+snapshot: "2026-12-28"
+entries: 595
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 27 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 28 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 27 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 28 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -2896,8 +2896,8 @@ Dutch 3D street artist Leon Keer, known for optical-illusion murals, says Rockst
 - type: event
 - date: 2026-11-21
 - location: Mana Wynwood, Miami, USA
-- source_name: Grand Theft Auto VI: The Festival (official site)
-- source_url: https://gtavi-thefestival.miami/
+- source_name: Rockstar Games Newswire
+- source_url: https://www.rockstargames.com/newswire/article/o39o87a435a25a/grand-theft-auto-vi-the-festival
 - added: 2026-11-09
 - updated: 2026-11-19
 
@@ -2932,6 +2932,20 @@ Rockstar opened a GTA VI apparel and accessories range on its online store, pric
 - updated: 2026-12-06
 
 Rupa Biswas's 1982 Bengali disco track "Aaj Shanibar", which plays on Worldwide FM in GTA VI, has been given a new recording after the game introduced it to a new audience. Singer Sunidhi Chauhan and producer Karan Kanchan released "Shanibar", a future-funk reworking of the original, on streaming platforms through Dreamachine Records on 5 December 2026, as the second single from the soundtrack of the upcoming animated series Deerdost. Kanchan said the team had started work on the cover before anyone knew about the GTA VI placement, adding "seeing Rupaji finally get her flowers means a lot". Chauhan called the original "such an iconic track". "Aaj Shanibar" originally featured on Biswas's 1982 album Disco Jazz, recorded in Calgary with sarod player Ustad Aashish Khan, and was reissued by Numero Group in 2019 before its GTA VI placement.
+
+## Samsung: Samsung markets GTA VI on its smart TVs through Xbox Cloud Gaming
+
+- id: off-samsung-gta-vi-smart-tvs-xbox-cloud-gaming
+- category: official
+- status: confirmed
+- type: streaming
+- date: 2026-12-08
+- location: Global
+- source_name: Samsung Newsroom US
+- source_url: https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/
+- added: 2026-12-28
+
+On 8 December 2026, Samsung announced that GTA VI can be played on select Samsung smart TVs through Xbox Cloud Gaming on Samsung Gaming Hub, with no console or download needed. A global release on 18 December called Samsung the first smart TV brand to offer the game through cloud streaming. Players need a compatible controller and can stream with Game Pass cloud playtime, bought playtime or, in select markets, an ad-supported option. Samsung's announcement art uses GTA VI's official characters; neither release describes a direct deal with Rockstar.
 
 ## San Siro / Stade de France: Stadium ads at Milan derby and Stade de France
 
@@ -4062,6 +4076,20 @@ Citroën posted its 2CV in 2013 against its 2CV-named concept in 2026, according
 
 The Clevelander South Beach, the Ocean Drive hotel that inspired GTA VI's Ocean View Hotel, is hosting a "Welcome to Vice City" launch party on 19 November from 5pm to 10pm. It promises giveaways, merch, a raffle for a copy of the game, "Vice Frozen Margaritas", three beers featured in the game for a limited time and the soundtrack playing all day. The hotel calls itself an official launch partner, but GTA BOOM notes Rockstar has not confirmed that.
 
+## Clevelander South Beach: Clevelander South Beach throws a Vice City New Year's Eve party
+
+- id: uno-clevelander-vice-nights-new-years-eve-party
+- category: unofficial
+- status: confirmed
+- type: event
+- date: 2026-12-31
+- location: Clevelander South Beach, 1020 Ocean Drive, Miami Beach, USA
+- source_name: Clevelander South Beach (Eventbrite)
+- source_url: https://www.eventbrite.com/e/vice-nights-at-ocean-view-hotel-new-years-party-tickets-2006013137294
+- added: 2026-12-28
+
+Clevelander South Beach is selling tickets for Vice Nights at Ocean View Hotel, a New Year's Eve party on 31 December that takes its cue from Grand Theft Auto's Vice City. The hotel plays up its resemblance to the game's Ocean View Hotel with music, cocktails and a midnight toast. The listing says reserved tables include official Grand Theft Auto merchandise and Prosecco. Guests must be 21 or over.
+
 ## Club Space: Miami's Club Space becomes GTA VI's The Vault for a launch weekend
 
 - id: uno-club-space-the-vault-weekend
@@ -4512,9 +4540,9 @@ Replying to Rockstar's delay announcement, Domino's UK told Rockstar to call if 
 - source_name: ICI
 - source_url: https://www.ici.fr/ile-de-france/seine-et-marne-77/serris/video-une-belle-surprise-ici-offre-une-console-a-jacqueline-la-mamie-de-serris-passionnee-par-gta-vi-6944951
 - added: 2026-12-24
-- updated: 2026-12-25
+- updated: 2026-12-28
 
-On 23 December 2026, French public radio station ICI Paris Île-de-France gave Jacqueline, 82, a resident of a senior living residence in Serris, a console for Christmas, with a letter saying Microsoft was offering it so she could play GTA VI when she likes. The gift came with the game installed, three extra controllers and a headset, about ten days after she asked for a console on air. Her discovery of the game, filmed by ICI, had become a phenomenon. Domitys also ran a GTA VI session at its residence in L'Union near Toulouse on 8 December, La Dépêche reports.
+On 23 December 2026, French public radio station ICI Paris Île-de-France gave Jacqueline, 82, a resident of a senior living residence in Serris, a console for Christmas, with a letter saying Microsoft was offering it so she could play GTA VI when she likes. The gift came with the game installed, three extra controllers and a headset, about ten days after she asked for a console on air. Her discovery of the game, filmed by ICI, had become a phenomenon. Domitys also ran a GTA VI session at its residence in L'Union near Toulouse on 8 December, La Dépêche reports. La Revue des médias, published by INA, reported on 18 December that Domitys press relations manager Gladys Gros-Désir came up with the idea of inviting journalists to film residents playing, emailed reporters on launch day, 19 November, and counted 77 pieces of media coverage, about 30 of them international.
 
 ## DoorDash: DoorDash: Miami late-night orders up nearly 25% on GTA VI launch night
 
@@ -4744,6 +4772,20 @@ Emirates marked the eve of launch with "Here we go again. You're taking leave to
 
 Employment platform Employment Hero says annual leave bookings for Thursday 19 November are up 29% on the comparable day last year, across a fixed sample of 870,275 Australian employees. Among men aged 18 to 44 bookings are up 84%. The figures are bookings made at least nine days out, not absences.
 
+## Erling Haaland: Erling Haaland posts a GTA VI-style portrait given to him for Christmas
+
+- id: uno-erling-haaland-gta-vi-style-christmas-portrait
+- category: unofficial
+- status: confirmed
+- type: social post
+- date: 2026-12-25
+- location: Online
+- source_name: Record
+- source_url: https://www.record.com.mx/historia/erling-haaland-presume-peculiar-regalo-navidad-estilo-gta-2026122519182041763
+- added: 2026-12-28
+
+On Christmas Day 2026, Manchester City striker Erling Haaland shared a GTA VI-style portrait of himself and his girlfriend Isabel Haugseng Johansen, her present to him. Record reports that it follows the look of the GTA VI cover, with a reddish sunset, palm trees and a Vice City skyline. GOAL reports he posted it on X with the words "Thanks for the Xmas gift". No artist is named and no Rockstar involvement is mentioned.
+
 ## eSky Group: eSky: Miami flight searches up 215% ahead of GTA VI
 
 - id: uno-esky-group-esky-miami-flight-searches-up-215-ahead-of-gta-vi
@@ -4941,6 +4983,20 @@ Key marketplace G2A says launch week (16 to 22 November) made up 74% of its GTA 
 - updated: 2026-11-14
 
 GameSir revealed two G7 Pro controllers, the Sunset Boulevard Edition and Ocean Breeze Edition, with Miami-style colours and palm tree designs. Notebookcheck says there is no collaboration with Rockstar and that they work with Xbox, PC and Android. Beebom reports a price of $89.99 and says no release date was given.
+
+## Game*Spark: Japan's Game*Spark gives away a GTA VI PlayStation T-shirt for Christmas
+
+- id: uno-gamespark-gta-vi-tshirt-ps-portal-giveaway
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2026-12-25
+- location: Japan
+- source_name: Game*Spark
+- source_url: https://www.gamespark.jp/article/2026/12/25/176542.html
+- added: 2026-12-28
+
+Japanese games site Game*Spark ran a 20th anniversary Christmas giveaway from 25 to 27 December with three prizes provided by Sony Interactive Entertainment: a PlayStation Portal, a Grand Theft Auto VI PlayStation T-shirt and a Marvel's Wolverine notebook, one winner each. Entrants followed the site on X and reposted the campaign post.
 
 ## GameStop: GameStop CEO on code-in-a-box games: 'we're selling a lot of it'
 
