@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-28"
-entries: 595
+snapshot: "2026-12-29"
+entries: 596
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 28 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 29 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 28 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 29 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -367,7 +367,7 @@ Named tattoo studio in official Ultimate Edition material, listed by Leonidaguid
 - added: 2026-11-02
 - updated: 2026-11-26
 
-Nike-style sportswear brand from GTA IV and V, on a dirt biker's trainers in Trailer 1 and maker of the Manatees jersey Dre'Quan wears. In GTA VI its Rook 1 sneaker is closely modelled on the Air Jordan 1, and Modern Retail reported on 9 December 2026 that fans have been cataloguing the real-world analogue as part of a wider trend of recreating the game's in-game fashion. In the game it also has a sneaker line. GQ, on 19 November 2026, names models including the Rise Low, Strife 360, Strife 90 and Rook 1 High. An in-game sponsored post from the brand's @ERIS account introduces a shoe called the Strife.
+Nike-style sportswear brand from GTA IV and V, on a dirt biker's trainers in Trailer 1 and maker of the Manatees jersey Dre'Quan wears. In GTA VI its Rook 1 sneaker is closely modelled on the Air Jordan 1, and Modern Retail reported on 9 December 2026 that fans have been cataloguing the real-world analogue as part of a wider trend of recreating the game's in-game fashion. On 28 December 2026 the Portland Business Journal, on Nike's home patch, reported that Eris looks a lot like Nike, down to an inverted swoosh and Air Force 1 look-alikes, and that Nike declined to comment on its in-game presence. In the game it also has a sneaker line. GQ, on 19 November 2026, names models including the Rise Low, Strife 360, Strife 90 and Rook 1 High. An in-game sponsored post from the brand's @ERIS account introduces a shoe called the Strife.
 
 ## Facade
 
@@ -6923,6 +6923,21 @@ Privé Porter and Moneybags x MB unveiled a one-of-one pink Hermès Birkin cover
 - added: 2026-11-23
 
 Prosper Police in Texas used the release to remind drivers to follow traffic laws, put phones down and respect speed limits: "Save the reckless driving for the game."
+
+## Radio 538: Radio 538 gives listeners a chance to win a Miami trip and GTA VI
+
+- id: uno-radio-538-miami-week-gta-vi-trip
+- category: unofficial
+- status: confirmed
+- type: promotion
+- date: 2027-01-04
+- location: Netherlands
+- source_name: Radio 538
+- source_url: https://www.538.nl/acties/win-een-reis-naar-miami-en-gta-vi
+- added: 2026-12-29
+- updated: 2026-12-29
+
+Dutch station Radio 538 is running a Miami Week from 4 to 8 January 2027 in which listeners can win a trip for two to Miami South Beach with travel company Corendon. The prize includes a four-star hotel, a Ford Mustang to drive during the stay and a copy of GTA VI.
 
 ## Rapido: Indian ride app redraws its fleet GTA-style
 
