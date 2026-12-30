@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-29"
-entries: 596
+snapshot: "2026-12-30"
+entries: 597
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 29 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 30 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 29 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 30 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -368,6 +368,17 @@ Named tattoo studio in official Ultimate Edition material, listed by Leonidaguid
 - updated: 2026-11-26
 
 Nike-style sportswear brand from GTA IV and V, on a dirt biker's trainers in Trailer 1 and maker of the Manatees jersey Dre'Quan wears. In GTA VI its Rook 1 sneaker is closely modelled on the Air Jordan 1, and Modern Retail reported on 9 December 2026 that fans have been cataloguing the real-world analogue as part of a wider trend of recreating the game's in-game fashion. On 28 December 2026 the Portland Business Journal, on Nike's home patch, reported that Eris looks a lot like Nike, down to an inverted swoosh and Air Force 1 look-alikes, and that Nike declined to comment on its in-game presence. In the game it also has a sneaker line. GQ, on 19 November 2026, names models including the Rise Low, Strife 360, Strife 90 and Rook 1 High. An in-game sponsored post from the brand's @ERIS account introduces a shoe called the Strife.
+
+## Extremadura
+
+- id: ing-extremadura
+- category: ingame
+- status: new
+- source_name: COPE
+- source_url: https://www.cope.es/emisoras/extremadura/noticias/extremadura-cuela-gta-vi-restaurante-hecho-viral-20261229_3500937.html
+- added: 2026-12-30
+
+A restaurant called Extremadura, with its name in green neon and tables outside, has been found in GTA VI's Vice City. COPE reported on 29 December 2026 that a player came across it while exploring the map and that the find went viral, with people from the Spanish region of the same name joking about ordering local dishes.
 
 ## Facade
 

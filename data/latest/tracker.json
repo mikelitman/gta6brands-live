@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "29 Dec 2026",
- "read_on_iso": "2026-12-29",
+ "read_on": "30 Dec 2026",
+ "read_on_iso": "2026-12-30",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 596,
+ "count": 597,
  "items": [
   {
    "id": "ing-24-7",
@@ -557,6 +557,23 @@
    "added": "2026-11-02",
    "updated": "2026-11-26",
    "status_label": "returning"
+  },
+  {
+   "id": "ing-extremadura",
+   "brand": "Extremadura",
+   "title": "",
+   "category": "ingame",
+   "status": "new",
+   "type": "",
+   "date": "",
+   "location": "",
+   "source_name": "COPE",
+   "source_url": "https://www.cope.es/emisoras/extremadura/noticias/extremadura-cuela-gta-vi-restaurante-hecho-viral-20261229_3500937.html",
+   "source_lang": "es",
+   "summary": "A restaurant called Extremadura, with its name in green neon and tables outside, has been found in GTA VI's Vice City. COPE reported on 29 December 2026 that a player came across it while exploring the map and that the find went viral, with people from the Spanish region of the same name joking about ordering local dishes.",
+   "added": "2026-12-30",
+   "updated": "",
+   "status_label": "new"
   },
   {
    "id": "ing-facade",
