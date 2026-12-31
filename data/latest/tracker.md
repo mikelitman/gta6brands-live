@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2026-12-30"
-entries: 597
+snapshot: "2026-12-31"
+entries: 598
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 30 Dec 2026. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 31 Dec 2026. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 30 Dec 2026. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 31 Dec 2026. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1468,9 +1468,9 @@ Andrew, a Miami skate shop, released a limited 20-piece GTA VI capsule of jacket
 - source_name: Rockstar Newswire
 - source_url: https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19
 - added: 2026-11-02
-- updated: 2026-12-08
+- updated: 2026-12-31
 
-Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. On 29 November Billboard reported the album debuted at number 1 on the Billboard 200 (chart dated 5 December) with 165,000 equivalent album units in the United States in the week ending 26 November, according to Luminate. Album sales were 85,000 of that. Billboard said it is the first game soundtrack to top the chart, or even reach the top 20. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto. In the chart week of 6 to 12 December 2026, Burna Boy's "Bigger (from GTAVI: The Album)" reached No. 1 on the UK Official Afrobeats Chart, up from No. 2. On 7 December Hypebeast, citing Billboard, reported a second week at number 1 on the Billboard 200 (chart dated 12 December), with 109,000 equivalent album units in the United States in the week ending 3 December, 34% down on its debut, according to Luminate.
+Rockstar and Atlantic Records announced a 34-track album of original music, out on 19 November alongside the game, with six singles released straight away and pre-saves open. Artists on the first singles include Travis Scott, Future, Keith Richards, PinkPantheress and Morgan Wallen. On 14 November Billboard published the full 34-song tracklist after photos of the vinyl edition surfaced online, saying sources close to the project confirmed it; artists include Dua Lipa, Lana Del Rey, Cardi B, Playboi Carti, Gunna, Fred again.., Tame Impala and Justice. Billboard reports the album will be sold through retailers including Blood Records, Best Buy, Walmart, Amazon, Barnes & Noble, Target and Urban Outfitters, each with its own exclusive vinyl pressing and poster. On 22 November Push Square reported that the album set a new opening-day record for a soundtrack on Spotify, with 29.85 million streams, citing a Pop Base post. On 29 November Billboard reported the album debuted at number 1 on the Billboard 200 (chart dated 5 December) with 165,000 equivalent album units in the United States in the week ending 26 November, according to Luminate. Album sales were 85,000 of that. Billboard said it is the first game soundtrack to top the chart, or even reach the top 20. On 23 November Variety reported a deluxe edition with 23 more original songs, and published the official deluxe tracklist, including new tracks from Travis Scott, Slayyyter, 21 Savage, Offset and Latto. In the chart week of 6 to 12 December 2026, Burna Boy's "Bigger (from GTAVI: The Album)" reached No. 1 on the UK Official Afrobeats Chart, up from No. 2. On 7 December Hypebeast, citing Billboard, reported a second week at number 1 on the Billboard 200 (chart dated 12 December), with 109,000 equivalent album units in the United States in the week ending 3 December, 34% down on its debut, according to Luminate. On 29 December Billboard Italia reported that the album was number 10 on the Billboard 200 chart dated 2 January 2027, with 66,000 units, up 2% on the week, and was one of only two non-Christmas albums in the top ten. On 30 December Paris Match Belgium, carrying an AFP report on the French industry body SNEP's 2026 ranking, said the album entered the year's best-selling albums in France at number 24.
 
 ## Atlantic Records / Rockstar Games: Deluxe edition of GTA VI: The Album adds 23 original songs
 
@@ -6509,6 +6509,20 @@ O2 opened pre-orders for two PS5 and GTA VI bundles, from £145 upfront then 0% 
 - added: 2026-11-23
 
 Payment provider Octopus paired a physical Octopus card, as the previous GTA, with Mobile Octopus, as GTA 6, to show how it has changed in 13 years.
+
+## Odido: Dutch operator Odido names GTA VI the biggest load on its network in 2026
+
+- id: uno-odido-gta-vi-busiest-network-2026
+- category: unofficial
+- status: confirmed
+- type: digital
+- date: 2026-11
+- location: Netherlands
+- source_name: Dutchcowboys
+- source_url: https://www.dutchcowboys.nl/mobile/odido-netwerk-2026-gta-vi-record
+- added: 2026-12-31
+
+In its review of 2026, Dutch telecoms provider Odido says GTA VI, not the World Cup, brought the busiest traffic on its network, according to Dutchcowboys. The fixed network set a new record of 5.92 terabits per second. Eight of the ten busiest days for mobile data fell between 10 and 19 November.
 
 ## OLBG: Betting site prices GTA 6 delay, songs and cameos
 
