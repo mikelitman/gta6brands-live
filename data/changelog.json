@@ -1,7 +1,17 @@
 {
- "snapshot": "2026-12-31",
+ "snapshot": "2027-01-01",
  "note": "Built from each entry's added date and the published snapshots.",
  "changes": [
+  {
+   "date": "2027-01-01",
+   "kind": "release",
+   "text": "Snapshot 1 Jan 2027 published: CSV, JSON, Markdown and a ZIP."
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "added",
+   "text": "2 entries added."
+  },
   {
    "date": "2026-12-31",
    "kind": "release",

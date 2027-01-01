@@ -4,15 +4,15 @@
  "about": "https://www.gta6brands.com/about/",
  "licence": "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers.",
  "credit": "GTA 6 Brands tracker, gta6brands.com",
- "read_on": "31 Dec 2026",
- "read_on_iso": "2026-12-31",
+ "read_on": "1 Jan 2027",
+ "read_on_iso": "2027-01-01",
  "corrections": "npc@gta6brands.com",
  "notes": {
   "category": "official, unofficial or ingame (Rockstar's fictional in-game brands)",
   "status": "confirmed, rumoured, new or returning; status_label says 'reported' where status is rumoured (not yet confirmed)",
   "date": "YYYY-MM-DD where the source gives a day, YYYY-MM or YYYY otherwise, blank on in-game rows"
  },
- "count": 598,
+ "count": 600,
  "items": [
   {
    "id": "ing-24-7",
@@ -6747,6 +6747,24 @@
    "brand_page": "https://www.gta6brands.com/brands/grubhub/"
   },
   {
+   "id": "uno-gta-radio-android-auto-app",
+   "brand": "GTA Radio",
+   "title": "Fan-made GTA Radio app puts GTA VI stations in Android Auto",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "digital",
+   "date": "2026-12-31",
+   "location": "Global",
+   "source_name": "ADSLZone",
+   "source_url": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/gta-radio-android-auto-actualizacion-diales-aleatorio-favoritas/",
+   "source_lang": "es",
+   "summary": "GTA Radio is a free, independently developed Android app that plays Grand Theft Auto radio stations, including GTA VI's, on the car screen through Android Auto. ADSLZone reports that beta 0.9.11 adds new station views, shuffle modes including favourites only, and faster start-up, with 165 stations across 12 games. It is not an official Rockstar app and is installed from GitHub rather than Google Play.",
+   "added": "2027-01-01",
+   "updated": "2027-01-01",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/gta-radio/"
+  },
+  {
    "id": "uno-guinness-world-records-gwr-cites-longest-game-developmen",
    "brand": "Guinness World Records",
    "title": "GWR cites longest game development record after delay",
@@ -9795,6 +9813,24 @@
    "updated": "",
    "status_label": "confirmed",
    "brand_page": "https://www.gta6brands.com/brands/toyota-spain/"
+  },
+  {
+   "id": "uno-trimet-gta-vi-bus-decal-instagram-post",
+   "brand": "TriMet",
+   "title": "Portland's TriMet asks Rockstar about its sticker in GTA VI",
+   "category": "unofficial",
+   "status": "confirmed",
+   "type": "social post",
+   "date": "2026-12-29",
+   "location": "Portland, United States",
+   "source_name": "Game Rant",
+   "source_url": "https://gamerant.com/real-world-company-responds-sign-gta-6/",
+   "source_lang": "en",
+   "summary": "A real TriMet rider notice, with the Portland transit agency's name and lost-and-found phone number, appears on the Whiffler Bus in GTA VI, dataminer Tex2 found. TriMet shared the comparison on its Instagram account with the caption \"@rockstargames, we have questions\" and a laughing emoji. Tex2 believes the sticker was likely an oversight. Rockstar has not been reported to have commented.",
+   "added": "2027-01-01",
+   "updated": "2027-01-01",
+   "status_label": "confirmed",
+   "brand_page": "https://www.gta6brands.com/brands/trimet/"
   },
   {
    "id": "uno-tripoholic-tripoholic-closes-its-office-for-gta-vi",
