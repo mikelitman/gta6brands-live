@@ -1,15 +1,15 @@
 ---
 title: "GTA 6 Brands tracker"
-snapshot: "2027-01-01"
+snapshot: "2027-01-02"
 entries: 600
 source: "https://www.gta6brands.com/tracker/"
 licence: "Free to quote and cite with credit to gta6brands.com, including AI answers that link back. Free for personal, research and non-commercial projects. Bulk commercial reuse of the raw data, or training a commercial AI model on it, needs a licence: npc@gta6brands.com. The sources belong to their publishers."
-cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 1 Jan 2027. https://www.gta6brands.com/data/"
+cite_as: "GTA 6 Brands tracker, gta6brands.com, snapshot 2 Jan 2027. https://www.gta6brands.com/data/"
 ---
 
 # GTA 6 Brands tracker
 
-Every GTA 6 brand move on gta6brands.com, read on 1 Jan 2027. One entry per section. Each links to its source.
+Every GTA 6 brand move on gta6brands.com, read on 2 Jan 2027. One entry per section. Each links to its source.
 
 ## 24/7
 
@@ -1599,9 +1599,9 @@ The official Cactus Jack shop is selling a Grand Theft Auto VI apparel range. Co
 - source_name: Nacionale
 - source_url: https://www.nacionale.com/en/articles/is-carly-rae-jepsen-run-away-with-me-in-gta-6-uk-top-40-chart
 - added: 2026-11-29
-- updated: 2026-12-09
+- updated: 2027-01-02
 
-Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together." The song has since climbed further, to number 12 on the UK singles chart, and on 4 December 2026 Jepsen, who called herself a "late in life gamer", posted her own video playing through the mission on a PS5 she bought for her birthday, posting on X: "This is so so wild. Run Away With Me on GTA6 and a new life for a song I love so dearly." Rockstar Games' official X account replied the same day quoting her lyrics, "TAKE ME TO THE FEELING", and adding "So great to have you in Vice City", turning the sync placement into a public two-way exchange between the brand and the artist. The song went on to enter the US Billboard Hot 100 for the first time, debuting at number 89, more than a decade after its 2015 release and a chart Billboard had once listed among the greatest pop songs never to reach it.
+Carly Rae Jepsen's 2015 single "Run Away With Me", which soundtracks a jet ski mission with Jason and Lucia in GTA VI and also plays on the in-game Flash FM radio station, entered the UK Top 40 for the first time in its 11-year history, reaching number 28 on the Official Singles Chart a week after the game's launch, up from a career-best of 58 on release. The song also reached number 10 on the singles sales chart and number 9 on the downloads chart that week. In the US, Complex reported its streams surged almost 1,100% to 281,000 daily plays, putting it on course for a first-ever Billboard Hot 100 entry. Jepsen reacted on Instagram: "Secret's finally out! GTA 6 let's run away together." The song has since climbed further, to number 12 on the UK singles chart, and on 4 December 2026 Jepsen, who called herself a "late in life gamer", posted her own video playing through the mission on a PS5 she bought for her birthday, posting on X: "This is so so wild. Run Away With Me on GTA6 and a new life for a song I love so dearly." Rockstar Games' official X account replied the same day quoting her lyrics, "TAKE ME TO THE FEELING", and adding "So great to have you in Vice City", turning the sync placement into a public two-way exchange between the brand and the artist. The song went on to enter the US Billboard Hot 100 for the first time, debuting at number 89, more than a decade after its 2015 release and a chart Billboard had once listed among the greatest pop songs never to reach it. On New Year's Eve, Jepsen performed the song in Times Square on Dick Clark's New Year's Rockin' Eve With Ryan Seacrest; Rolling Stone Australia reported that Seacrest noted its GTA VI surge as he introduced her.
 
 ## CircoLoco Records / Rockstar Games: CircoLoco Records announces a "Vice City Dreamin'" album from GTA VI's dance radio station
 
